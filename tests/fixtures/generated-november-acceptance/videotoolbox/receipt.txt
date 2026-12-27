@@ -1,0 +1,1 @@
+VTCompressionSessionCreate(NULL,W,H,kCMVideoCodecType_H264,spec,NULL,NULL,cb,NULL,&vt)=-12903

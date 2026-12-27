@@ -1,0 +1,5 @@
+hardware=1 codec=avc1 input=420v dims=128x96 requested=Main_AutoLevel
+frame=3 sps_count=2 profile=77 constraints=00 level=11 avcc_length=4 nals=7:10,8:4,6:53,5:630, sample_bytes=691 idr=1
+frame=6 sps_count=2 profile=77 constraints=00 level=11 avcc_length=4 nals=7:10,8:4,6:26,5:789, sample_bytes=823 idr=1
+frame=9 sps_count=2 profile=77 constraints=00 level=11 avcc_length=4 nals=7:10,8:4,6:26,5:791, sample_bytes=825 idr=1
+frames=3 errors=0

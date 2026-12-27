@@ -1,0 +1,19 @@
+{"event": "pointer_enter", "generation": "A", "seq": 1, "strong": false, "target": "viewer"}
+{"event": "activate", "generation": "A", "seq": 2, "strong": false, "target": "viewer"}
+{"event": "controller_focus", "generation": "A", "seq": 3, "strong": false, "target": "viewer"}
+{"event": "dom_focus", "generation": "A", "seq": 4, "strong": false, "target": "viewer"}
+{"event": "key_down", "generation": "A", "seq": 5, "strong": true, "target": "viewer"}
+{"event": "sink", "generation": "A", "key": "Alt", "phase": "down", "seq": 6, "source": 5, "strong": true, "target": "viewer"}
+{"event": "deactivate", "generation": "A", "seq": 7, "strong": false, "target": "viewer"}
+{"event": "key_up", "generation": "A", "seq": 8, "strong": false, "target": "viewer"}
+{"event": "sink", "generation": "A", "key": "Alt", "phase": "up", "seq": 9, "source": 8, "strong": false, "target": "viewer"}
+{"event": "controller_replaced", "generation": "B", "seq": 10, "strong": false, "target": "viewer"}
+{"event": "alt_tab_enter", "generation": "B", "seq": 11, "strong": false, "target": "viewer"}
+{"event": "activate", "generation": "B", "seq": 12, "strong": false, "target": "viewer"}
+{"event": "stale_focus", "generation": "A", "seq": 13, "strong": false, "target": "viewer"}
+{"event": "ordinary_focus_request", "generation": "B", "seq": 14, "strong": false, "target": "viewer"}
+{"event": "controller_focus", "generation": "B", "seq": 15, "strong": false, "target": "viewer"}
+{"event": "dom_focus", "generation": "B", "seq": 16, "strong": false, "target": "viewer"}
+{"event": "explicit_arm", "generation": "B", "seq": 17, "strong": true, "target": "viewer"}
+{"event": "escape", "generation": "B", "seq": 18, "strong": false, "target": "viewer"}
+{"event": "caption_click", "generation": "B", "seq": 19, "strong": false, "target": "viewer"}

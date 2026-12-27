@@ -1,0 +1,1 @@
+1 positive and 8 negatives passed; generated traces only

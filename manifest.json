@@ -1,0 +1,56 @@
+{
+  "scope": "Eight exact selected historical iShareScreen AGPL source/derived static files, retaining original source bytes and full upstream license. Not a complete buildable source tree, not a release, no actual data/credentials, binaries or screenshots. Separate public patch history remains available.",
+  "upstream": "iShareScreen contributors, https://github.com/renegadelink/iShareScreen",
+  "retainedCheckoutCommit": "cd52e81732103e772748ab7679df2d3da189dd2e",
+  "licenseSha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+  "files": [
+    {
+      "path": "sources/iSS-Connect-Navigation-2300/connect.py",
+      "bytes": 63886,
+      "sha256": "e2a3b9af90633ce3b058612a44b0f0d58ddd9c6266fa8e82ccc0faa9ceeb8045",
+      "license": "AGPL-3.0-or-later; exact historical adapted source or derived static generated diagnostic"
+    },
+    {
+      "path": "sources/iSS-Connect-Navigation-2300/Diagnostics.html",
+      "bytes": 13302,
+      "sha256": "420ebd76920ea394de282aae543efea6783ae35afb424bf935b952706ca7553e",
+      "license": "AGPL-3.0-or-later; exact historical adapted source or derived static generated diagnostic"
+    },
+    {
+      "path": "sources/iSS-Connect-UX-2223/connect.py",
+      "bytes": 61214,
+      "sha256": "220ef1648746d26f9c44e54f56707af5e2ab2ceefb587bb2a24abde4b16715ad",
+      "license": "AGPL-3.0-or-later; exact historical adapted source or derived static generated diagnostic"
+    },
+    {
+      "path": "sources/iSS-generated-native-tile-256f5a13/gpu.py",
+      "bytes": 35535,
+      "sha256": "c239d145247abfdb0221ef60a645f0d4eb7b499c08d103585566b0d2e0bfcf5c",
+      "license": "AGPL-3.0-or-later; exact historical adapted source or derived static generated diagnostic"
+    },
+    {
+      "path": "sources/iSS-Local-Release-Diagnostic-1741/app.py",
+      "bytes": 82261,
+      "sha256": "4d98021aa515bb7c2a3726cb15dc5dd156a0549654d8d5637582af5518f65fae",
+      "license": "AGPL-3.0-or-later; exact historical adapted source or derived static generated diagnostic"
+    },
+    {
+      "path": "sources/iSS-Local-Release-Diagnostic-1741/input.py",
+      "bytes": 11791,
+      "sha256": "69b2d506ba42cf8cf7b399a1a7c288773c11deb800e6b0c96869e339d47589be",
+      "license": "AGPL-3.0-or-later; exact historical adapted source or derived static generated diagnostic"
+    },
+    {
+      "path": "sources/iSS-local-visual-0504/generated-diagnostics.html",
+      "bytes": 3741,
+      "sha256": "5440b670206ccfc11f0d0bd9b424af6a2756b08fb83620b15cb55f3be1cf0b23",
+      "license": "AGPL-3.0-or-later; exact historical adapted source or derived static generated diagnostic"
+    },
+    {
+      "path": "sources/iSS-startup-status-0845/index.html",
+      "bytes": 77829,
+      "sha256": "f0bd6a94d09f839649b64e2474e34be3520c37a418b90996f32ed743e9c863f0",
+      "license": "AGPL-3.0-or-later; exact historical adapted source or derived static generated diagnostic"
+    }
+  ]
+}

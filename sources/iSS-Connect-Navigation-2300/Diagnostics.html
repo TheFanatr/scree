@@ -1,0 +1,119 @@
+<!doctype html><html><head><meta http-equiv="Content-Security-Policy" content="default-src &apos;none&apos;; style-src &apos;unsafe-inline&apos;; connect-src &apos;none&apos;; form-action &apos;none&apos;"><title>iShareScreen — Diagnostics</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style> :root { color-scheme: dark; } * { box-sizing: border-box; }
+ body { margin:0; background:#16171a; color:#e8e8ea; font:15px -apple-system,"Segoe UI",system-ui,sans-serif; } </style>
+<style>
+ body { display:flex; flex-direction:column; min-height:100vh; height:auto; }
+ .top { flex-wrap:wrap; row-gap:6px; }
+ .top .meta { min-width:0; overflow-wrap:anywhere; }
+ .top .grow { min-width:0; }
+ .page-nav {display:flex;gap:4px;align-items:center;flex-wrap:wrap;} .page-nav a,.page-nav [aria-current] {padding:6px 10px;border:1px solid #3a414d;border-radius:4px;font-size:12px;text-decoration:none;color:#c6ccd8;} .page-nav [aria-current] {background:#283442;color:#bcdcff;border-color:#526f93;font-weight:600;} .page-nav a:focus-visible {outline:2px solid #8fb8ff;outline-offset:2px;}  .lab-link { display:inline-flex; align-items:center; gap:5px; }
+ .lab-link summary { cursor:pointer; color:#bac2d0; font-size:12px; }
+ .lab-link summary:focus-visible,.btn:focus-visible,a.new:focus-visible { outline:2px solid #8fb8ff; outline-offset:2px; }
+ @media(max-width:620px) {
+  .top { padding:9px 10px!important; }
+  .top .meta { font-size:11px; flex:1 1 125px; }
+  .top .grow { display:none; }
+  .top .btn,.top a.new { min-height:32px; padding:6px 8px; }
+  .cards { grid-template-columns:minmax(0,1fr)!important; padding:8px 10px!important; gap:7px!important; }
+  .kv { gap:6px; } .kv b { text-align:right; overflow-wrap:anywhere; }
+  .tiles { padding:0 10px!important; } .logwrap { padding:8px 10px!important; }
+  .modalbox { width:calc(100% - 24px)!important; max-width:430px; }
+ }
+
+ .top { display:flex; gap:12px; align-items:center; padding:10px 16px; background:#1e1f22; border-bottom:1px solid #2c2e33; }
+ .top b { font-size:15px; } .dot { width:9px; height:9px; border-radius:50%; background:#666; }
+ .dot.running{background:#4ec97a;} .dot.connecting{background:#e0b341;} .dot.ended,.dot.idle{background:#e06c75;}
+ .meta { color:#9aa0a6; font-size:13px; } .grow { flex:1; }
+ a.new { color:#9aa0a6; text-decoration:none; font-size:13px; } a.new:hover { color:#e8e8ea; }
+ .btn { background:#2b2d31; color:#e8e8ea; border:1px solid #3a3d42; border-radius:4px; padding:5px 11px; font-size:13px; cursor:pointer; }
+ .btn:hover { background:#34373c; border-color:#4f8cff; }
+ .kv span, .card h3, .loghdr span, [data-tip] { cursor:help; }
+ /* Styled hover tooltip (native title is delayed + unstyled + width-capped, and
+    long troubleshooting text renders badly there). Shows instantly on the whole
+    row; .card/.cards have no overflow so it isn't clipped. */
+ [data-tip] { position:relative; }
+ [data-tip]:hover::after {
+   content:attr(data-tip); position:absolute; left:0; top:calc(100% + 5px); z-index:30;
+   width:max-content; max-width:270px; background:#0f1113; color:#dfe1e4;
+   border:1px solid #3a3d42; border-radius:8px; padding:8px 10px;
+   font-size:12px; line-height:1.45; font-weight:400; white-space:normal; text-align:left;
+   box-shadow:0 8px 22px rgba(0,0,0,.6); pointer-events:none; }
+ .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; padding:14px 16px 4px; }
+ .card { background:#1e1f22; border:1px solid #2c2e33; border-radius:4px; padding:12px 14px; }
+ .card h3 { margin:0 0 8px; font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:#9aa0a6; }
+ .kv { display:flex; justify-content:space-between; padding:3px 0; font-size:13.5px; }
+ .kv span { color:#9aa0a6; } .kv b { font-variant-numeric:tabular-nums; }
+ .tiles { padding:0 16px; } .tilegrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; }
+ .tile { background:#1e1f22; border:1px solid #2c2e33; border-radius:10px; padding:9px 11px; font-size:13px; }
+ .tile .t { color:#9aa0a6; font-size:11px; } .bar { height:5px; border-radius:3px; background:#2b2d31; margin-top:6px; overflow:hidden; }
+ .bar > i { display:block; height:100%; background:#4ec97a; } .bar.loss > i { background:#e06c75; }
+ .logwrap { flex:1; display:flex; flex-direction:column; min-height:120px; padding:8px 16px 14px; }
+ .loghdr { font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:#9aa0a6; margin:6px 0; }
+ #log { flex:1; margin:0; padding:10px 12px; overflow:auto; white-space:pre-wrap; word-break:break-word; background:#0f1012; border:1px solid #2c2e33; border-radius:10px; font:12px ui-monospace,SFMono-Regular,Menlo,monospace; }
+ .lvl-ERROR{color:#ff7b72;} .lvl-WARN{color:#e0b341;} .lvl-DEBUG{color:#7f848e;}
+ #modal { position:fixed; inset:0; background:#000a; display:none; align-items:center; justify-content:center; z-index:20; }
+ #modal.show { display:flex; }
+ .modalbox { width:430px; background:#1e1f22; border:1px solid #2c2e33; border-radius:14px; padding:22px 24px; box-shadow:0 16px 50px #000a; }
+ .modalbox h2 { margin:0 0 8px; font-size:18px; } .modalbox p { color:#c7c9cf; font-size:14px; line-height:1.45; margin:0 0 18px; }
+ .modalbtns { display:flex; gap:10px; justify-content:flex-end; }
+ .btn.primary { background:#4f8cff; color:#fff; border-color:#4f8cff; } .btn.primary:hover { background:#5f97ff; }
+</style></head><body>
+ <div class="top"><span class="dot idle" id="dot"></span><b>iShareScreen</b><nav class="page-nav" aria-label="Workspace views"><a href="Connect.html">Connect</a><span aria-current="page">Diagnostics</span></nav>
+  <span class="meta" id="host" title="The Mac you're connected to, the frontend in use, and the iss process ID."></span><span class="grow"></span>
+  <span class="meta" id="uptime" title="How long this session has been connected."></span><span class="meta" id="decoder" title="Active decoder + hardware path (also shown in the Stream card)."></span>
+  <button class="btn" title="Request a fresh keyframe (IDR) on every tile. Use for visibly frozen, gray or garbled content. Zero tile FPS alone is not a reason to request a keyframe.">Force IDR</button>
+  <button class="btn" title="Mark corruption without requesting IDR; available in the opt-in metadata timeline candidate.">Mark corruption</button>
+  <button class="btn" title="Drop and re-establish the session with the same settings. Use after a stall the stream can't recover from on its own.">Reconnect</button>
+  <a id="videobtn" class="btn primary" style="display:none;text-decoration:none" target="_blank" rel="noopener" title="Open the live video stream in a new tab — in this same browser.">▶ Open video</a>
+  <details class="lab-link"><summary>Lab</summary><a class="new" href="#">Matrix operator</a></details>
+  <a class="new" href="Connect.html">Change test settings / new connection</a></div>
+ <div class="cards">
+  <div class="card"><h3 title="What's being streamed and how it's decoded.">Stream</h3>
+   <div class="kv" data-tip="Session lifecycle: connecting → running → ended. Stuck on 'connecting' → check the host address / username / password, or a firewall blocking TCP 5900. 'ended' unexpectedly → see the log below.">
+     <span>Status</span><b id="s_status">—</b></div>
+   <div class="kv" data-tip="Video watchdog status is separate from whether the connection process is alive.">
+     <span>Video recovery</span><b id="s_recovery">—</b></div>
+   <div class="kv" data-tip="Host's encoded canvas size and tile count (WIDTH×HEIGHT · N tiles). The screen is split into independently-decoded tiles, so packet loss in one only corrupts that region. On the desktop frontend, resize the window to renegotiate this (dynamic resolution).">
+     <span>Canvas</span><b id="s_canvas">—</b></div>
+   <div class="kv" data-tip="Number of independently-encoded tiles (usually 4). Per-tile metrics report decoder output and observed packet loss, not image quality. Idle tiles can legitimately show zero FPS.">
+     <span>Tiles</span><b id="s_tiles">—</b></div>
+   <div class="kv" data-tip="Active decoder + hardware path. videotoolbox (Mac) / d3d11va / qsv / nvdec = GPU, low latency. 'software' = CPU decode: higher latency + CPU, lower fps — usually means the codec (e.g. HEVC 4:4:4) has no HW decoder on this machine; try --codec avc. 'n/a' on browser sessions (the browser decodes via WebCodecs).">
+     <span>Decoder</span><b id="s_dec">—</b></div></div>
+  <div class="card"><h3 title="Inbound and outbound packet activity.">Network in</h3>
+   <div class="kv" data-tip="Inbound video packet rate / bitrate. Drops to near zero on a static screen — that is NORMAL, not a stall. Sustained 0 while the screen is actively changing = a real stall: try Force IDR, then Reconnect.">
+     <span>Video</span><b id="n_vid">—</b></div>
+   <div class="kv" data-tip="Inbound system-audio stream (AAC-ELD-SBR) from the host. With audio enabled, macOS screen-share sends this continuously — ~100 pps / ~21 kbps even in silence (no silence suppression / DTX), so a constant idle rate here is NORMAL, not a leak. --no-audio turns it off at the SOURCE (the offer gates the host's audio transmitter below its tier floor): the rate drops to ~0.4 kbps (2 pps residual), not just muting local playback.">
+     <span>Audio</span><b id="n_audio">—</b></div>
+   <div class="kv" data-tip="Inbound RTCP feedback (sender reports) from the host — a few pps, muxed on the audio socket. Near-zero is fine.">
+     <span>RTCP</span><b id="n_rtcp">—</b></div>
+   <div class="kv" data-tip="RFB control packets over TCP: cursor shape, clipboard sync, and input acknowledgements. Low and bursty.">
+     <span>TCP</span><b id="n_tcp">—</b></div>
+   <div class="kv" data-tip="Packets iss sends back (NACKs / RTCP / input). Staying at 0 usually means a one-way network path or a firewall blocking the return — input and loss-recovery won't work. Check that outbound UDP to the host isn't blocked.">
+     <span>Uplink</span><b id="n_tx">—</b></div></div>
+  <div class="card"><h3 title="Packet loss and stream-health signals.">Loss &amp; health</h3>
+   <div class="kv" data-tip="RTP packets detected lost (sequence-number gaps). A few is fine; climbing steadily on an active screen = a lossy link (Wi-Fi interference, congestion). If it's paired with UDP-queue drops, raise the OS receive buffer (net.core.rmem_max on Linux).">
+     <span>Loss total</span><b id="h_loss">—</b></div>
+   <div class="kv" data-tip="Lost packets on SSRCs not mapped to a tile. Non-zero during a gray-out means the host is publishing extra SSRC groups iss isn't tracking yet — usually self-heals within a second or two.">
+     <span>Unmapped</span><b id="h_unmap">—</b></div>
+   <div class="kv" data-tip="Time since the host last delivered a frame. Large while the screen is idle is NORMAL. Large while the screen is actively changing = a stall — Force IDR, or Reconnect if it persists. (An idle remote whose display has slept also looks like this — move the mouse.)">
+     <span>Last publish</span><b id="h_pub">—</b></div>
+   <div class="kv" data-tip="Number of RTP SSRC groups (quality tiers) the host is streaming — typically 1–3. Rapid churn here during gray-outs means the host is re-grouping streams mid-session.">
+     <span>SSRC groups</span><b id="h_ssrc">—</b></div></div>
+  <div class="card"><h3 title="Internal buffers — growth here means iss can't keep up.">Queues</h3>
+   <div class="kv" data-tip="Video receive-queue depth / capacity + drop count. Depth should sit near 0; sustained drops mean iss can't drain UDP fast enough — raise the OS receive buffer (net.core.rmem_max on Linux, to ~33 MB).">
+     <span>UDP video</span><b id="q_vid">—</b></div>
+   <div class="kv" data-tip="Audio/RTCP receive-queue depth / capacity + drops. Same remedy as UDP video if it drops.">
+     <span>UDP ctrl</span><b id="q_ctrl">—</b></div>
+   <div class="kv" data-tip="Frames waiting to be decoded. Growing = the decoder can't keep up (common with software decode — switch to a HW decoder or lower the resolution). 'n/a' on browser sessions.">
+     <span>Decode q</span><b id="q_dec">—</b></div>
+   <div class="kv" data-tip="Time from a complete frame arriving to it being decoded. Sub-millisecond on a GPU decoder; high or growing = a decode bottleneck (software decode, or an overloaded GPU).">
+     <span>Decode lat</span><b id="q_lat">—</b></div></div>
+ </div>
+ <div class="tiles"><p class="meta" id="tile_note" role="status">Awaiting tile metrics.</p><div class="tilegrid" id="tiles"></div></div>
+ <div class="logwrap"><div class="loghdr">Log <span class="meta">— drag to select &amp; copy</span></div><pre id="log"></pre></div>
+ <div id="modal"><div class="modalbox">
+   <h2>Another user is at the console</h2>
+   <p><span id="modaluser">Someone is signed in at this Mac.</span> Share their existing session, or sign in as your own user on a separate display (alt-session)?</p>
+   <div class="modalbtns"><button class="btn">Share their session</button><button class="btn primary">Sign in separately</button></div>
+ </div></div>
+</body></html>

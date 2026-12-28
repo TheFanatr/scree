@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'"><title>Generated iShareScreen diagnostics — local only</title>
+<style>body{background:#151618;color:#f1f1f1;font:15px system-ui;margin:24px;max-width:760px}.meta{color:#9aa0a6}.tilegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}.tile{background:#1e1f22;border:1px solid #2c2e33;border-radius:10px;padding:9px 11px;font-size:13px}.tile .t{color:#9aa0a6;font-size:11px}.bar{height:5px;border-radius:3px;background:#2b2d31;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:#67a7e8}</style></head>
+<body><h1>Generated local diagnostics</h1><p>No connection or actual telemetry. Known synthetic sample: recent first strip, quiet second and third. Compare these labels with the generated 420/444 visual windows. Pixel validity is not measured here.</p><p>Tile count: <span id="s_tiles"></span></p><p class="meta" id="tile_note" role="status"></p><div class="tilegrid" id="tiles"></div><script>
+const $ = id => document.getElementById(id);
+const set = (id,v) => { const e=$(id); if(e) e.textContent = (v==null||v==='')?'—':v; };
+ let expectedTiles=null, lastTileMetrics=null, lastTileAt=null, tileSessionState='idle';
+ const nonneg=v=>typeof v==='number'&&Number.isFinite(v)&&v>=0;
+ function tileSummary(t){
+   const fps=t&&nonneg(t.fps)?t.fps:null;
+   const frames=t&&Number.isSafeInteger(t.frames)&&t.frames>=0?t.frames:null;
+   const loss=t&&nonneg(t.loss_s)?t.loss_s:null;
+   let label='Metrics unavailable';
+   if(fps!==null&&frames!==null){
+     if(frames===0&&fps>0)label='Metrics inconsistent';
+     else if(frames===0)label='No decoded frame recorded';
+     else if(fps>0)label='Recent decoder output';
+     else label='Quiet · prior decoded output (may be idle)';
+   }
+   return {fps,frames,loss,label};
+ }
+ function tiles(ts,reason){
+   const host=$('tiles');if(!host)return;
+   const valid=Array.isArray(ts)&&ts.length<=64;
+   const count=expectedTiles??(valid?ts.length:0);
+   const shown=valid?ts.length:0;
+   set('s_tiles',expectedTiles===null?(valid?shown:'—'):(valid?shown+'/'+expectedTiles:'— / '+expectedTiles));
+   if(!valid||!shown||reason){
+     host.replaceChildren();
+     set('tile_note',reason||'Awaiting tile metrics. No image-validity conclusion.');
+     return;
+   }
+   const summary=Array.from({length:Math.max(count,shown)},(_,i)=>tileSummary(ts[i]));
+   const maxf=Math.max(1,...summary.map(t=>t.fps??0));
+   const make=(tag,cl,text)=>{const el=document.createElement(tag);if(cl)el.className=cl;if(text!==undefined)el.textContent=text;return el;};
+   const cards=summary.map((t,i)=>{
+     const row=make('div','tile'),heading=make('div','t','Tile '+i);
+     const rate=make('div','',t.fps===null?'FPS unavailable':t.fps.toFixed(1)+' decoder fps');
+     const state=make('div','',t.label),loss=make('div','meta',t.loss===null?'Loss unavailable':t.loss+' packets lost (sample)');
+     const bar=make('div','bar'),fill=make('i');fill.style.width=Math.min(100,(t.fps??0)/maxf*100)+'%';bar.append(fill);
+     row.append(heading,rate,state,loss,bar);return row;
+   });
+   host.replaceChildren(...cards);
+   set('tile_note',(count!==shown?'Tile count differs from expected. ':'')+'Decoder output only; zero FPS can be normal on idle content. Pixel validity is not measured.');
+ }
+
+expectedTiles=3; tiles([{fps:1,frames:2,loss_s:0},{fps:0,frames:1,loss_s:0},{fps:0,frames:1,loss_s:0}]);</script></body></html>

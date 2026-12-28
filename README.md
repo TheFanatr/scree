@@ -1,0 +1,3 @@
+# Historical iShareScreen AGPL modification recipes
+
+Exact historical source transformation scripts containing adapted AGPL code excerpts, plus two original .17 candidate source outputs. iShareScreen contributors: https://github.com/renegadelink/iShareScreen (AGPL-3.0-or-later). Full original license is included. Earlier snapshots are in Scree commit 8b2a00d655b53df4cc99b41ace063f3e298513e4. The scripts are preserved for provenance and are not safe/current instructions to run; one is an earlier failed predecessor. This is not a complete corresponding source tree or buildable release. No actual sessions, recordings, credentials, binaries or personal data included.

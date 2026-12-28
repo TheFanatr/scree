@@ -1,0 +1,57 @@
+{
+  "scope": "Six exact historical AGPL source transformation recipes and two exact .17 modified source outputs, original source bytes and upstream license preserved. The recipes are historical provenance only; not run here. One failed predecessor retained separately from corrected recipe. No actual user content, full project release, binary, profile, secret or installation.",
+  "upstream": "iShareScreen contributors, https://github.com/renegadelink/iShareScreen",
+  "license": "AGPL-3.0-or-later",
+  "retainedCheckoutCommit": "cd52e81732103e772748ab7679df2d3da189dd2e",
+  "licenseSha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+  "files": [
+    {
+      "path": "sources/iSS-Connect-Navigation-2300/PrepareNavigation.py",
+      "bytes": 4881,
+      "sha256": "230e50a7f2227e23f784471d1652c156eb1928d22dd1c53e81854851ddb7dc40",
+      "kind": "AGPL source transformation recipe containing upstream/adapted source excerpts"
+    },
+    {
+      "path": "sources/iSS-Connect-Navigation-2305/CompactDashboard-corrected.py",
+      "bytes": 2268,
+      "sha256": "d01a08ff1904a3fdfb738df0be8aeb971a47e65adf5a6e17b211d8024df6642e",
+      "kind": "AGPL source transformation recipe containing upstream/adapted source excerpts"
+    },
+    {
+      "path": "sources/iSS-Connect-Navigation-2305/CompactDashboard.py",
+      "bytes": 2269,
+      "sha256": "a043f6d9c5d9563774eac2c39eee1ee344ddc2147036cb9c7ac76f929cfe3bd4",
+      "kind": "AGPL source transformation recipe containing upstream/adapted source excerpts"
+    },
+    {
+      "path": "sources/iSS-Local-Hook-Diagnostics-2308/PrepareHookObservation.py",
+      "bytes": 2288,
+      "sha256": "c616a163e890f50524ec6c5a777d1cc0fb740a8dcf6767da825d44c13cfecf7e",
+      "kind": "AGPL source transformation recipe containing upstream/adapted source excerpts"
+    },
+    {
+      "path": "sources/iSS-Local-KeyRelease-Native-1749/prepare.py",
+      "bytes": 4116,
+      "sha256": "50259d1507a77737172b7be52b74b8926f8e284bf3159041196ba13dd8c9e6c4",
+      "kind": "AGPL source transformation recipe containing upstream/adapted source excerpts"
+    },
+    {
+      "path": "sources/iSS-Local-Release-Diagnostic-1741/Patch-Diagnostic.py",
+      "bytes": 3422,
+      "sha256": "ac2bd03f2b39c9920300017cf2803ae011af1c49b2cb5b722891e78bbd959f93",
+      "kind": "AGPL source transformation recipe containing upstream/adapted source excerpts"
+    },
+    {
+      "path": "sources/iSS-Connect-Navigation-2305/connect.py",
+      "bytes": 63853,
+      "sha256": "e9c365dc52af4ecd258885ce471979c14ad3eb0ee6e390b49f5a1c31a2667877",
+      "kind": "exact AGPL .17 candidate source (original receipt pin)"
+    },
+    {
+      "path": "sources/iSS-Local-Hook-Diagnostics-2308/app.py",
+      "bytes": 78993,
+      "sha256": "b6ce11ec2f204263f77d3376531bfb353ada2313b84e09c490994d85430d33f8",
+      "kind": "exact AGPL .17 candidate source (original receipt pin)"
+    }
+  ]
+}

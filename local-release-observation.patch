@@ -1,0 +1,70 @@
+--- a/isharescreen/proxy/input.py
++++ b/isharescreen/proxy/input.py
+@@ -109,4 +109,5 @@
+         self.tx_pkts = 0
+         self._local_write_status = (0, "not observed")
++        self._local_key_release_status = (0, 0, "not observed")
+ 
+     def close(self) -> None:
+@@ -160,8 +161,8 @@
+             self.pointer_event(0, x, y)
+ 
+-    def key_event(self, down: bool, keysym: int) -> None:
++    def key_event(self, down: bool, keysym: int) -> bool:
+         if not keysym:
+-            return
+-        self._send(build_key_event(down=bool(down), keysym=int(keysym)))
++            return False
++        return self._send(build_key_event(down=bool(down), keysym=int(keysym)), _local_key_release=not bool(down))
+ 
+     def request_framebuffer_update(
+@@ -217,9 +218,21 @@
+         return seq, "closed" if self._closed else outcome
+ 
+-    def _send(self, payload: bytes) -> None:
++    def local_key_release_observation(self) -> tuple[int, int, str]:
++        """Counts only local release attempts/uncertain writes for this controller.
++        Never retains key identities, adds a wire event, or claims remote delivery.
++        """
++        return self._local_key_release_status
++
++    def _record_local_release(self, release: bool, outcome: str) -> None:
++        if release:
++            attempts, uncertain, _ = self._local_key_release_status
++            self._local_key_release_status = (attempts + 1, uncertain + (outcome != "locally written"), outcome)
++
++    def _send(self, payload: bytes, *, _local_key_release: bool = False) -> bool:
+         with self._lock:
+             if self._closed:
+                 self._local_write_status = (self._local_write_status[0], "closed")
+-                return
++                self._record_local_release(_local_key_release, "closed")
++                return False
+             _local_attempt = self._local_write_status[0] + 1
+             self._local_write_status = (_local_attempt, "write in progress")
+@@ -241,5 +254,9 @@
+                 self.tx_pkts += 1
+                 self._local_write_status = (_local_attempt, "locally written")
++                self._record_local_release(_local_key_release, "locally written")
++                return True
+             except OSError as e:
+                 self._local_write_status = (_local_attempt, "write failed")
++                self._record_local_release(_local_key_release, "write failed")
+                 log.debug("input send dropped: %s", e)
++                return False
+--- a/isharescreen/frontend/desktop/app.py
++++ b/isharescreen/frontend/desktop/app.py
+@@ -1529,4 +1529,13 @@
+                         pass
+                     _label = _local_health.compact(_health_now, _write_observation)
++                    # Retain uncertainty across later successful pointer/keepalive
++                    # writes on this controller; never display key identities or
++                    # imply remote state. A fresh controller resets the count.
++                    try:
++                        _, _release_uncertain, _ = session.input.local_key_release_observation()
++                        if _release_uncertain:
++                            _label += f" · key-release locally uncertain {_release_uncertain}"
++                    except (AttributeError, TypeError):
++                        pass
+                     # Ages are indications of local observation, not remote delivery.
+                     glfw.set_window_title(glfw_window, f"{_label} — {title}" + (" · primary" if secondaries else ""))

@@ -1,0 +1,10 @@
+test_failed_up_sticky_after_other_success_no_extra_sends (__main__.Tests.test_failed_up_sticky_after_other_success_no_extra_sends) ... ok
+test_focus_cleanup_count_and_closed_no_extra_retry (__main__.Tests.test_focus_cleanup_count_and_closed_no_extra_retry) ... ok
+test_fresh_controller_resets_and_invalid_key_no_write (__main__.Tests.test_fresh_controller_resets_and_invalid_key_no_write) ... ok
+test_no_interception_change_and_caption_sticky (__main__.Tests.test_no_interception_change_and_caption_sticky) ... ok
+test_success_does_not_claim_remote_ack (__main__.Tests.test_success_does_not_claim_remote_ack) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

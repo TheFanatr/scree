@@ -1,0 +1,14 @@
+{
+  "proxy/input.py": {
+    "prior": "fbc4b003d9ecf4bd00fded04aab307e9dc18b59d4888caf4a268d23ba3fcc597",
+    "candidate": "69b2d506ba42cf8cf7b399a1a7c288773c11deb800e6b0c96869e339d47589be"
+  },
+  "frontend/desktop/app.py": {
+    "prior": "55b19415557d3ab3505a703fc8dbbb4629ab46c7e624731a260cdf7ba7587eb1",
+    "candidate": "4d98021aa515bb7c2a3726cb15dc5dd156a0549654d8d5637582af5518f65fae"
+  },
+  "frontend/desktop/keyboard_grab.py": {
+    "prior": "755e03ea5c9613f4cbf0f30d4f49574cdab62a76f59bd42302a87517f129af42",
+    "candidate": "755e03ea5c9613f4cbf0f30d4f49574cdab62a76f59bd42302a87517f129af42"
+  }
+}

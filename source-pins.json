@@ -1,0 +1,17 @@
+{
+  "isharescreen/frontend/desktop/app.py": {
+    "prior": "4d98021aa515bb7c2a3726cb15dc5dd156a0549654d8d5637582af5518f65fae",
+    "candidate": "4f828b8611d58134d83e6a9b8fdd4f3caaf33788a84e5a715172ef70e086a29a",
+    "candidate_lf": "bdf602f2f6bdbfdae49bb18ca2a4ae0e4a2bf95a3f469c29f387791b11d1782b"
+  },
+  "isharescreen/frontend/desktop/local_interaction_health.py": {
+    "prior": "b252c5d0ccccafcecadda6845449a11e05887060afe64722a4c4168de4dc6f7c",
+    "candidate": "d67aa679e3e78b2bc7a1fa56d2828079344b991da2b990c3839fb0785e08e563",
+    "candidate_lf": "088c61562ebeebf79fcd03c349b846e63a326ffd4e9306b2814cef5904786eb9"
+  },
+  "entry/native_ui_health_fixture.py": {
+    "prior": "69133306a924dc82c12af3138feea516b3cfe93710446c2c1161018b896b9746",
+    "candidate": "47a6b0c83d3470413045091a501d3e8f26b46e15cafd234843335850b7263c49",
+    "candidate_lf": "f532361a9fbe5a49f017ef3868a7cc00d4f381d3e0e681ea2f3d63ee45ebc13a"
+  }
+}

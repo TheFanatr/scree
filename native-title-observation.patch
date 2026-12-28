@@ -1,0 +1,84 @@
+--- a/isharescreen/frontend/desktop/app.py
++++ b/isharescreen/frontend/desktop/app.py
+@@ -1528,14 +1528,11 @@
+                     except (AttributeError, TypeError):
+                         pass
+-                    _label = _local_health.compact(_health_now, _write_observation)
+-                    # Retain uncertainty across later successful pointer/keepalive
+-                    # writes on this controller; never display key identities or
+-                    # imply remote state. A fresh controller resets the count.
++                    _release_observation = None
++                    # Local uncertainty is sticky per controller, not remote delivery.
+                     try:
+-                        _, _release_uncertain, _ = session.input.local_key_release_observation()
+-                        if _release_uncertain:
+-                            _label += f" · key-release locally uncertain {_release_uncertain}"
++                        _release_observation = session.input.local_key_release_observation()
+                     except (AttributeError, TypeError):
+                         pass
++                    _label = _local_health.compact(_health_now, _write_observation, _release_observation)
+                     # Ages are indications of local observation, not remote delivery.
+                     glfw.set_window_title(glfw_window, f"{_label} — {title}" + (" · primary" if secondaries else ""))
+--- a/isharescreen/frontend/desktop/local_interaction_health.py
++++ b/isharescreen/frontend/desktop/local_interaction_health.py
+@@ -65,5 +65,5 @@
+         return Observation(state,frame,focus,pointer,keyboard)
+ 
+-    def compact(self, now: float, write_observation=None):
++    def compact(self, now: float, write_observation=None, release_observation=None):
+         """Read-only primary-view status, independent of transport delivery."""
+         obs=self.describe(now)
+@@ -83,4 +83,9 @@
+         if type(write_observation) is tuple and len(write_observation)==2 and type(write_observation[0]) is int and type(write_observation[1]) is str:
+             tx=write_labels.get(write_observation[1],"TX unknown")
+-        return (f"Local UI · {focus} · {tx} · tile {age(self.last_frame)} · "
++        release=""
++        if (type(release_observation) is tuple and len(release_observation)==3
++                and type(release_observation[0]) is int and type(release_observation[1]) is int
++                and 0 < release_observation[1] <= release_observation[0]):
++            release=f" · key-release locally uncertain {release_observation[1]}"
++        return (f"Local UI · {focus} · {tx}{release} · tile {age(self.last_frame)} · "
+                 f"ptr {age(self.last_pointer)} · GLFW key {age(self.last_keyboard)} · Hook/cleanup {age(self.last_hook)}")
+\ No newline at end of file
+--- a/entry/native_ui_health_fixture.py
++++ b/entry/native_ui_health_fixture.py
+@@ -42,4 +42,27 @@
+     h.note("focus-unknown",4.1);assert "focus ?" in h.compact(4.1)
+     h.note("hook",4.2); assert "Hook/cleanup 0s" in h.compact(4.2) and "GLFW key 3s" in h.compact(4.2)
++    from isharescreen.proxy.input import InputController
++    class GeneratedWriter:
++        def __init__(self):
++            self.fail=False
++            self.calls=0
++        def sendall(self, data):
++            self.calls+=1
++            if self.fail: raise OSError("generated local refusal")
++    writer=GeneratedWriter()
++    controller=InputController(writer,None,server_width=640,server_height=480)
++    assert controller.key_event(True,97)
++    writer.fail=True
++    assert not controller.key_event(False,97)
++    writer.fail=False
++    assert controller.key_event(True,98)
++    assert writer.calls==3
++    assert controller.local_write_observation()==(3,"locally written")
++    release=controller.local_key_release_observation()
++    assert release==(1,1,"write failed")
++    clean=InputController(GeneratedWriter(),None,server_width=640,server_height=480)
++    assert clean.local_key_release_observation()==(0,0,"not observed")
++    assert "key-release" not in h.compact(4.2,clean.local_write_observation(),clean.local_key_release_observation())
++    assert "key-release locally uncertain 1" in h.compact(4.2,controller.local_write_observation(),release)
+     assert glfw.init(),"GLFW init failed"
+     try:
+@@ -52,8 +75,10 @@
+             try:
+                 for now,status in [(4.2,(1,"locally written")),(8,(2,"write failed")),(66,(2,"closed"))]:
+-                    label=h.compact(now,status)+" — iShareScreen (generated)"
++                    label=h.compact(now,status,release)+" — iShareScreen (generated)"
++                    assert label.index("key-release locally uncertain 1")<label.index("tile")
+                     glfw.set_window_title(w,label)
+                     actual,client=actual_title(w)
+                     assert actual==label and client[0]>0 and client[1]>0
++                    assert "key-release locally uncertain 1" in actual
+                     assert {"locally written":"TX local","write failed":"TX failed","closed":"TX closed"}[status[1]] in label
+                     print(f"PASS {width}x{height}, own native caption exact, client={client}, no active window")

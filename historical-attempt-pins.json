@@ -1,0 +1,80 @@
+[
+  {
+    "label": "canvas-responsive-1814",
+    "outcome": "browser failure; no scored narrow clicks",
+    "files": {
+      "target.html": "ab63ae02ca74aac36d54ef8c12dc0a7ff6f4a31b8867693c3b934adadd87eed1",
+      "browser-test.mjs": "b29314285014940dbdd2df4e7a5ebdd481a7994a971d15d443a52999881a4469",
+      "browser-run.log": "1272ff9f1134389e0b1a78a71f46915a58d150aca37988a2dd1d5f6cb5c66401",
+      "browser-run.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "generated-1000.png": "d17886e4bdca632748f461a18377b54e8eb59b504fc7eca9b9639fd782b8bfb9"
+    }
+  },
+  {
+    "label": "canvas-raw-1815",
+    "outcome": "wide edges pass; narrow status wrap moves target 37px",
+    "files": {
+      "target.html": "ab63ae02ca74aac36d54ef8c12dc0a7ff6f4a31b8867693c3b934adadd87eed1",
+      "browser-test.mjs": "bbf1387721672f774bcf361d165fb652ef5bb389e8120b8cf1edfb56e7b8ef48",
+      "browser-run.log": "e787ccc1386169076bf0f4a56ca4e5414ffa420486f7a128c377437de37a81b8",
+      "browser-run.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "raw-1000.json": "2ff33a04d3ca6051f8530200622d5cc69cab21de9d235ec220499789ac9b8f83",
+      "raw-480.json": "605e2409395152f8470b4fcea97b330dad90ee6f367fc89c6c0d2ded69082844",
+      "generated-1000.png": "60e31d65aee5320ee7af7cb51f06f83d9b84093973d919ca9db19eb138d82130"
+    }
+  },
+  {
+    "label": "canvas-fixed-status-1816",
+    "outcome": "both input widths pass; wide screenshot blank",
+    "files": {
+      "target.html": "d83bc6c115d89ab2a98bcaa788d2f2cccec5a98b9d3e3e6ea4c77e622c27fcbf",
+      "browser-test.mjs": "ead5e4566bc3d5648ff051f0f8e5c9d3a8ec4ec2de9e556193adf15b14da7673",
+      "browser-run.log": "a8903cfb4f799f7bb8b4025499682cfbc6160ca71a1ce220dcc53e3c5de34b35",
+      "browser-run.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "raw-1000.json": "914c80c1ac5c45c1c0b36f8459ece87cfdffbff0bf1595dcf7f09462332b3a48",
+      "raw-480.json": "d2315f1cb939b75474efbd1875d928424d28fc2e2fb42517beace1f4330a0b9d",
+      "browser-result.json": "0fb0f6590f7ca9c0a99c2c579cf3ef618de38d1f8696ee726e5c4442efbdec40",
+      "generated-1000.png": "733ba3316ef4f5bed59621f1888ee53b42f18220e93c29dc095e35f2f1a11cf8",
+      "generated-480.png": "f965d62341b41cb55492d8dc51f12f4474d34f7ca00c0a4ec584e9037cae45cd"
+    }
+  },
+  {
+    "label": "canvas-pixels-1817",
+    "outcome": "wide transparent pixel failure",
+    "files": {
+      "target.html": "d83bc6c115d89ab2a98bcaa788d2f2cccec5a98b9d3e3e6ea4c77e622c27fcbf",
+      "browser-test.mjs": "b1a05dc4d5cc692b82626bd1a7eedbc9d8fb071a6d6f80cd0797d14d92e11f4d",
+      "browser-run.log": "7579cb1ee84818fd4aad27c60459100efa400ca37d8b99317801254f56bbe8fe",
+      "browser-run.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "raw-1000.json": "7e458745551277a1a5c05206957f6268783dbcbfcf0f5699598c84e8b4bf6dbb"
+    }
+  },
+  {
+    "label": "canvas-readback-1817",
+    "outcome": "read-oriented 2D still transparent",
+    "files": {
+      "target.html": "d8a06adedcaad01cb20bde89212d733403ddc3d79270bb7a48119ed2451611ac",
+      "browser-test.mjs": "b1a05dc4d5cc692b82626bd1a7eedbc9d8fb071a6d6f80cd0797d14d92e11f4d",
+      "browser-run.log": "9450e404551698316d731b44b82967955788895734072e57f709977c532c3108",
+      "browser-run.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "raw-1000.json": "95fecef5a4f7a0e74ed1fdbaad88d30d3c948ef719cc1c5b5016d70054dca54b"
+    }
+  },
+  {
+    "label": "svg-1818",
+    "outcome": "SVG wide/narrow pixel and input pass",
+    "files": {
+      "target.html": "f210f9bd298548341b1c123bc0e8ca34df3d10ae6f7040a1469f99e115414c2a",
+      "browser-test.mjs": "94a576863c65bb078faa6558f5c0a0bacda0a9a083b04bb132eec64037017019",
+      "verify-pixels.py": "0b699ef773e0c5f0ffd6f2627ff8ae40eb9b1459719c8ac4abe3f5fb7a023081",
+      "browser-run.log": "6b5c9f597092cc081342eb7f466c4bb7f3b903c34997f75eadab00424ccfe8dd",
+      "browser-run.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "raw-1000.json": "03913cfd407a947b3011a5214d9b12fa5db1a4e8ffc08e047c4fd95cda30f0c0",
+      "raw-480.json": "d94571f7a3d757cd3a6f395af6da13ca069e5bd079548145685001d5591e7605",
+      "browser-result.json": "71081c8ef68fd74d689c7a8924347249590a34d76c5f9ffdd1c068a238b4f286",
+      "pixel-result.json": "80343621cfbc658eb9dd8206c7a61215879e23bc78dd72c006607122ac7c692f",
+      "generated-1000.png": "ffd9ea3f090a0a19cf925b4e6c21be69a02e8bb4adc54bf3d243a4da052ed1f4",
+      "generated-480.png": "303b050a4deae705caca0e73be11e8770145f85c4d19f41cb9306c09f19a0603"
+    }
+  }
+]

@@ -1,0 +1,18 @@
+bun test v1.5.0 (9749a871a)
+
+oracle.test.mjs:
+(pass) true stationary release [3.76ms]
+(pass) true cross-target drop at intended 9 then independent click [1.04ms]
+(pass) cancel without held mask never counts as up [0.03ms]
+(pass) cancel with held mask then neutral move never counts [0.06ms]
+(pass) neutral movement without up is missing edge, even followed by late up [0.02ms]
+(pass) untrusted or different pointer up cannot close active press [0.01ms]
+(pass) capture loss clears without click, normal post-up loss does not change result [0.02ms]
+(pass) nonzero release mask not accepted
+(pass) second down does not overwrite first without an edge [0.01ms]
+(pass) fixture scopes plain marker to dedicated button and exports only count [2.34ms]
+
+ 10 pass
+ 0 fail
+ 27 expect() calls
+Ran 10 tests across 1 file. [157.00ms]

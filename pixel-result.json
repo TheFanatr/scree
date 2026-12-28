@@ -1,0 +1,81 @@
+{
+  "pass": true,
+  "screenshots": [
+    {
+      "width": 1000,
+      "frame": 31,
+      "target": [
+        37,
+        79,
+        119
+      ],
+      "marker": [
+        251,
+        235,
+        145
+      ],
+      "heartbeat_pixel": [
+        232,
+        191,
+        51
+      ]
+    },
+    {
+      "width": 1000,
+      "frame": 61,
+      "target": [
+        37,
+        79,
+        119
+      ],
+      "marker": [
+        251,
+        235,
+        145
+      ],
+      "heartbeat_pixel": [
+        102,
+        217,
+        239
+      ]
+    },
+    {
+      "width": 480,
+      "frame": 31,
+      "target": [
+        37,
+        79,
+        119
+      ],
+      "marker": [
+        251,
+        235,
+        145
+      ],
+      "heartbeat_pixel": [
+        232,
+        191,
+        51
+      ]
+    },
+    {
+      "width": 480,
+      "frame": 61,
+      "target": [
+        37,
+        79,
+        119
+      ],
+      "marker": [
+        251,
+        235,
+        145
+      ],
+      "heartbeat_pixel": [
+        102,
+        217,
+        239
+      ]
+    }
+  ]
+}

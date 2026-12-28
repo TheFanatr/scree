@@ -1,0 +1,81 @@
+<!doctype html><meta charset="utf-8"><title>iSS rectangle receiver test</title>
+<style>body{background:#151820;color:white;font:16px system-ui}canvas{outline:2px solid white;touch-action:none;max-width:100%;height:auto;display:block}button{margin:8px}pre{max-height:160px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}</style>
+<h1>iSS rectangle receiver test</h1><p>Static targets. Open on the remote Mac, then interact ONLY through iSS. Export records before closing. No network or general keyboard logging. Only the dedicated plain-A marker counts a key, without recording key text.</p>
+<button id="save">Export receiver log</button><span id="status"></span><button id="key-marker" type="button">Focus this marker, press plain A</button><span id="key-status" aria-live="polite">A markers 0</span><br><canvas width="760" height="430" id="target"></canvas><pre id="log"></pre>
+<script>// AGPL-3.0-or-later. Shared deterministic target geometry and state oracle.
+(function(root){
+const rects=Array.from({length:12},(_,i)=>({id:i+1,x:30+(i%4)*180,y:30+Math.floor(i/4)*130,w:140,h:90}));
+function hit(x,y){return rects.find(r=>x>=r.x&&x<r.x+r.w&&y>=r.y&&y<r.y+r.h)?.id??null}
+function oracle(){
+ let down=null,overflow=false;
+ const events=[],clicks=[],outcomes=[];
+ function end(kind,p,id){
+   if(down!==null)outcomes.push({kind,down:down.target,up:id,downSeq:down.seq,terminalSeq:p.seq,terminalType:p.type,buttons:p.buttons});
+   down=null;
+ }
+ return {events,clicks,outcomes,get overflow(){return overflow},get held(){return down!==null?1:0},
+ accept(p){
+   if(events.length>=100000){overflow=true;down=null;return;}
+   const id=hit(p.x,p.y);events.push({...p,target:id});
+   if(p.trusted!==true||!Number.isInteger(p.pointerId))return;
+   if(p.type==='pointerdown'&&p.button===0&&p.buttons===1){
+     if(down!==null){end('overlap',p,id);return;}
+     down={target:id,pointerId:p.pointerId,seq:p.seq};return;
+   }
+   if(down===null||p.pointerId!==down.pointerId)return;
+   if(p.type==='pointercancel'||p.type==='lostpointercapture'){end('cancelled',p,id);return;}
+   if(p.type==='pointerup'){
+     if(p.button!==0||p.buttons!==0){end('nonprimary-release',p,id);return;}
+     const start=down.target;
+     if(start!==null&&id!==null&&start===id){clicks.push(id);end('stationary-release',p,id);}
+     else if(start!==null&&id!==null)end('cross-target-release',p,id);
+     else end('off-target-release',p,id);
+     return;
+   }
+   if(p.type==='pointermove'&&p.buttons!==1)end(p.buttons===0?'missing-up-neutral':'nonprimary-mask',p,id);
+ }};
+}
+const api={rects,hit,oracle};if(typeof module!=='undefined')module.exports=api;else root.RectOracle=api;
+})(globalThis);
+</script><script>
+const c=document.querySelector('canvas'),ctx=c.getContext('2d'),o=RectOracle.oracle(),rows=[],domClicks=[],start=performance.now();let frame=0, keyMarkers=0, rowsTruncated=false;
+function draw(){ctx.clearRect(0,0,c.width,c.height);for(const r of RectOracle.rects){ctx.fillStyle='#254f77';ctx.fillRect(r.x,r.y,r.w,r.h);ctx.fillStyle='white';ctx.fillText('Target '+r.id+' hits '+o.clicks.filter(x=>x===r.id).length,r.x+8,r.y+40);}ctx.fillStyle='white';ctx.fillText('paint heartbeat '+frame++,30,420);requestAnimationFrame(draw)}draw();
+for(const type of ['pointermove','pointerdown','pointerup','pointercancel','lostpointercapture'])c.addEventListener(type,e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)*c.width/r.width,y=(e.clientY-r.top)*c.height/r.height;const row={seq:rows.length+1,ms:performance.now()-start,type,x,y,buttons:e.buttons,button:e.button,pointerId:e.pointerId,trusted:e.isTrusted,paint:frame,target:RectOracle.hit(x,y)};if(rows.length<100000){rows.push(row);o.accept(row);}else{rowsTruncated=true;}document.querySelector('#status').textContent='events '+rows.length+' stationary '+o.clicks.length+' outcomes '+o.outcomes.length+(rowsTruncated?' · TRUNCATED':'');document.querySelector('#log').textContent=JSON.stringify(rows.slice(-5),null,2);if(type==='pointerdown'&&e.isTrusted)c.setPointerCapture(e.pointerId);});
+c.addEventListener('click',e=>{const r=c.getBoundingClientRect();if(domClicks.length>=100000){rowsTruncated=true;return;}domClicks.push({ms:performance.now()-start,x:(e.clientX-r.left)*c.width/r.width,y:(e.clientY-r.top)*c.height/r.height,target:RectOracle.hit((e.clientX-r.left)*c.width/r.width,(e.clientY-r.top)*c.height/r.height),trusted:e.isTrusted});});
+document.querySelector('#key-marker').addEventListener('keydown',e=>{
+ if(e.isTrusted&&e.key.toLowerCase()==='a'&&!e.repeat&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){
+   e.preventDefault();keyMarkers=Math.min(100000,keyMarkers+1);
+   document.querySelector('#key-status').textContent='A markers '+keyMarkers;
+ }
+});
+document.querySelector('#save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({schema:2,scope:'generated receiver browser edges, not protocol acknowledgment',rowsTruncated,oracleOverflow:o.overflow,keyMarkers,utc:new Date().toISOString(),rects:RectOracle.rects,rows,stationaryReleases:o.clicks,edgeOutcomes:o.outcomes,domClicks},null,2)],{type:'application/json'}));a.download='iss-rect-receiver-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+</script>
+
+
+
+
+
+<script>
+// AGPL-3.0-or-later; fixture-only passive marker, no tracking outside the canvas.
+{
+ const run = 'iss-' + Math.random().toString(36).slice(2,10);
+ let eventSeq = 0; const markers = [];
+ const types = ['pointerdown','pointerup','click','pointercancel','lostpointercapture'];
+ for (const edge of types) c.addEventListener(edge,e=>{
+  const r=c.getBoundingClientRect();
+  const x=(e.clientX-r.left)*c.width/r.width, y=(e.clientY-r.top)*c.height/r.height;
+  const target=RectOracle.hit(x,y);
+  markers.push([run, ++eventSeq, edge, target===null?'none':target,x.toFixed(2),y.toFixed(2),'mask '+e.buttons,e.isTrusted?'trusted':'synthetic'].join(' | '));
+  if (markers.length>3) markers.shift();
+ });
+ const paintTarget = draw;
+ draw = function markerPaint(){
+  paintTarget();
+  ctx.save();
+  ctx.font='10px monospace';
+  ctx.fillStyle='#fbeb91';ctx.fillRect(27,380,701,33);
+  ctx.fillStyle='#161616';(markers.length?markers:['awaiting receiver event']).forEach((m,i)=>ctx.fillText(m,33,390+i*10));
+  ctx.restore();
+ };
+}
+</script>

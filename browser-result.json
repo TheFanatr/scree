@@ -1,0 +1,1087 @@
+{
+  "pass": true,
+  "version": {
+    "protocolVersion": "1.3",
+    "product": "HeadlessChrome/149.0.7827.55",
+    "revision": "@3188f8a607ae7e067593be8aab7f02d2451fec07",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/149.0.7827.55 Safari/537.36",
+    "jsVersion": "14.9.207.21"
+  },
+  "sha": "740feee1773637982e1f549add3c27b7545c9da4fee19e1a95ce5b8946d6cc96",
+  "sizes": [
+    {
+      "width": 1000,
+      "geom": {
+        "left": 8,
+        "top": 318.0625,
+        "width": 760,
+        "height": 430,
+        "viewport": 1000,
+        "scroll": 1000,
+        "heartbeat": 5
+      },
+      "pre": {
+        "rows": [
+          {
+            "seq": 2,
+            "ms": 74.5,
+            "type": "pointerdown",
+            "x": 100,
+            "y": 75,
+            "buttons": 1,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 7,
+            "target": 1
+          },
+          {
+            "seq": 3,
+            "ms": 75.10000002384186,
+            "type": "pointerup",
+            "x": 100,
+            "y": 75,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 7,
+            "target": 1
+          },
+          {
+            "seq": 6,
+            "ms": 82.30000007152557,
+            "type": "pointerdown",
+            "x": 640,
+            "y": 335,
+            "buttons": 1,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 8,
+            "target": 12
+          },
+          {
+            "seq": 8,
+            "ms": 91,
+            "type": "pointerup",
+            "x": 100,
+            "y": 335,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 9,
+            "target": 9
+          },
+          {
+            "seq": 11,
+            "ms": 115.70000004768372,
+            "type": "pointerdown",
+            "x": 100,
+            "y": 205,
+            "buttons": 1,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 12,
+            "target": 5
+          },
+          {
+            "seq": 12,
+            "ms": 116.30000007152557,
+            "type": "pointerup",
+            "x": 100,
+            "y": 205,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 12,
+            "target": 5
+          }
+        ],
+        "outcomes": [
+          {
+            "kind": "stationary-release",
+            "down": 1,
+            "up": 1,
+            "downSeq": 2,
+            "terminalSeq": 3,
+            "terminalType": "pointerup",
+            "buttons": 0
+          },
+          {
+            "kind": "cross-target-release",
+            "down": 12,
+            "up": 9,
+            "downSeq": 6,
+            "terminalSeq": 8,
+            "terminalType": "pointerup",
+            "buttons": 0
+          },
+          {
+            "kind": "stationary-release",
+            "down": 5,
+            "up": 5,
+            "downSeq": 11,
+            "terminalSeq": 12,
+            "terminalType": "pointerup",
+            "buttons": 0
+          }
+        ],
+        "clicks": [
+          1,
+          5
+        ],
+        "dom": 3,
+        "frame": 12,
+        "rowsTruncated": false
+      },
+      "marker": {
+        "key": {
+          "armed": true,
+          "armFocus": true,
+          "focusNow": true,
+          "focusLost": false,
+          "focusLosses": 0,
+          "drop": {
+            "terminalSeq": 8,
+            "paint": 9,
+            "focused": true
+          },
+          "plain": 1,
+          "modified": 1,
+          "postPlain": 1,
+          "postModified": 1,
+          "markers": [
+            {
+              "kind": "plain-A",
+              "modifierMask": 0,
+              "afterDrop": true,
+              "paint": 9,
+              "focus": true
+            },
+            {
+              "kind": "modified-A",
+              "modifierMask": 8,
+              "afterDrop": true,
+              "paint": 9,
+              "focus": true
+            }
+          ],
+          "stopReason": "armed",
+          "keyboardVerdict": "plain-A-delivered"
+        },
+        "frame": 11,
+        "active": "",
+        "visible": "Armed · focus yes · A 1 · modified A 1 · plain-A-delivered"
+      },
+      "evidence": {
+        "schema": 3,
+        "scope": "generated pre-armed receiver browser edges; not protocol acknowledgment",
+        "key": {
+          "armed": true,
+          "armFocus": true,
+          "focusNow": true,
+          "focusLost": false,
+          "focusLosses": 0,
+          "drop": {
+            "terminalSeq": 8,
+            "paint": 9,
+            "focused": true
+          },
+          "plain": 1,
+          "modified": 1,
+          "postPlain": 1,
+          "postModified": 1,
+          "markers": [
+            {
+              "kind": "plain-A",
+              "modifierMask": 0,
+              "afterDrop": true,
+              "paint": 9,
+              "focus": true
+            },
+            {
+              "kind": "modified-A",
+              "modifierMask": 8,
+              "afterDrop": true,
+              "paint": 9,
+              "focus": true
+            }
+          ],
+          "stopReason": "armed",
+          "keyboardVerdict": "plain-A-delivered"
+        },
+        "paintHeartbeat": 12,
+        "rowsTruncated": false,
+        "oracleOverflow": false,
+        "rows": [
+          {
+            "seq": 1,
+            "ms": 73.5,
+            "type": "pointermove",
+            "x": 100,
+            "y": 75,
+            "buttons": 0,
+            "button": -1,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 6,
+            "target": 1
+          },
+          {
+            "seq": 2,
+            "ms": 74.5,
+            "type": "pointerdown",
+            "x": 100,
+            "y": 75,
+            "buttons": 1,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 7,
+            "target": 1
+          },
+          {
+            "seq": 3,
+            "ms": 75.10000002384186,
+            "type": "pointerup",
+            "x": 100,
+            "y": 75,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 7,
+            "target": 1
+          },
+          {
+            "seq": 4,
+            "ms": 75.39999997615814,
+            "type": "lostpointercapture",
+            "x": 100,
+            "y": 75,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 7,
+            "target": 1
+          },
+          {
+            "seq": 5,
+            "ms": 81.70000004768372,
+            "type": "pointermove",
+            "x": 640,
+            "y": 335,
+            "buttons": 0,
+            "button": -1,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 7,
+            "target": 12
+          },
+          {
+            "seq": 6,
+            "ms": 82.30000007152557,
+            "type": "pointerdown",
+            "x": 640,
+            "y": 335,
+            "buttons": 1,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 8,
+            "target": 12
+          },
+          {
+            "seq": 7,
+            "ms": 90,
+            "type": "pointermove",
+            "x": 100,
+            "y": 335,
+            "buttons": 1,
+            "button": -1,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 8,
+            "target": 9
+          },
+          {
+            "seq": 8,
+            "ms": 91,
+            "type": "pointerup",
+            "x": 100,
+            "y": 335,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 9,
+            "target": 9
+          },
+          {
+            "seq": 9,
+            "ms": 91.60000002384186,
+            "type": "lostpointercapture",
+            "x": 100,
+            "y": 335,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 9,
+            "target": 9
+          },
+          {
+            "seq": 10,
+            "ms": 115.10000002384186,
+            "type": "pointermove",
+            "x": 100,
+            "y": 205,
+            "buttons": 0,
+            "button": -1,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 11,
+            "target": 5
+          },
+          {
+            "seq": 11,
+            "ms": 115.70000004768372,
+            "type": "pointerdown",
+            "x": 100,
+            "y": 205,
+            "buttons": 1,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 12,
+            "target": 5
+          },
+          {
+            "seq": 12,
+            "ms": 116.30000007152557,
+            "type": "pointerup",
+            "x": 100,
+            "y": 205,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 12,
+            "target": 5
+          },
+          {
+            "seq": 13,
+            "ms": 116.60000002384186,
+            "type": "lostpointercapture",
+            "x": 100,
+            "y": 205,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 12,
+            "target": 5
+          }
+        ],
+        "stationaryReleases": [
+          1,
+          5
+        ],
+        "edgeOutcomes": [
+          {
+            "kind": "stationary-release",
+            "down": 1,
+            "up": 1,
+            "downSeq": 2,
+            "terminalSeq": 3,
+            "terminalType": "pointerup",
+            "buttons": 0
+          },
+          {
+            "kind": "cross-target-release",
+            "down": 12,
+            "up": 9,
+            "downSeq": 6,
+            "terminalSeq": 8,
+            "terminalType": "pointerup",
+            "buttons": 0
+          },
+          {
+            "kind": "stationary-release",
+            "down": 5,
+            "up": 5,
+            "downSeq": 11,
+            "terminalSeq": 12,
+            "terminalType": "pointerup",
+            "buttons": 0
+          }
+        ],
+        "domClicks": [
+          {
+            "ms": 75.60000002384186,
+            "x": 100,
+            "y": 74.9375,
+            "target": 1,
+            "trusted": true
+          },
+          {
+            "ms": 91.89999997615814,
+            "x": 100,
+            "y": 334.9375,
+            "target": 9,
+            "trusted": true
+          },
+          {
+            "ms": 116.89999997615814,
+            "x": 100,
+            "y": 204.9375,
+            "target": 5,
+            "trusted": true
+          }
+        ]
+      },
+      "pixels": {
+        "rect": "#254f77",
+        "marker": "#fbeb91",
+        "heart": "#66d9ef",
+        "frame": 14,
+        "labels": [
+          "Target 1 hits 1",
+          "Target 2 hits 0",
+          "Target 3 hits 0",
+          "Target 4 hits 0",
+          "Target 5 hits 1",
+          "Target 6 hits 0",
+          "Target 7 hits 0",
+          "Target 8 hits 0",
+          "Target 9 hits 0",
+          "Target 10 hits 0",
+          "Target 11 hits 0",
+          "Target 12 hits 0"
+        ]
+      },
+      "shots": [
+        {
+          "name": "generated-1000-e8bf33.png",
+          "frame": 31,
+          "fill": "#e8bf33"
+        },
+        {
+          "name": "generated-1000-66d9ef.png",
+          "frame": 61,
+          "fill": "#66d9ef"
+        }
+      ],
+      "modified": {
+        "armed": true,
+        "armFocus": true,
+        "focusNow": true,
+        "focusLost": false,
+        "focusLosses": 0,
+        "drop": {
+          "terminalSeq": 4,
+          "paint": 11,
+          "focused": true
+        },
+        "plain": 0,
+        "modified": 1,
+        "postPlain": 0,
+        "postModified": 1,
+        "markers": [
+          {
+            "kind": "modified-A",
+            "modifierMask": 8,
+            "afterDrop": true,
+            "paint": 11,
+            "focus": true
+          }
+        ],
+        "stopReason": "armed",
+        "keyboardVerdict": "modified-A-delivered"
+      },
+      "lost": {
+        "armed": true,
+        "armFocus": true,
+        "focusNow": true,
+        "focusLost": false,
+        "focusLosses": 0,
+        "drop": {
+          "terminalSeq": 4,
+          "paint": 11,
+          "focused": true
+        },
+        "plain": 0,
+        "modified": 0,
+        "postPlain": 0,
+        "postModified": 0,
+        "markers": [],
+        "stopReason": "armed",
+        "keyboardVerdict": "no-A-observed-yet"
+      },
+      "reopened": {
+        "armed": true,
+        "armFocus": true,
+        "focusNow": true,
+        "focusLost": true,
+        "focusLosses": 1,
+        "drop": {
+          "terminalSeq": 4,
+          "paint": 11,
+          "focused": true
+        },
+        "plain": 0,
+        "modified": 0,
+        "postPlain": 0,
+        "postModified": 0,
+        "markers": [],
+        "stopReason": "armed",
+        "keyboardVerdict": "missing-A-indeterminate-focus"
+      },
+      "nativeFocusTransitionVerified": false,
+      "focusLossControl": "synthetic blur state control, actual focus transition unverified"
+    },
+    {
+      "width": 480,
+      "geom": {
+        "left": 8,
+        "top": 392.0625,
+        "width": 464,
+        "height": 262.515625,
+        "viewport": 480,
+        "scroll": 480,
+        "heartbeat": 8
+      },
+      "pre": {
+        "rows": [
+          {
+            "seq": 2,
+            "ms": 67.09999990463257,
+            "type": "pointerdown",
+            "x": 100.00000591935783,
+            "y": 74.99998139991668,
+            "buttons": 1,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 10,
+            "target": 1
+          },
+          {
+            "seq": 3,
+            "ms": 69.19999992847443,
+            "type": "pointerup",
+            "x": 100.00000591935783,
+            "y": 74.99998139991668,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 10,
+            "target": 1
+          },
+          {
+            "seq": 6,
+            "ms": 75.19999992847443,
+            "type": "pointerdown",
+            "x": 640.0000078924771,
+            "y": 335.0000302251354,
+            "buttons": 1,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 11,
+            "target": 12
+          },
+          {
+            "seq": 8,
+            "ms": 84,
+            "type": "pointerup",
+            "x": 100.00000591935783,
+            "y": 335.0000302251354,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 12,
+            "target": 9
+          },
+          {
+            "seq": 11,
+            "ms": 108.29999995231628,
+            "type": "pointerdown",
+            "x": 100.00000591935783,
+            "y": 204.9999558248021,
+            "buttons": 1,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 15,
+            "target": 5
+          },
+          {
+            "seq": 12,
+            "ms": 109.5,
+            "type": "pointerup",
+            "x": 100.00000591935783,
+            "y": 204.9999558248021,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 15,
+            "target": 5
+          }
+        ],
+        "outcomes": [
+          {
+            "kind": "stationary-release",
+            "down": 1,
+            "up": 1,
+            "downSeq": 2,
+            "terminalSeq": 3,
+            "terminalType": "pointerup",
+            "buttons": 0
+          },
+          {
+            "kind": "cross-target-release",
+            "down": 12,
+            "up": 9,
+            "downSeq": 6,
+            "terminalSeq": 8,
+            "terminalType": "pointerup",
+            "buttons": 0
+          },
+          {
+            "kind": "stationary-release",
+            "down": 5,
+            "up": 5,
+            "downSeq": 11,
+            "terminalSeq": 12,
+            "terminalType": "pointerup",
+            "buttons": 0
+          }
+        ],
+        "clicks": [
+          1,
+          5
+        ],
+        "dom": 3,
+        "frame": 15,
+        "rowsTruncated": false
+      },
+      "marker": {
+        "key": {
+          "armed": true,
+          "armFocus": true,
+          "focusNow": true,
+          "focusLost": false,
+          "focusLosses": 0,
+          "drop": {
+            "terminalSeq": 8,
+            "paint": 12,
+            "focused": true
+          },
+          "plain": 1,
+          "modified": 1,
+          "postPlain": 1,
+          "postModified": 1,
+          "markers": [
+            {
+              "kind": "plain-A",
+              "modifierMask": 0,
+              "afterDrop": true,
+              "paint": 12,
+              "focus": true
+            },
+            {
+              "kind": "modified-A",
+              "modifierMask": 8,
+              "afterDrop": true,
+              "paint": 12,
+              "focus": true
+            }
+          ],
+          "stopReason": "armed",
+          "keyboardVerdict": "plain-A-delivered"
+        },
+        "frame": 14,
+        "active": "",
+        "visible": "Armed · focus yes · A 1 · modified A 1 · plain-A-delivered"
+      },
+      "evidence": {
+        "schema": 3,
+        "scope": "generated pre-armed receiver browser edges; not protocol acknowledgment",
+        "key": {
+          "armed": true,
+          "armFocus": true,
+          "focusNow": true,
+          "focusLost": false,
+          "focusLosses": 0,
+          "drop": {
+            "terminalSeq": 8,
+            "paint": 12,
+            "focused": true
+          },
+          "plain": 1,
+          "modified": 1,
+          "postPlain": 1,
+          "postModified": 1,
+          "markers": [
+            {
+              "kind": "plain-A",
+              "modifierMask": 0,
+              "afterDrop": true,
+              "paint": 12,
+              "focus": true
+            },
+            {
+              "kind": "modified-A",
+              "modifierMask": 8,
+              "afterDrop": true,
+              "paint": 12,
+              "focus": true
+            }
+          ],
+          "stopReason": "armed",
+          "keyboardVerdict": "plain-A-delivered"
+        },
+        "paintHeartbeat": 15,
+        "rowsTruncated": false,
+        "oracleOverflow": false,
+        "rows": [
+          {
+            "seq": 1,
+            "ms": 65.79999995231628,
+            "type": "pointermove",
+            "x": 100.00000591935783,
+            "y": 74.99998139991668,
+            "buttons": 0,
+            "button": -1,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 9,
+            "target": 1
+          },
+          {
+            "seq": 2,
+            "ms": 67.09999990463257,
+            "type": "pointerdown",
+            "x": 100.00000591935783,
+            "y": 74.99998139991668,
+            "buttons": 1,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 10,
+            "target": 1
+          },
+          {
+            "seq": 3,
+            "ms": 69.19999992847443,
+            "type": "pointerup",
+            "x": 100.00000591935783,
+            "y": 74.99998139991668,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 10,
+            "target": 1
+          },
+          {
+            "seq": 4,
+            "ms": 69.79999995231628,
+            "type": "lostpointercapture",
+            "x": 100.00000591935783,
+            "y": 74.99998139991668,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 10,
+            "target": 1
+          },
+          {
+            "seq": 5,
+            "ms": 74,
+            "type": "pointermove",
+            "x": 640.0000078924771,
+            "y": 335.0000302251354,
+            "buttons": 0,
+            "button": -1,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 10,
+            "target": 12
+          },
+          {
+            "seq": 6,
+            "ms": 75.19999992847443,
+            "type": "pointerdown",
+            "x": 640.0000078924771,
+            "y": 335.0000302251354,
+            "buttons": 1,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 11,
+            "target": 12
+          },
+          {
+            "seq": 7,
+            "ms": 82.39999997615814,
+            "type": "pointermove",
+            "x": 100.00000591935783,
+            "y": 335.0000302251354,
+            "buttons": 1,
+            "button": -1,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 11,
+            "target": 9
+          },
+          {
+            "seq": 8,
+            "ms": 84,
+            "type": "pointerup",
+            "x": 100.00000591935783,
+            "y": 335.0000302251354,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 12,
+            "target": 9
+          },
+          {
+            "seq": 9,
+            "ms": 85,
+            "type": "lostpointercapture",
+            "x": 100.00000591935783,
+            "y": 335.0000302251354,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 12,
+            "target": 9
+          },
+          {
+            "seq": 10,
+            "ms": 107.29999995231628,
+            "type": "pointermove",
+            "x": 100.00000591935783,
+            "y": 204.9999558248021,
+            "buttons": 0,
+            "button": -1,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 14,
+            "target": 5
+          },
+          {
+            "seq": 11,
+            "ms": 108.29999995231628,
+            "type": "pointerdown",
+            "x": 100.00000591935783,
+            "y": 204.9999558248021,
+            "buttons": 1,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 15,
+            "target": 5
+          },
+          {
+            "seq": 12,
+            "ms": 109.5,
+            "type": "pointerup",
+            "x": 100.00000591935783,
+            "y": 204.9999558248021,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 15,
+            "target": 5
+          },
+          {
+            "seq": 13,
+            "ms": 110.09999990463257,
+            "type": "lostpointercapture",
+            "x": 100.00000591935783,
+            "y": 204.9999558248021,
+            "buttons": 0,
+            "button": 0,
+            "pointerId": 1,
+            "trusted": true,
+            "paint": 15,
+            "target": 5
+          }
+        ],
+        "stationaryReleases": [
+          1,
+          5
+        ],
+        "edgeOutcomes": [
+          {
+            "kind": "stationary-release",
+            "down": 1,
+            "up": 1,
+            "downSeq": 2,
+            "terminalSeq": 3,
+            "terminalType": "pointerup",
+            "buttons": 0
+          },
+          {
+            "kind": "cross-target-release",
+            "down": 12,
+            "up": 9,
+            "downSeq": 6,
+            "terminalSeq": 8,
+            "terminalType": "pointerup",
+            "buttons": 0
+          },
+          {
+            "kind": "stationary-release",
+            "down": 5,
+            "up": 5,
+            "downSeq": 11,
+            "terminalSeq": 12,
+            "terminalType": "pointerup",
+            "buttons": 0
+          }
+        ],
+        "domClicks": [
+          {
+            "ms": 70.29999995231628,
+            "x": 99.91379310344827,
+            "y": 73.60752336170466,
+            "target": 1,
+            "trusted": true
+          },
+          {
+            "ms": 85.5,
+            "x": 99.91379310344827,
+            "y": 334.04916374025356,
+            "target": 9,
+            "trusted": true
+          },
+          {
+            "ms": 110.69999992847443,
+            "x": 99.91379310344827,
+            "y": 204.64734242009405,
+            "target": 5,
+            "trusted": true
+          }
+        ]
+      },
+      "pixels": {
+        "rect": "#254f77",
+        "marker": "#fbeb91",
+        "heart": "#66d9ef",
+        "frame": 17,
+        "labels": [
+          "Target 1 hits 1",
+          "Target 2 hits 0",
+          "Target 3 hits 0",
+          "Target 4 hits 0",
+          "Target 5 hits 1",
+          "Target 6 hits 0",
+          "Target 7 hits 0",
+          "Target 8 hits 0",
+          "Target 9 hits 0",
+          "Target 10 hits 0",
+          "Target 11 hits 0",
+          "Target 12 hits 0"
+        ]
+      },
+      "shots": [
+        {
+          "name": "generated-480-e8bf33.png",
+          "frame": 31,
+          "fill": "#e8bf33"
+        },
+        {
+          "name": "generated-480-66d9ef.png",
+          "frame": 61,
+          "fill": "#66d9ef"
+        }
+      ],
+      "modified": {
+        "armed": true,
+        "armFocus": true,
+        "focusNow": true,
+        "focusLost": false,
+        "focusLosses": 0,
+        "drop": {
+          "terminalSeq": 4,
+          "paint": 11,
+          "focused": true
+        },
+        "plain": 0,
+        "modified": 1,
+        "postPlain": 0,
+        "postModified": 1,
+        "markers": [
+          {
+            "kind": "modified-A",
+            "modifierMask": 8,
+            "afterDrop": true,
+            "paint": 11,
+            "focus": true
+          }
+        ],
+        "stopReason": "armed",
+        "keyboardVerdict": "modified-A-delivered"
+      },
+      "lost": {
+        "armed": true,
+        "armFocus": true,
+        "focusNow": true,
+        "focusLost": false,
+        "focusLosses": 0,
+        "drop": {
+          "terminalSeq": 4,
+          "paint": 12,
+          "focused": true
+        },
+        "plain": 0,
+        "modified": 0,
+        "postPlain": 0,
+        "postModified": 0,
+        "markers": [],
+        "stopReason": "armed",
+        "keyboardVerdict": "no-A-observed-yet"
+      },
+      "reopened": {
+        "armed": true,
+        "armFocus": true,
+        "focusNow": true,
+        "focusLost": true,
+        "focusLosses": 1,
+        "drop": {
+          "terminalSeq": 4,
+          "paint": 12,
+          "focused": true
+        },
+        "plain": 0,
+        "modified": 0,
+        "postPlain": 0,
+        "postModified": 0,
+        "markers": [],
+        "stopReason": "armed",
+        "keyboardVerdict": "missing-A-indeterminate-focus"
+      },
+      "nativeFocusTransitionVerified": false,
+      "focusLossControl": "synthetic blur state control, actual focus transition unverified"
+    }
+  ],
+  "scope": "isolated headless generated receiver; no iSS connection/live input; actual focus loss unverified if synthetic control used",
+  "remote": false
+}

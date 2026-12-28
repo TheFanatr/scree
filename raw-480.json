@@ -1,0 +1,397 @@
+{
+  "geom": {
+    "left": 8,
+    "top": 392.0625,
+    "width": 464,
+    "height": 262.515625,
+    "viewport": 480,
+    "scroll": 480,
+    "heartbeat": 8
+  },
+  "pre": {
+    "rows": [
+      {
+        "seq": 2,
+        "ms": 67.09999990463257,
+        "type": "pointerdown",
+        "x": 100.00000591935783,
+        "y": 74.99998139991668,
+        "buttons": 1,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 10,
+        "target": 1
+      },
+      {
+        "seq": 3,
+        "ms": 69.19999992847443,
+        "type": "pointerup",
+        "x": 100.00000591935783,
+        "y": 74.99998139991668,
+        "buttons": 0,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 10,
+        "target": 1
+      },
+      {
+        "seq": 6,
+        "ms": 75.19999992847443,
+        "type": "pointerdown",
+        "x": 640.0000078924771,
+        "y": 335.0000302251354,
+        "buttons": 1,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 11,
+        "target": 12
+      },
+      {
+        "seq": 8,
+        "ms": 84,
+        "type": "pointerup",
+        "x": 100.00000591935783,
+        "y": 335.0000302251354,
+        "buttons": 0,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 12,
+        "target": 9
+      },
+      {
+        "seq": 11,
+        "ms": 108.29999995231628,
+        "type": "pointerdown",
+        "x": 100.00000591935783,
+        "y": 204.9999558248021,
+        "buttons": 1,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 15,
+        "target": 5
+      },
+      {
+        "seq": 12,
+        "ms": 109.5,
+        "type": "pointerup",
+        "x": 100.00000591935783,
+        "y": 204.9999558248021,
+        "buttons": 0,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 15,
+        "target": 5
+      }
+    ],
+    "outcomes": [
+      {
+        "kind": "stationary-release",
+        "down": 1,
+        "up": 1,
+        "downSeq": 2,
+        "terminalSeq": 3,
+        "terminalType": "pointerup",
+        "buttons": 0
+      },
+      {
+        "kind": "cross-target-release",
+        "down": 12,
+        "up": 9,
+        "downSeq": 6,
+        "terminalSeq": 8,
+        "terminalType": "pointerup",
+        "buttons": 0
+      },
+      {
+        "kind": "stationary-release",
+        "down": 5,
+        "up": 5,
+        "downSeq": 11,
+        "terminalSeq": 12,
+        "terminalType": "pointerup",
+        "buttons": 0
+      }
+    ],
+    "clicks": [
+      1,
+      5
+    ],
+    "dom": 3,
+    "frame": 15,
+    "rowsTruncated": false
+  },
+  "evidence": {
+    "schema": 3,
+    "scope": "generated pre-armed receiver browser edges; not protocol acknowledgment",
+    "key": {
+      "armed": true,
+      "armFocus": true,
+      "focusNow": true,
+      "focusLost": false,
+      "focusLosses": 0,
+      "drop": {
+        "terminalSeq": 8,
+        "paint": 12,
+        "focused": true
+      },
+      "plain": 1,
+      "modified": 1,
+      "postPlain": 1,
+      "postModified": 1,
+      "markers": [
+        {
+          "kind": "plain-A",
+          "modifierMask": 0,
+          "afterDrop": true,
+          "paint": 12,
+          "focus": true
+        },
+        {
+          "kind": "modified-A",
+          "modifierMask": 8,
+          "afterDrop": true,
+          "paint": 12,
+          "focus": true
+        }
+      ],
+      "stopReason": "armed",
+      "keyboardVerdict": "plain-A-delivered"
+    },
+    "paintHeartbeat": 15,
+    "rowsTruncated": false,
+    "oracleOverflow": false,
+    "rows": [
+      {
+        "seq": 1,
+        "ms": 65.79999995231628,
+        "type": "pointermove",
+        "x": 100.00000591935783,
+        "y": 74.99998139991668,
+        "buttons": 0,
+        "button": -1,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 9,
+        "target": 1
+      },
+      {
+        "seq": 2,
+        "ms": 67.09999990463257,
+        "type": "pointerdown",
+        "x": 100.00000591935783,
+        "y": 74.99998139991668,
+        "buttons": 1,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 10,
+        "target": 1
+      },
+      {
+        "seq": 3,
+        "ms": 69.19999992847443,
+        "type": "pointerup",
+        "x": 100.00000591935783,
+        "y": 74.99998139991668,
+        "buttons": 0,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 10,
+        "target": 1
+      },
+      {
+        "seq": 4,
+        "ms": 69.79999995231628,
+        "type": "lostpointercapture",
+        "x": 100.00000591935783,
+        "y": 74.99998139991668,
+        "buttons": 0,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 10,
+        "target": 1
+      },
+      {
+        "seq": 5,
+        "ms": 74,
+        "type": "pointermove",
+        "x": 640.0000078924771,
+        "y": 335.0000302251354,
+        "buttons": 0,
+        "button": -1,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 10,
+        "target": 12
+      },
+      {
+        "seq": 6,
+        "ms": 75.19999992847443,
+        "type": "pointerdown",
+        "x": 640.0000078924771,
+        "y": 335.0000302251354,
+        "buttons": 1,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 11,
+        "target": 12
+      },
+      {
+        "seq": 7,
+        "ms": 82.39999997615814,
+        "type": "pointermove",
+        "x": 100.00000591935783,
+        "y": 335.0000302251354,
+        "buttons": 1,
+        "button": -1,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 11,
+        "target": 9
+      },
+      {
+        "seq": 8,
+        "ms": 84,
+        "type": "pointerup",
+        "x": 100.00000591935783,
+        "y": 335.0000302251354,
+        "buttons": 0,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 12,
+        "target": 9
+      },
+      {
+        "seq": 9,
+        "ms": 85,
+        "type": "lostpointercapture",
+        "x": 100.00000591935783,
+        "y": 335.0000302251354,
+        "buttons": 0,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 12,
+        "target": 9
+      },
+      {
+        "seq": 10,
+        "ms": 107.29999995231628,
+        "type": "pointermove",
+        "x": 100.00000591935783,
+        "y": 204.9999558248021,
+        "buttons": 0,
+        "button": -1,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 14,
+        "target": 5
+      },
+      {
+        "seq": 11,
+        "ms": 108.29999995231628,
+        "type": "pointerdown",
+        "x": 100.00000591935783,
+        "y": 204.9999558248021,
+        "buttons": 1,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 15,
+        "target": 5
+      },
+      {
+        "seq": 12,
+        "ms": 109.5,
+        "type": "pointerup",
+        "x": 100.00000591935783,
+        "y": 204.9999558248021,
+        "buttons": 0,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 15,
+        "target": 5
+      },
+      {
+        "seq": 13,
+        "ms": 110.09999990463257,
+        "type": "lostpointercapture",
+        "x": 100.00000591935783,
+        "y": 204.9999558248021,
+        "buttons": 0,
+        "button": 0,
+        "pointerId": 1,
+        "trusted": true,
+        "paint": 15,
+        "target": 5
+      }
+    ],
+    "stationaryReleases": [
+      1,
+      5
+    ],
+    "edgeOutcomes": [
+      {
+        "kind": "stationary-release",
+        "down": 1,
+        "up": 1,
+        "downSeq": 2,
+        "terminalSeq": 3,
+        "terminalType": "pointerup",
+        "buttons": 0
+      },
+      {
+        "kind": "cross-target-release",
+        "down": 12,
+        "up": 9,
+        "downSeq": 6,
+        "terminalSeq": 8,
+        "terminalType": "pointerup",
+        "buttons": 0
+      },
+      {
+        "kind": "stationary-release",
+        "down": 5,
+        "up": 5,
+        "downSeq": 11,
+        "terminalSeq": 12,
+        "terminalType": "pointerup",
+        "buttons": 0
+      }
+    ],
+    "domClicks": [
+      {
+        "ms": 70.29999995231628,
+        "x": 99.91379310344827,
+        "y": 73.60752336170466,
+        "target": 1,
+        "trusted": true
+      },
+      {
+        "ms": 85.5,
+        "x": 99.91379310344827,
+        "y": 334.04916374025356,
+        "target": 9,
+        "trusted": true
+      },
+      {
+        "ms": 110.69999992847443,
+        "x": 99.91379310344827,
+        "y": 204.64734242009405,
+        "target": 5,
+        "trusted": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+60 |   }
+61 |   assert(shots[1].frame>shots[0].frame);
+62 |   // Fresh receiver document: no plain event may be inferred from a modified A.
+63 |   const fresh=async()=>{await c('Page.navigate',{url:'data:text/html;base64,'+html.toString('base64')});let ok=false;for(let n=0;n<70;n++){try{ok=await expr("typeof keySnapshot==='function' && frame>2 && !keySnapshot().armed");if(ok)break}catch{};await new Promise(r=>setTimeout(r,50))}assert(ok,'fresh receiver not ready');const a=await expr("(()=>{const r=document.querySelector('#key-marker').getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2}})()");await event('mouseMoved',a,'none',0);await event('mousePressed',a,'left',1);await event('mouseReleased',a,'left',0);assert.equal((await expr('keySnapshot()')).armed,true);await event('mouseMoved',point(12),'none',0);await event('mousePressed',point(12),'left',1);await event('mouseMoved',point(9),'left',1);await event('mouseReleased',point(9),'left',0);assert((await expr('keySnapshot()')).drop);};
+64 |   await fresh();await key('A','KeyA',65,8);const modified=await expr('keySnapshot()');assert.equal(modified.postPlain,0);assert.equal(modified.postModified,1);assert.equal(modified.keyboardVerdict,'modified-A-delivered');
+65 |   await fresh();const {targetId:other}=await call('Target.createTarget',{url:'about:blank'});await call('Target.activateTarget',{targetId:other});let lost;for(let n=0;n<30;n++){lost=await expr('keySnapshot()');if(!lost.focusNow&&lost.focusLost)break;await new Promise(r=>setTimeout(r,30))}assert.equal(lost.focusNow,false);assert.equal(lost.focusLost,true);assert.equal(lost.postPlain,0);assert.equal(lost.postModified,0);assert.equal(lost.keyboardVerdict,'missing-A-indeterminate-focus');await call('Target.closeTarget',{targetId:other});await call('Target.activateTarget',{targetId});const reopened=await expr('keySnapshot()');assert.equal(reopened.focusLost,true);assert.equal(reopened.keyboardVerdict,'missing-A-indeterminate-focus');
+
+AssertionError: Expected values to be strictly equal:
+
+true !== false
+
+ generatedMessage: true,
+     actual: true,
+   expected: false,
+   operator: "strictEqual",
+       diff: "simple",
+       code: "ERR_ASSERTION"
+
+      at /Users/oava-o/iSS-Generated-Receiver-Prearmed-1621/browser-test.mjs:65:297
+
+Bun v1.5.0 (macOS arm64)

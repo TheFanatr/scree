@@ -1,0 +1,101 @@
+<!doctype html><meta charset="utf-8"><title>iSS rectangle receiver — pre-armed A test</title>
+<style>body{background:#151820;color:white;font:16px system-ui}svg#target{outline:2px solid white;touch-action:none;max-width:100%;height:auto;display:block;background:#151820}button{margin:8px}#status{display:block;height:1.5em;line-height:1.5em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#key-status{display:block;min-height:3.2em;max-height:3.2em;line-height:1.5em;overflow-wrap:anywhere}pre{max-height:160px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}</style>
+<h1>iSS rectangle receiver — pre-armed A test</h1><p>Generated scratch page only. On the receiver, arm once before the remote drag. Drop 12 onto 9, press A immediately (no refocus), then click 5. Plain and modified A are distinct; other keys are ignored. Focus loss makes a missing key inconclusive. The receiver can export locally even if iSS input has failed.</p>
+<button id="save">Export receiver log</button><span id="status"></span><button id="key-marker" type="button">Arm receiver A test (90 sec)</button><span id="key-status" aria-live="polite">Not armed · A 0 · modified A 0</span><br><svg width="760" height="430" viewBox="0 0 760 430" id="target" role="img" aria-label="Generated rectangle targets and paint heartbeat"><g id="tiles"></g><rect id="heartbeat-pixel" x="725" y="410" width="14" height="14"></rect><text id="heartbeat" x="30" y="420" fill="white" font-size="12"></text><g id="marker-layer"><rect x="27" y="380" width="701" height="33" fill="#fbeb91"></rect><text id="marker0" x="33" y="390" fill="#161616" font-size="10" font-family="monospace">awaiting receiver event</text><text id="marker1" x="33" y="400" fill="#161616" font-size="10" font-family="monospace"></text><text id="marker2" x="33" y="410" fill="#161616" font-size="10" font-family="monospace"></text></g></svg><pre id="log"></pre>
+<script>// AGPL-3.0-or-later. Shared deterministic target geometry and state oracle.
+(function(root){
+const rects=Array.from({length:12},(_,i)=>({id:i+1,x:30+(i%4)*180,y:30+Math.floor(i/4)*130,w:140,h:90}));
+function hit(x,y){return rects.find(r=>x>=r.x&&x<r.x+r.w&&y>=r.y&&y<r.y+r.h)?.id??null}
+function oracle(){
+ let down=null,overflow=false;
+ const events=[],clicks=[],outcomes=[];
+ function end(kind,p,id){
+   if(down!==null)outcomes.push({kind,down:down.target,up:id,downSeq:down.seq,terminalSeq:p.seq,terminalType:p.type,buttons:p.buttons});
+   down=null;
+ }
+ return {events,clicks,outcomes,get overflow(){return overflow},get held(){return down!==null?1:0},
+ accept(p){
+   if(events.length>=100000){overflow=true;down=null;return;}
+   const id=hit(p.x,p.y);events.push({...p,target:id});
+   if(p.trusted!==true||!Number.isInteger(p.pointerId))return;
+   if(p.type==='pointerdown'&&p.button===0&&p.buttons===1){
+     if(down!==null){end('overlap',p,id);return;}
+     down={target:id,pointerId:p.pointerId,seq:p.seq};return;
+   }
+   if(down===null||p.pointerId!==down.pointerId)return;
+   if(p.type==='pointercancel'||p.type==='lostpointercapture'){end('cancelled',p,id);return;}
+   if(p.type==='pointerup'){
+     if(p.button!==0||p.buttons!==0){end('nonprimary-release',p,id);return;}
+     const start=down.target;
+     if(start!==null&&id!==null&&start===id){clicks.push(id);end('stationary-release',p,id);}
+     else if(start!==null&&id!==null)end('cross-target-release',p,id);
+     else end('off-target-release',p,id);
+     return;
+   }
+   if(p.type==='pointermove'&&p.buttons!==1)end(p.buttons===0?'missing-up-neutral':'nonprimary-mask',p,id);
+ }};
+}
+const api={rects,hit,oracle};if(typeof module!=='undefined')module.exports=api;else root.RectOracle=api;
+})(globalThis);
+</script><script>
+const c=document.querySelector('svg#target'),o=RectOracle.oracle(),rows=[],domClicks=[],start=performance.now(),W=760,H=430;let frame=0, rowsTruncated=false;
+const ns="http://www.w3.org/2000/svg",labels=new Map();
+for(const box of RectOracle.rects){
+ const rect=document.createElementNS(ns,"rect"),text=document.createElementNS(ns,"text");
+ for(const [k,v] of Object.entries({x:box.x,y:box.y,width:box.w,height:box.h,fill:"#254f77","data-target-id":box.id}))rect.setAttribute(k,v);
+ for(const [k,v] of Object.entries({x:box.x+8,y:box.y+40,fill:"white","font-size":12}))text.setAttribute(k,v);
+ document.querySelector("#tiles").append(rect,text);labels.set(box.id,text);
+}
+function draw(){for(const [id,label] of labels){label.textContent="Target "+id+" hits "+o.clicks.filter(x=>x===id).length;}
+ document.querySelector("#heartbeat").textContent="paint heartbeat "+frame;
+ document.querySelector("#heartbeat-pixel").setAttribute("fill",Math.floor(frame/30)%2?"#e8bf33":"#66d9ef");
+ frame++;requestAnimationFrame(draw);
+}
+draw();
+for(const type of ['pointermove','pointerdown','pointerup','pointercancel','lostpointercapture'])c.addEventListener(type,e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)*W/r.width,y=(e.clientY-r.top)*H/r.height;const row={seq:rows.length+1,ms:performance.now()-start,type,x,y,buttons:e.buttons,button:e.button,pointerId:e.pointerId,trusted:e.isTrusted,paint:frame,target:RectOracle.hit(x,y)};if(rows.length<100000){rows.push(row);o.accept(row);}else{rowsTruncated=true;}document.querySelector('#status').textContent='events '+rows.length+' stationary '+o.clicks.length+' outcomes '+o.outcomes.length+(rowsTruncated?' · TRUNCATED':'');document.querySelector('#log').textContent=JSON.stringify(rows.slice(-5),null,2);if(type==='pointerdown'&&e.isTrusted)c.setPointerCapture(e.pointerId);});
+c.addEventListener('click',e=>{const r=c.getBoundingClientRect();if(domClicks.length>=100000){rowsTruncated=true;return;}domClicks.push({ms:performance.now()-start,x:(e.clientX-r.left)*W/r.width,y:(e.clientY-r.top)*H/r.height,target:RectOracle.hit((e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height),trusted:e.isTrusted});});
+// AGPL-3.0-or-later. Dedicated bounded test, no general keyboard record.
+const armButton=document.querySelector('#key-marker'),keyStatus=document.querySelector('#key-status');
+const keyTest={armed:false,expires:0,armFrame:0,armFocus:false,focusLost:false,drop:null,plain:0,modified:0,postPlain:0,postModified:0,markers:[],focusLosses:0,stopReason:'not-armed'};
+const isFocused=()=>document.hasFocus()&&document.visibilityState==='visible';
+function keySnapshot(){return {armed:keyTest.armed,armFocus:keyTest.armFocus,focusNow:isFocused(),focusLost:keyTest.focusLost,focusLosses:keyTest.focusLosses,drop:keyTest.drop,plain:keyTest.plain,modified:keyTest.modified,postPlain:keyTest.postPlain,postModified:keyTest.postModified,markers:keyTest.markers.slice(),stopReason:keyTest.stopReason,keyboardVerdict:keyTest.postPlain>0?'plain-A-delivered':keyTest.postModified>0?'modified-A-delivered':keyTest.focusLost||!keyTest.armFocus||!isFocused()?'missing-A-indeterminate-focus':keyTest.drop?'no-A-observed-yet':'awaiting-drop'};}
+function refreshKeyStatus(){const k=keySnapshot();keyStatus.textContent=(k.armed?'Armed':'Not armed')+' · focus '+(k.focusNow?'yes':'no')+' · A '+k.postPlain+' · modified A '+k.postModified+' · '+k.keyboardVerdict;}
+function stopKey(reason){keyTest.armed=false;keyTest.stopReason=reason;clearTimeout(keyTest.timer);refreshKeyStatus();}
+armButton.addEventListener('click',e=>{if(!e.isTrusted)return;if(keyTest.armed||keyTest.armFrame!==0)return;keyTest.armFrame=frame||1;keyTest.armFocus=isFocused();keyTest.armed=keyTest.armFocus;keyTest.stopReason=keyTest.armFocus?'armed':'focus-not-verified';if(keyTest.armed){keyTest.expires=performance.now()+90000;keyTest.timer=setTimeout(()=>stopKey('expired'),90000);armButton.disabled=true;}refreshKeyStatus();});
+function markFocus(){if(keyTest.armed&&!isFocused()){keyTest.focusLost=true;keyTest.focusLosses=Math.min(8,keyTest.focusLosses+1);}if(keyTest.armFrame)refreshKeyStatus();}
+window.addEventListener('blur',()=>{if(keyTest.armed){keyTest.focusLost=true;keyTest.focusLosses=Math.min(8,keyTest.focusLosses+1);}refreshKeyStatus();});
+window.addEventListener('focus',markFocus);document.addEventListener('visibilitychange',markFocus);
+c.addEventListener('pointerup',()=>{if(!keyTest.armed||keyTest.drop)return;const r=o.outcomes.at(-1);if(r?.kind==='cross-target-release'&&r.down===12&&r.up===9&&r.buttons===0){keyTest.drop={terminalSeq:r.terminalSeq,paint:frame,focused:isFocused()};if(!keyTest.drop.focused)keyTest.focusLost=true;refreshKeyStatus();}});
+document.addEventListener('keydown',e=>{if(!keyTest.armed||performance.now()>=keyTest.expires||!e.isTrusted||e.repeat||!isFocused())return;
+ if(e.code!=='KeyA'&&e.key.toLowerCase()!=='a')return;
+ const mask=(e.altKey?1:0)|(e.ctrlKey?2:0)|(e.metaKey?4:0)|(e.shiftKey?8:0),post=keyTest.drop!==null;
+ e.preventDefault();if(mask){keyTest.modified++;if(post)keyTest.postModified++;}else{keyTest.plain++;if(post)keyTest.postPlain++;}
+ keyTest.markers.push({kind:mask?'modified-A':'plain-A',modifierMask:mask,afterDrop:post,paint:frame,focus:isFocused()});
+ if(keyTest.markers.length>=8)stopKey('marker-limit');else refreshKeyStatus();
+},true);
+refreshKeyStatus();
+window.issReceiverEvidence=()=>({schema:3,scope:'generated pre-armed receiver browser edges; not protocol acknowledgment',key:keySnapshot(),paintHeartbeat:frame,rowsTruncated,oracleOverflow:o.overflow,rows:rows.slice(),stationaryReleases:o.clicks.slice(),edgeOutcomes:o.outcomes.slice(),domClicks:domClicks.slice()});
+document.querySelector('#save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({...window.issReceiverEvidence(),utc:new Date().toISOString(),rects:RectOracle.rects},null,2)],{type:'application/json'}));a.download='iss-rect-receiver-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+</script>
+
+
+
+
+
+<script>
+// AGPL-3.0-or-later; fixture-only passive marker, no tracking outside the canvas.
+{
+ const run = 'iss-' + Math.random().toString(36).slice(2,10);
+ let eventSeq = 0; const markers = [];
+ const types = ['pointerdown','pointerup','click','pointercancel','lostpointercapture'];
+ for (const edge of types) c.addEventListener(edge,e=>{
+  const r=c.getBoundingClientRect();
+  const x=(e.clientX-r.left)*W/r.width, y=(e.clientY-r.top)*H/r.height;
+  const target=RectOracle.hit(x,y);
+  markers.push([run, ++eventSeq, edge, target===null?'none':target,x.toFixed(2),y.toFixed(2),'mask '+e.buttons,e.isTrusted?'trusted':'synthetic'].join(' | '));
+  if (markers.length>3) markers.shift();
+  for(let i=0;i<3;i++)document.querySelector("#marker"+i).textContent=markers[i]||"";
+ });
+
+}
+</script>

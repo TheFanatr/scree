@@ -1,0 +1,72 @@
+[
+  {
+    "relative": ".gitattributes",
+    "size": 9,
+    "sha": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  {
+    "relative": "LICENSE",
+    "size": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  {
+    "relative": "log.exit",
+    "size": 3,
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354"
+  },
+  {
+    "relative": "log.stdout",
+    "size": 146,
+    "sha": "94670D3CB7780F46C7540A960B0B7B582CBE10CD85F2D2351B34862022A10B2C"
+  },
+  {
+    "relative": "patch.py",
+    "size": 7305,
+    "sha": "85D7D679C5547A3567D8836EDD85377469CBCA9DB78074B162B0850ACD2200F5"
+  },
+  {
+    "relative": "queue.exit",
+    "size": 3,
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354"
+  },
+  {
+    "relative": "queue.stdout",
+    "size": 291,
+    "sha": "93FB2DD2EE0AD443B86396A1AA6D9482360F63479BDE86897B2D5E180686FA8B"
+  },
+  {
+    "relative": "README.md",
+    "size": 857,
+    "sha": "EA3DE8B0EDDD8FEA2E167F48391C9D6250B6A487152AD09B3D20A88F661DF387"
+  },
+  {
+    "relative": "src/isharescreen/gui/connect.py",
+    "size": 70216,
+    "sha": "04B18F13F88C2262D0874B7B6A5739EE01327E84BC455385961DA119DDAE932F"
+  },
+  {
+    "relative": "sse.exit",
+    "size": 3,
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354"
+  },
+  {
+    "relative": "sse.stdout",
+    "size": 169,
+    "sha": "084C4D4B24874DBD59647B9C2E5EF27D9AB7F63239BA8652EE38A836498D691D"
+  },
+  {
+    "relative": "test-log-projection.mjs",
+    "size": 2022,
+    "sha": "0985C713D6043E9AAB654C68CAFD7F06AAC28CF5F41A95A9DFA9E1FF9B21BA9F"
+  },
+  {
+    "relative": "test-retention.py",
+    "size": 1701,
+    "sha": "B394E4907CD3403E3D92C23D46ED7D778B7653743089E4B172DBFBF7D9F7220C"
+  },
+  {
+    "relative": "test-sse-loopback.py",
+    "size": 2066,
+    "sha": "716F78921B6A56E8E4FC21E7065D5D4CCBBB181CE41F4C0CA1AEE160787C186E"
+  }
+]

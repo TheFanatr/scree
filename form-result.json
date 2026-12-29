@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "stages": [
+    {
+      "version": "candidate",
+      "stage": "save",
+      "pass": true
+    },
+    {
+      "version": "31",
+      "stage": "rollback",
+      "pass": true
+    },
+    {
+      "version": "candidate",
+      "stage": "reopen",
+      "pass": true
+    }
+  ],
+  "actual_hosted_claim": false,
+  "remote": false
+}

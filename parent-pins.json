@@ -1,0 +1,26 @@
+{
+  "legacyFull": "548fdd6ad2ae05599415581b5f74c885da49c8be",
+  "rollbackProof": "4b998e1fe0405b22aa1efaf6396f48336060550f",
+  "actualProfile": false,
+  "matrix": "4F0CB099AC4EA961413FFDB9D0C86E33293F94AA86C265BCCD9DFB66677499F2",
+  "attempts": [
+    {
+      "stderrSha": "679550A7996594B7162B3CF0F929D246901B58FBFF407EC796C95AD622444FE7",
+      "phase": "initial",
+      "cause": "path and descriptor ctime differ on Windows; use comparable birthtime",
+      "exit": "1"
+    },
+    {
+      "stderrSha": "D929384884C4AC5F9D5EE5C511BC8453911E7BF549FD4F585D8F1C39024FABD1",
+      "phase": "sandbox",
+      "cause": "sandbox denied generated hardlink; retried via normal exact escalation",
+      "exit": "1"
+    }
+  ],
+  "candidateSource": "A615CDBD29B9FC473C4476F1115D75AE301F13D9B24AF3ADC4A328AFE7B3916F",
+  "offered": false,
+  "liveConnection": false,
+  "parentRuntime": "4ebdd8a65ea801ae49929c6a0a66eb84ddc89f94",
+  "unchangedForm": "A414CA7220565A48284DE098F86077F4E1CCDE34F2D04857669F6C1B07F7E0DA",
+  "parentSource": "B0CE945A9703A9750038A470575AA98E05FEF5CE02A6E288230C5D974995BF44"
+}

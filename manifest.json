@@ -1,0 +1,67 @@
+[
+  {
+    "path": ".gitattributes",
+    "size": 9,
+    "sha256": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  {
+    "path": "compat-retry-native.exit",
+    "size": 3,
+    "sha256": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354"
+  },
+  {
+    "path": "compat-retry-native.stdout",
+    "size": 1543,
+    "sha256": "8683ECF07F0D071F56722B4B87B1E34601DE4A2FAFA8E1B31AF5DEFE87DABB2D"
+  },
+  {
+    "path": "Compatibility-Form-Proof.py",
+    "size": 3193,
+    "sha256": "BA758C199D06D58FA7E314CB69DE3D3273A7B621A0B3D5B886FFB7FE43D47D5A"
+  },
+  {
+    "path": "Compatibility-Proof.py",
+    "size": 6644,
+    "sha256": "FE58145105A7A7F917CE5F1632FAC6C8E2DB2557B9650F2B716CEF47E6F44650"
+  },
+  {
+    "path": "form-result.json",
+    "size": 362,
+    "sha256": "167EDF64AB3EC2CB3C4F966C39DCD210BB0236AAF33BADF5653C72E7BAAEBFD4"
+  },
+  {
+    "path": "form.exit",
+    "size": 3,
+    "sha256": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354"
+  },
+  {
+    "path": "form.stdout",
+    "size": 62,
+    "sha256": "8BA20AC7E563FBD974CB27D69F22AA9514C5B3F5F58D3DA2E3F37780B18AE499"
+  },
+  {
+    "path": "LICENSE",
+    "size": 34523,
+    "sha256": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  {
+    "path": "parent-pins.json",
+    "size": 1115,
+    "sha256": "9C0E397E108783117D1B558E48B40816ACFC35BBC626D7B7E4FFB9AE65F981FB"
+  },
+  {
+    "path": "README.md",
+    "size": 1221,
+    "sha256": "1BBA57797E0D6A23E821D92B85224D36A2753B8EEB93237300F08B1A99D21B2D"
+  },
+  {
+    "path": "result.json",
+    "size": 1622,
+    "sha256": "CE8E6DF3731526554DFB4F203DD3CF945D1939E15BB5A52016DE6E2FB70CD96C"
+  },
+  {
+    "path": "src/isharescreen/gui/workspace_settings.py",
+    "size": 9909,
+    "sha256": "A615CDBD29B9FC473C4476F1115D75AE301F13D9B24AF3ADC4A328AFE7B3916F"
+  }
+]

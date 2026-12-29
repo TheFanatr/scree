@@ -1,0 +1,33 @@
+PASS browser legacy read no migration
+PASS browser .31 base prefill
+PASS browser .32 fallback base readable
+PASS browser compatible viewer reopened
+PASS browser no secret fields
+PASS browser old .32 inline read no mutation
+PASS browser explicit .32 legacy migration
+PASS separate legacy read no migration
+PASS separate .31 base prefill
+PASS separate .32 fallback base readable
+PASS separate compatible viewer reopened
+PASS separate no secret fields
+PASS separate old .32 inline read no mutation
+PASS separate explicit .32 legacy migration
+PASS hosted legacy read no migration
+PASS hosted .31 base prefill
+PASS hosted .32 fallback base readable
+PASS hosted compatible viewer reopened
+PASS hosted no secret fields
+PASS hosted old .32 inline read no mutation
+PASS hosted explicit .32 legacy migration
+PASS legacy same-byte atomic rewrite changes base incarnation
+PASS same-byte legacy rewrite invalidates hosted companion and CAS
+PASS stale writer refuses without changing base
+PASS old bytes restored by legacy writes cannot revive stale hosted
+PASS same content in another workspace cannot reuse hosted companion
+PASS changed companion invalidates stale CAS
+PASS companion failure is not reported as success
+PASS partial publication preserves compatible base, old companion inert
+PASS malformed companion refuses without destroying base
+PASS linked companion refused, legacy still reads base
+PASS legacy lock serializes compatible writer
+ALL 32 version compatibility checks; no real workspace or remote session

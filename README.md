@@ -1,0 +1,1 @@
+AGPL iShareScreen input drain and focused native panel source. Combined actual hidden HWND/WGPU/user-only pipe and actual RFB encoder generated session passed tab-switch release, retained resize and refocus. Focused panel WndProc source compiled with five actual inherited tests; direct focused dispatch test next. No real socket or actual user input. Parent 34148c56.

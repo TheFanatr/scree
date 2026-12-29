@@ -1,0 +1,62 @@
+[
+  {
+    "relative": "LocalWorkspaceForm.cs",
+    "size": 10656,
+    "sha": "4795EECD7412A2C475A8CBDD2D2FA656566CB275F12452770E7EB4A4AD895E2C"
+  },
+  {
+    "relative": "OwnedViewerAdmission.cs",
+    "size": 2120,
+    "sha": "B922B8F71AC2E59E26EDEC811B96F21086BB0313D83C9D355DAD484FAB7ACB1A"
+  },
+  {
+    "relative": "PreviewWorkspace.cs",
+    "size": 9676,
+    "sha": "F31A888206E8A38C062C7C600812C7A8D4BE96B107CF2B17B405B2AD2B8D0B6E"
+  },
+  {
+    "relative": "Program.cs",
+    "size": 17973,
+    "sha": "FB53743EFF2ECA09ECE2CCBA15B79EE78C42BCCD2196EA6B4FC550B55461792E"
+  },
+  {
+    "relative": "RecoveryWitness.cs",
+    "size": 4494,
+    "sha": "121627200609A8D4073CDAE02F6FBDD57C15CB2C0C91E8F939058E5A4CF7B195"
+  },
+  {
+    "relative": "TracePreviewLauncher.csproj",
+    "size": 746,
+    "sha": "CD58AE04478DCF1AFFDE668ACE7FDE2EADE34BADC6F5037E2780416D631EEE6D"
+  },
+  {
+    "relative": "connect.py",
+    "size": 70297,
+    "sha": "BEBA89058529AEAE9C568AA67F39D69586F629305CCFCEB5696624F40214257F"
+  },
+  {
+    "relative": "build.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "relative": "native-test.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "relative": "recovery-result.txt",
+    "size": 180,
+    "sha": "BBE140CAAE3D2B51FE06A6D567BE80F23693DA97381355A197814CA42F132DC2"
+  },
+  {
+    "relative": "before/LocalWorkspaceForm.cs",
+    "size": 10239,
+    "sha": "6EF4DF8C38F9D86B18123FE8B1C420B73169A0DDEA6D188F0BF838F0641A69AC"
+  },
+  {
+    "relative": "LICENSE",
+    "size": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  }
+]

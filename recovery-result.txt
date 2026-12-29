@@ -1,0 +1,1 @@
+PASS isolated actual WebView2 ProcessFailed=RenderProcessExited; scoped dashboard retry, old control disposed, independent viewer unchanged, controls normal/narrow. Generated-only.

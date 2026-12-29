@@ -1,0 +1,127 @@
+[
+  {
+    "file": ".gitattributes",
+    "size": 9,
+    "sha": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  {
+    "file": "build.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "first-failure-public-receipt.json",
+    "size": 375,
+    "sha": "82942AFADF9CA87624C1EE251ADBCFB8CE2EB210471146DA5D526DAA401B219B"
+  },
+  {
+    "file": "generated-peer-retry.py",
+    "size": 6936,
+    "sha": "8B4217D0BE61EE8018A513A421CF60C97ADDB41848D4081385E86CF62AAC9A66"
+  },
+  {
+    "file": "generated-peer.py",
+    "size": 6813,
+    "sha": "52C226F4631014177AD2A86E31E079E09B5C9C93A25994FFC297956CC4719DFA"
+  },
+  {
+    "file": "LICENSE",
+    "size": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  {
+    "file": "LocalWorkspaceForm.cs",
+    "size": 5393,
+    "sha": "500AA9E166EC1E124589ED6E3472752BA6CD4C54B956CCB377DF077C60422C0E"
+  },
+  {
+    "file": "NuGet.Config",
+    "size": 73,
+    "sha": "E497501960554D323EEF45860C14474958ACCD1AE7F3AE6F95B10E4C1D340401"
+  },
+  {
+    "file": "OwnedViewerAdmission.cs",
+    "size": 2008,
+    "sha": "D71EF69D57DAF1A5020966D41A8ECFDDF008F2927268D78B80D1BCBA4BC1AF3A"
+  },
+  {
+    "file": "peer-retry.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "peer-retry.stderr",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "file": "peer-retry.stdout",
+    "size": 197,
+    "sha": "62D5602BDC22F8D841A43343EF08AA4EEB617166D1D711E2E7B7405DE3F20760"
+  },
+  {
+    "file": "peer.exit",
+    "size": 1,
+    "sha": "6B86B273FF34FCE19D6B804EFF5A3F5747ADA4EAA22F1D49C01E52DDB7875B4B"
+  },
+  {
+    "file": "peer.stdout",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "file": "Program.cs",
+    "size": 3599,
+    "sha": "5031B0B9C09CE0B84220FAB6EAF62EE39B066ED95E55423961214A6A175FC246"
+  },
+  {
+    "file": "README.md",
+    "size": 1182,
+    "sha": "DBDA7A132BEBA16461BAE9E52CBB6800D64922648770CF6CE1664100F532E854"
+  },
+  {
+    "file": "TracePreviewLauncher.csproj",
+    "size": 746,
+    "sha": "CD58AE04478DCF1AFFDE668ACE7FDE2EADE34BADC6F5037E2780416D631EEE6D"
+  },
+  {
+    "file": "native-wt-proof-retry/native-wt-result.txt",
+    "size": 144,
+    "sha": "31B0CBB88DA56EB1E8AAA3E535070EE9BFFD591816E65A35D789E93490E6D9F6"
+  },
+  {
+    "file": "native-wt-proof-retry/native.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "native-wt-proof-retry/native.stderr",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "file": "native-wt-proof-retry/native.stdout",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "file": "native-wt-proof-retry/transport-0-480.png",
+    "size": 22899,
+    "sha": "4E8CF2F34497607D1C8834D0E25B363912A864B0C6BCDD9782C4429117E65B3B"
+  },
+  {
+    "file": "native-wt-proof-retry/transport-0-830.png",
+    "size": 21708,
+    "sha": "BE12113131ECEDCB85E2052FE7E3F886C640C3405A6E3D71CC66788D7DB3380B"
+  },
+  {
+    "file": "native-wt-proof-retry/transport-1-480.png",
+    "size": 22882,
+    "sha": "9A27C5BCFC5B978C4BA020512DD19074FDBE6E8063E95A4BC916518B4CB99D34"
+  },
+  {
+    "file": "native-wt-proof-retry/transport-1-830.png",
+    "size": 21696,
+    "sha": "AAC664981472318295C88E0F3F7A1C1D40CD56294C9C7505A7D1991D5BD7DF87"
+  }
+]

@@ -1,0 +1,1 @@
+PASS actual scoped WebView2, two exact owned origins, TLS hash WebTransport stream/datagram handshake and echo, wide/narrow, other tab retained.

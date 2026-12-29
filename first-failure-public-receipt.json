@@ -1,0 +1,6 @@
+{
+  "raw_error_retained_locally": true,
+  "cause": "Windows subprocess audit hook saw None for executable and refused before native process creation. Both generated peers closed. Retry explicitly pins dotnet executable and exact generated argument.",
+  "raw_error_sha256": "936BC8CBAFAB6CA7B54698A17F3B24581E643A86CF05D263C5B2CC15753F9A35",
+  "raw_error_bytes": 5860
+}

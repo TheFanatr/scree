@@ -1,0 +1,197 @@
+[
+  {
+    "file": ".gitattributes",
+    "size": 9,
+    "sha": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  {
+    "file": "LICENSE",
+    "size": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  {
+    "file": "README.md",
+    "size": 1413,
+    "sha": "1CC99701B81C2A5A913CB9A46A443AFA042F8FDEA5412F24B58482754D1E2879"
+  },
+  {
+    "file": "initial/build.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "initial/generated-video-peer.py",
+    "size": 5891,
+    "sha": "75256782522409492A18ACBD92C5FBC0AB0AA76C15E5512F74DF0C0A4879EABB"
+  },
+  {
+    "file": "initial/LocalWorkspaceForm.cs",
+    "size": 5393,
+    "sha": "500AA9E166EC1E124589ED6E3472752BA6CD4C54B956CCB377DF077C60422C0E"
+  },
+  {
+    "file": "initial/NuGet.Config",
+    "size": 73,
+    "sha": "E497501960554D323EEF45860C14474958ACCD1AE7F3AE6F95B10E4C1D340401"
+  },
+  {
+    "file": "initial/OwnedViewerAdmission.cs",
+    "size": 2008,
+    "sha": "D71EF69D57DAF1A5020966D41A8ECFDDF008F2927268D78B80D1BCBA4BC1AF3A"
+  },
+  {
+    "file": "initial/peer.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "initial/peer.stderr",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "file": "initial/peer.stdout",
+    "size": 257,
+    "sha": "05CC0347403C3FB084AE85F6ACB87876FF5EBA4FC69BA46FBCE9582BC5C2F7AE"
+  },
+  {
+    "file": "initial/Program.cs",
+    "size": 4118,
+    "sha": "E1E6233BB61EF407874B96153B23FB66355CD06FA6461092C7FDD98F69021CD4"
+  },
+  {
+    "file": "initial/TracePreviewLauncher.csproj",
+    "size": 746,
+    "sha": "CD58AE04478DCF1AFFDE668ACE7FDE2EADE34BADC6F5037E2780416D631EEE6D"
+  },
+  {
+    "file": "initial/native-video-proof/native-video-result.txt",
+    "size": 145,
+    "sha": "FEFDFE7C410AD3142D562786E216885B2BB8D18ABB13D30DA085A7A70A2F0C0F"
+  },
+  {
+    "file": "initial/native-video-proof/native.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "initial/native-video-proof/native.stderr",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "file": "initial/native-video-proof/native.stdout",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "file": "initial/native-video-proof/video-0-480.png",
+    "size": 7374,
+    "sha": "5906AB770C667A3C29AB0BD3901DAFA8885F108EE155CCEEB32C14C7B5927E94"
+  },
+  {
+    "file": "initial/native-video-proof/video-0-830.png",
+    "size": 14113,
+    "sha": "C4730D61A35D77541BA3308220C8C8559EDB0D158746014EACA36C385B272A1E"
+  },
+  {
+    "file": "initial/native-video-proof/video-1-480.png",
+    "size": 7376,
+    "sha": "4A24690D2C14AC1415F897683FD351C34F9F4079F7080ADCF2246F469FD56F3B"
+  },
+  {
+    "file": "initial/native-video-proof/video-1-830.png",
+    "size": 14612,
+    "sha": "B4982A3ACA3EB1A8E4AB68EDACE9A79BA138DFAA25E4830FA15F5C91C04F5CBF"
+  },
+  {
+    "file": "responsive/build.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "responsive/generated-video-peer.py",
+    "size": 5891,
+    "sha": "75256782522409492A18ACBD92C5FBC0AB0AA76C15E5512F74DF0C0A4879EABB"
+  },
+  {
+    "file": "responsive/LocalWorkspaceForm.cs",
+    "size": 7940,
+    "sha": "34AA42199C5BF0FF3040755939F356AEAD741B6CA115DC38FF60F4722E5D4FB7"
+  },
+  {
+    "file": "responsive/NuGet.Config",
+    "size": 73,
+    "sha": "E497501960554D323EEF45860C14474958ACCD1AE7F3AE6F95B10E4C1D340401"
+  },
+  {
+    "file": "responsive/OwnedViewerAdmission.cs",
+    "size": 2008,
+    "sha": "D71EF69D57DAF1A5020966D41A8ECFDDF008F2927268D78B80D1BCBA4BC1AF3A"
+  },
+  {
+    "file": "responsive/peer.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "responsive/peer.stderr",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "file": "responsive/peer.stdout",
+    "size": 257,
+    "sha": "05CC0347403C3FB084AE85F6ACB87876FF5EBA4FC69BA46FBCE9582BC5C2F7AE"
+  },
+  {
+    "file": "responsive/Program.cs",
+    "size": 4491,
+    "sha": "19FA0938FE8FF23AC0A9AA0B294BB45E068013B1BCC8E5E620CD62BBFAACB8A3"
+  },
+  {
+    "file": "responsive/TracePreviewLauncher.csproj",
+    "size": 746,
+    "sha": "CD58AE04478DCF1AFFDE668ACE7FDE2EADE34BADC6F5037E2780416D631EEE6D"
+  },
+  {
+    "file": "responsive/native-video-proof/native-video-result.txt",
+    "size": 145,
+    "sha": "FEFDFE7C410AD3142D562786E216885B2BB8D18ABB13D30DA085A7A70A2F0C0F"
+  },
+  {
+    "file": "responsive/native-video-proof/native.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "responsive/native-video-proof/native.stderr",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "file": "responsive/native-video-proof/native.stdout",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "file": "responsive/native-video-proof/video-0-480.png",
+    "size": 17849,
+    "sha": "98F126AC7D7129ADADA87446A895AD783FD9EBBDFA594BCFFE9C82B92185E86D"
+  },
+  {
+    "file": "responsive/native-video-proof/video-0-830.png",
+    "size": 19370,
+    "sha": "75520375E3797A14502F5F5E5B201B694DE8D7D69AD44D2EFAD988B0A6D844BC"
+  },
+  {
+    "file": "responsive/native-video-proof/video-1-480.png",
+    "size": 15271,
+    "sha": "C548A1DB2E0AC27FB96B7A6AB1A44BCAFC94A54F48C9FC856C05CE4A7A73E7F7"
+  },
+  {
+    "file": "responsive/native-video-proof/video-1-830.png",
+    "size": 16620,
+    "sha": "BCB7F2EEE0163486564596265AA7BDFB93048FAEA736496F23FA8C1D3052FCFF"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  ".gitattributes": {
+    "len": 9,
+    "sha": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  "before/HostedClaimWitness.cs.before-initial-sync.txt": {
+    "len": 3407,
+    "sha": "62397AA0270D3BFAF6917562CCE265491E6DF3D9F40FB843C7D2C209069C42E0"
+  },
+  "before/HostedClaimWitness.cs.before-selection.txt": {
+    "len": 3259,
+    "sha": "54F1301871AE90B03731D8193079F3C0DF4079A0F5D24998E90E6C4E114D39AE"
+  },
+  "before/HostedViewerSurface.cs.before-initial-sync.txt": {
+    "len": 3485,
+    "sha": "F2FF58F3E9D07D47172ACFE360A8A6D7E35FDFB106412C2CF768311812CD2E59"
+  },
+  "before/HostedViewerSurface.cs.before-selection.txt": {
+    "len": 3233,
+    "sha": "6E19E221A94F64A367CB2014EC8D0960C5B5B14EE2A366C84A2121942FAAEC69"
+  },
+  "before/PreviewWorkspace.cs.before-initial-sync.txt": {
+    "len": 11939,
+    "sha": "CA376EE8B8281255D189BE77CA1B90287E8BB096A6788E039CE9E29E0CD7A7A8"
+  },
+  "before/PreviewWorkspace.cs.before-selection.txt": {
+    "len": 11647,
+    "sha": "9B6CFA6A59D0657E14E28E9EA1313394D368657674FBEFE2983B234B5855C6EC"
+  },
+  "before/Program.cs.before-initial-sync.txt": {
+    "len": 23034,
+    "sha": "DABB9975B330D2C3B71C4B6DAB890BF296D42982317BD3E651950AEE22491F36"
+  },
+  "before/Program.cs.before-selection.txt": {
+    "len": 22939,
+    "sha": "344C66902A3371CF1AE6CAA71DBF0862DA73E056119BE74B315408D7DC73F52F"
+  },
+  "HostedClaimWitness.cs": {
+    "len": 3579,
+    "sha": "A326362212E6B5793D63C07BBEDEDBC36FF8063BAB4CB4F3440A11356349C263"
+  },
+  "HostedViewerSurface.cs": {
+    "len": 3680,
+    "sha": "6FF2FB01D2A7CF5269D8396343482484EF627138EC9A048A81909BB6783F7CE2"
+  },
+  "LICENSE": {
+    "len": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  "NuGet.Config": {
+    "len": 73,
+    "sha": "E497501960554D323EEF45860C14474958ACCD1AE7F3AE6F95B10E4C1D340401"
+  },
+  "PreviewWorkspace.cs": {
+    "len": 12015,
+    "sha": "F4B573822AA312C29BBEEA51960DC31B7D637AF998CD60155EF3DC595E0A510B"
+  },
+  "Program.cs": {
+    "len": 23064,
+    "sha": "C806477F0E6AD8C899E55373031FFB62C33ED51D846054D9B9E1CBF49E35FE4A"
+  },
+  "README.md": {
+    "len": 816,
+    "sha": "95D3F62801B612686092D57EC62D388B950FD41CD92C0C99202F893A5A5294FC"
+  },
+  "TracePreviewLauncher.csproj": {
+    "len": 746,
+    "sha": "CD58AE04478DCF1AFFDE668ACE7FDE2EADE34BADC6F5037E2780416D631EEE6D"
+  }
+}

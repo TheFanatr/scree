@@ -1,0 +1,67 @@
+"""Opt-in display-only bridge from an existing desktop renderer owner.
+
+No connection creation, capture, input forwarding or remote actions. The
+ordinary desktop remains the only interactive viewer; this component does not
+claim to be a complete multi-session workspace.
+"""
+from .native_workspace_host import WorkspaceHost
+
+class DesktopWorkspaceBinding:
+    def __init__(self,adapter,device,source,crop,*,visible=True):
+        frames=source.current
+        if not frames.has_frame:raise ValueError("No decoded presentation")
+        self.source=source;self.frames=frames;self.revision=frames.revision
+        self.crops={"full":None}
+        if crop is not None:self.crops["primary"]=crop
+        self.host=WorkspaceHost(adapter,device,visible=False,readonly=True,slots=(("full","Full canvas"),("primary","Primary view")) if crop is not None else (("full","Full canvas"),))
+        try:
+            if self.host.surface.format!=frames.renderer._surface_format:raise ValueError("Native presentation format mismatch")
+            for key,c in self.crops.items():self.host.put_source(key,source,crop=c)
+            self.host.view_reopener=self._reopen
+            if visible:
+                from .native_workspace_host import show
+                show(self.host.hwnd,5)
+        except BaseException:
+            self.host.close();raise
+
+    def poll(self):
+        return self.host.poll()
+
+    def _reopen(self,key):
+        # A click between decoder generation replacement and owner update is
+        # not authorized to guess a new crop, nor to reuse the old canvas.
+        frames=self.source.current
+        if not self.host.hwnd or key in self.host.sources or key not in self.crops or frames is not self.frames or not frames.has_frame:
+            return False
+        crop=self.crops[key]
+        if key=="primary" and crop is None:return False
+        self.host.put_source(key,self.source,crop=crop)
+        return True
+
+    def update(self,crop):
+        if not self.host.hwnd:return False
+        frames=self.source.current
+        if not frames.has_frame:
+            if self.frames is not frames:self.host.redraw()
+            return True
+        # Keep the declared slots even when the user has closed all of them.
+        declared={k:None if k=="full" else crop for k in self.host.labels}
+        opened={k:declared[k] for k in self.host.sources}
+        if "primary" in opened and crop is None:
+            raise ValueError("Primary view scope no longer available")
+        if self.frames is not frames:
+            if opened:self.host.rebind_source(self.source,self.frames.ticket,opened)
+            self.frames=frames;self.crops=declared;self.revision=frames.revision
+        else:
+            # Only a closed view can adopt a new explicit crop without
+            # mutating an existing presentation ticket.
+            if any(opened[k]!=self.crops.get(k) for k in opened):
+                raise ValueError("Primary view scope changed")
+            self.crops=declared
+            if frames.revision!=self.revision:
+                selected=self.host.active
+                if selected is not None:self.host.refresh_presentation(selected,self.host.presentation_ticket(selected))
+                self.revision=frames.revision
+        return True
+
+    def close(self):self.host.close()

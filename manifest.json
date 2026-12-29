@@ -1,0 +1,62 @@
+[
+  {
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0",
+    "size": 34523,
+    "relative": "LICENSE"
+  },
+  {
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "size": 3,
+    "relative": "projection.exit"
+  },
+  {
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "size": 0,
+    "relative": "projection.stderr"
+  },
+  {
+    "sha": "C1DFEE9E6258CBED81D864ADAC0148F6855BE1D0FDFC443A06E84B85BD5F71AD",
+    "size": 90,
+    "relative": "projection.stdout"
+  },
+  {
+    "sha": "B496B81D5893E0BB6ECF66507D7F30299C838F0BE6A39DDAA8B462DD38719741",
+    "size": 616,
+    "relative": "README.md"
+  },
+  {
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "size": 3,
+    "relative": "stats.exit"
+  },
+  {
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "size": 0,
+    "relative": "stats.stderr"
+  },
+  {
+    "sha": "7C8756CD524803199000378E4C392130E8D3C7D2AF331ED590C2780AA4EBF624",
+    "size": 99,
+    "relative": "stats.stdout"
+  },
+  {
+    "sha": "F2368D30D8DBA6F1258F59C2719DFCEC7E3C0CAE8830C9B1965726E34F9FE44E",
+    "size": 1266,
+    "relative": "test-control-projection.mjs"
+  },
+  {
+    "sha": "C905F64CDA350128259E0A963F7FE317DE18107ED1C944AA00049F1DC67A6E22",
+    "size": 1816,
+    "relative": "test-control-stats.py"
+  },
+  {
+    "sha": "342E6B71ACCE7249AB0997EAB559206D2E38760E11BE6AAF7B00B37F997700ED",
+    "size": 91530,
+    "relative": "src/isharescreen/frontend/wt/server.py"
+  },
+  {
+    "sha": "9E943F7066645D82CDD99C53AD72E0395E33BA1A7D6347061850185833D114E2",
+    "size": 79260,
+    "relative": "src/isharescreen/frontend/wt/static/index.html"
+  }
+]

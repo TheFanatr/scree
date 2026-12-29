@@ -1,0 +1,1 @@
+PASS actual GLFW hidden callback chaining, five local requests, no focus theft, retained demand coalescing, hidden/no-frame gating, bounded retry, stale submission; AST parses actual app and trace. No real session or physical scanout.

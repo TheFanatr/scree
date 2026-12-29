@@ -1,0 +1,62 @@
+[
+  {
+    "relative": "src/isharescreen/frontend/desktop/app.py",
+    "size": 79365,
+    "sha": "1184EBC4CC53FE2857D09CB4EF1BD911170D86E7EFD26C7A5C24424933CD79D1"
+  },
+  {
+    "relative": "src/isharescreen/frontend/desktop/retained_repaint.py",
+    "size": 2196,
+    "sha": "5428B750E718FB158D191A67A8C85B8437F0CCB2FE488D73ECC3E2287DB1901E"
+  },
+  {
+    "relative": "src/isharescreen/proxy/presentation_trace.py",
+    "size": 4122,
+    "sha": "1F2B4C4A586B1E462E96AB346BBC67B66FE21137B4C608353DCF495257C2E559"
+  },
+  {
+    "relative": "test-repaint.py",
+    "size": 2752,
+    "sha": "8307AB798DE4A93A57BA46BD0CC0257C5B2CABCEF9E93F8811EB363D8D9FAE98"
+  },
+  {
+    "relative": "test-native-gpu-repaint.py",
+    "size": 2823,
+    "sha": "428ADE0B44DE3568189BCBCC195C505A97E872C096916D64B1FB4176BF735965"
+  },
+  {
+    "relative": "test.stdout",
+    "size": 236,
+    "sha": "17B3D09C302F5E218BF5BB7C8E3FC1B5EECC4DE42AD1A3C8A27075044E816FC1"
+  },
+  {
+    "relative": "test.stderr",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "relative": "test.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "relative": "gpu.stdout",
+    "size": 177,
+    "sha": "AE3EE781EA7C12D2FDE48A86D01CDDF8DC82E77F43FBFBEE55459BE3B26A0472"
+  },
+  {
+    "relative": "gpu.stderr",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "relative": "gpu.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "relative": "LICENSE",
+    "size": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  }
+]

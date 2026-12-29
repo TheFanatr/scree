@@ -1,0 +1,1 @@
+PASS real hidden RenderCanvas and WGPU retained tile submitted twice with identical decoded revision; synthetic drawable transition, no physical scan-out assertion or network.

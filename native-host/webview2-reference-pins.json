@@ -1,0 +1,14 @@
+[
+  {
+    "scope": "vendor package reference only; not redistributed",
+    "size": 649832,
+    "sha": "E6C517412C245C0F0D65FC494D4F7BF883EBA3CFD7023C3F66CC1FE774EC0A22",
+    "name": "Microsoft.Web.WebView2.Core.dll"
+  },
+  {
+    "scope": "vendor package reference only; not redistributed",
+    "size": 39528,
+    "sha": "D7F597DB7B483F412DF4319E626971454BD784D59C5F700D23CB01F5F3539074",
+    "name": "Microsoft.Web.WebView2.WinForms.dll"
+  }
+]

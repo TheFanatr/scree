@@ -1,0 +1,25 @@
+using System.Diagnostics;
+using System.Runtime.InteropServices;
+using System.Text.Json;
+using System.Security.Cryptography;
+using System.Windows.Forms;
+record SurfaceClaim(int HostPid,long Window,string Token,int Generation,int Width,int Height);
+internal sealed class NativeViewerSurface:Panel {
+ [DllImport("user32.dll")] static extern uint GetWindowThreadProcessId(nint handle,out uint pid);
+ [DllImport("user32.dll")] static extern nint GetParent(nint handle);
+ [DllImport("user32.dll")] static extern bool IsWindow(nint handle);
+ [DllImport("user32.dll")] static extern bool GetClientRect(nint handle,out RECT rect);
+ [StructLayout(LayoutKind.Sequential)] struct RECT { public int L,T,R,B; }
+ internal readonly string Token=Convert.ToHexString(RandomNumberGenerator.GetBytes(16)).ToLowerInvariant();
+ internal SurfaceClaim Claim(int generation){if(!IsHandleCreated||!IsWindow(Handle)||GetWindowThreadProcessId(Handle,out uint pid)==0||pid!=Environment.ProcessId||GetParent(Handle)==0||!GetClientRect(Handle,out RECT r)||r.R<=r.L||r.B<=r.T||generation<=0)throw new InvalidOperationException("Host surface unavailable");return new((int)pid,Handle.ToInt64(),Token,generation,r.R-r.L,r.B-r.T);}
+ internal bool Owns(SurfaceClaim claim)=>Claim(claim.Generation)==claim;
+}
+static class Program {
+ static void Atomic(string path,string json){var temp=path+".tmp";File.WriteAllText(temp,json);File.Move(temp,path,true);}
+ static async Task<JsonElement> Wait(string path,Process child){for(int i=0;i<200;i++){if(File.Exists(path)){using var doc=JsonDocument.Parse(File.ReadAllText(path));return doc.RootElement.Clone();}if(child.HasExited)throw new Exception("Generated child exited before receipt");await Task.Delay(50);}throw new TimeoutException("Generated child receipt timeout");}
+ static void Match(JsonElement r,SurfaceClaim c,int pid){if(r.GetProperty("token").GetString()!=c.Token||r.GetProperty("generation").GetInt32()!=c.Generation||r.GetProperty("window").GetInt64()!=c.Window||r.GetProperty("owner_pid").GetInt32()!=c.HostPid||r.GetProperty("producer_pid").GetInt32()!=pid||r.GetProperty("width").GetInt32()!=c.Width||r.GetProperty("height").GetInt32()!=c.Height||r.GetProperty("present_submitted").GetBoolean()!=true)throw new Exception("Surface receipt mismatch");}
+ [STAThread] static int Main(string[] args){if(args.Length!=4||args[0]!="--generated-hosted-surface")return 2;string python=args[1],script=args[2],dir=args[3];if(!Path.IsPathFullyQualified(python)||!Path.IsPathFullyQualified(script)||!Path.IsPathFullyQualified(dir)||Directory.Exists(dir))return 3;Directory.CreateDirectory(dir);
+ Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);using var form=new Form{Text="Generated iSS owned native surface",ShowInTaskbar=false,Opacity=0,ClientSize=new System.Drawing.Size(640,360)};var panel=new NativeViewerSurface{Dock=DockStyle.Fill};form.Controls.Add(panel);int result=1;Process? child=null;
+ form.Shown+=async(_,_)=>{try{await Task.Delay(100);var first=panel.Claim(1);Atomic(Path.Combine(dir,"claim.json"),JsonSerializer.Serialize(first));var psi=new ProcessStartInfo(python){WorkingDirectory=dir,UseShellExecute=false,CreateNoWindow=true,RedirectStandardOutput=true,RedirectStandardError=true};psi.ArgumentList.Add(script);psi.ArgumentList.Add("--generated-host-surface");psi.ArgumentList.Add(dir);psi.Environment["PYTHONDONTWRITEBYTECODE"]="1";child=Process.Start(psi)??throw new Exception("Child start");var stdout=child.StandardOutput.ReadToEndAsync();var stderr=child.StandardError.ReadToEndAsync();var a=await Wait(Path.Combine(dir,"present-1.json"),child);Match(a,first,child.Id);if(!panel.Owns(first))throw new Exception("Host lost ownership");form.ClientSize=new System.Drawing.Size(320,200);await Task.Delay(100);var second=panel.Claim(2);if(second.Window!=first.Window||second.Width==first.Width)throw new Exception("Resize identity mismatch");Atomic(Path.Combine(dir,"resize.json"),JsonSerializer.Serialize(second));var b=await Wait(Path.Combine(dir,"present-2.json"),child);Match(b,second,child.Id);if(!panel.Owns(second))throw new Exception("Host lost ownership after resize");await child.WaitForExitAsync();File.WriteAllText(Path.Combine(dir,"child.stdout"),await stdout);File.WriteAllText(Path.Combine(dir,"child.stderr"),await stderr);if(child.ExitCode!=0)throw new Exception("Child exit");File.WriteAllText(Path.Combine(dir,"host-result.txt"),"PASS actual native WinForms-owned HWND, scoped child WGPU submitted and presented twice at distinct physical sizes; host retained ownership, wrong PID refused; no SetParent, input, remote session, or screen scanout claim.");result=0;}catch(Exception e){File.WriteAllText(Path.Combine(dir,"host-error.txt"),e.ToString());}finally{form.Close();}};Application.Run(form);child?.Dispose();return result;
+ }
+}

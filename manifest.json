@@ -1,0 +1,57 @@
+[
+  {
+    "sha": "6FAB0CAE5823CEB3D2336836604FEAADF964A40633C152B9BF006A3B4B9A03B5",
+    "size": 7108,
+    "relative": "src/isharescreen/proxy/protocol/enc1103.py"
+  },
+  {
+    "sha": "F4C1A605492D3F6EBAD1A34F7FF156FD2A8F32C393170CA36397C523EBFCCC42",
+    "size": 12256,
+    "relative": "src/isharescreen/proxy/input.py"
+  },
+  {
+    "sha": "9FC092AA2E585235D3AA9EFA43C0830395D2523239DC2627813EEE07FA75C836",
+    "size": 4650,
+    "relative": "src/isharescreen/frontend/desktop/local_interaction_health.py"
+  },
+  {
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0",
+    "size": 34523,
+    "relative": "LICENSE"
+  },
+  {
+    "sha": "CBAC117AC55F63D8C05A304188AF4AABB21E056CAF74E07E7FC678DF1148808A",
+    "size": 2840,
+    "relative": "test-control-write-fence.py"
+  },
+  {
+    "sha": "EA94C2A75B629D48371C4A989FCE3DCEDF4C94B1436C8B7F5AE2E5FF2E8F6688",
+    "size": 358,
+    "relative": "parent.stdout"
+  },
+  {
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "size": 0,
+    "relative": "parent.stderr"
+  },
+  {
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "size": 3,
+    "relative": "parent.exit"
+  },
+  {
+    "sha": "CDB262749C90D1BC137897CC626B3AE411C47226BB1E3CE7400A3AB30EEF8C38",
+    "size": 355,
+    "relative": "successor.stdout"
+  },
+  {
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "size": 0,
+    "relative": "successor.stderr"
+  },
+  {
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "size": 3,
+    "relative": "successor.exit"
+  }
+]

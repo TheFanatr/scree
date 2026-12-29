@@ -1,0 +1,1 @@
+{"mode": "parent", "pass_": true, "generatedOnly": true, "noRemote": true, "results": [{"encrypted": false, "second": true, "calls": 2, "firstBytes": 3, "finalBytes": 11, "status": [2, "locally written"]}, {"encrypted": true, "second": true, "calls": 2, "firstBytes": 3, "finalBytes": 37, "status": [2, "locally written"]}], "freshGenerationHealthy": true}

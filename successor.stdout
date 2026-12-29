@@ -1,0 +1,1 @@
+{"mode": "successor", "pass_": true, "generatedOnly": true, "noRemote": true, "results": [{"encrypted": false, "second": false, "calls": 1, "firstBytes": 3, "finalBytes": 3, "status": [2, "write fenced"]}, {"encrypted": true, "second": false, "calls": 1, "firstBytes": 3, "finalBytes": 3, "status": [2, "write fenced"]}], "freshGenerationHealthy": true}

@@ -1,0 +1,57 @@
+[
+  {
+    "relative": "src/isharescreen/frontend/desktop/app.py",
+    "sha": "DF62230DCC7169EE64BE7567DE86A0AB6386637D6BC4B28569471BAFD35B60DF",
+    "size": 79485
+  },
+  {
+    "relative": "src/isharescreen/frontend/desktop/keymap.py",
+    "sha": "AEFCC139C7CD0523F0700A2876F95E3A3595955380DF32C03397A1BA6B72C026",
+    "size": 5040
+  },
+  {
+    "relative": "LICENSE",
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0",
+    "size": 34523
+  },
+  {
+    "relative": "test-key-edges.py",
+    "sha": "E2CCD65167A957453120BA3FDB489BB84E3AFDF4BDC7F97D2421EC83FD48C798",
+    "size": 3527
+  },
+  {
+    "relative": "test.stdout",
+    "sha": "A00428B9EEA616171EEEEE57AD7934544F4EC3CC3CBBDB17CD2722F28A65908B",
+    "size": 430
+  },
+  {
+    "relative": "test.stderr",
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "size": 0
+  },
+  {
+    "relative": "test.exit",
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "size": 3
+  },
+  {
+    "relative": "test-callback-differential.py",
+    "sha": "0AF0734863522612DBB3E3C19EA997257D72F91525A1DA4C5FF142B2FE74D5AD",
+    "size": 2993
+  },
+  {
+    "relative": "differential.stdout",
+    "sha": "4C800B1D67B71ED81E6A00CB770E6E6EA924A91CBE1557CB71B262BC63A48686",
+    "size": 477
+  },
+  {
+    "relative": "differential.stderr",
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "size": 0
+  },
+  {
+    "relative": "differential.exit",
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "size": 3
+  }
+]

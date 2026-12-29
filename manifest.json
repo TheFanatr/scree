@@ -1,0 +1,72 @@
+[
+  {
+    "size": 90511,
+    "sha": "77DFA1D06C30175B0936BD99F05A78529513E8AA8EDA4328F6C1B31C41C7672A",
+    "relative": "src/isharescreen/frontend/wt/server.py"
+  },
+  {
+    "size": 77651,
+    "sha": "E21523B5185E619DC3671DB57AEAB1CE3038F3CDC13A4F0A5E402985E83C03D5",
+    "relative": "src/isharescreen/frontend/wt/static/index.html"
+  },
+  {
+    "size": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0",
+    "relative": "LICENSE"
+  },
+  {
+    "size": 3876,
+    "sha": "AF43A851A18C0EA618CC801BAE21B987264F2AAD60F2D1DAA585CEF9507197E4",
+    "relative": "test-pointer-fence.py"
+  },
+  {
+    "size": 122,
+    "sha": "048699D7EE48139B78275F7BE76B98B17CEE2358B35126ED0CFABB06936111AB",
+    "relative": "parent.stdout"
+  },
+  {
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "relative": "parent.stderr"
+  },
+  {
+    "size": 3,
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "relative": "parent.exit"
+  },
+  {
+    "size": 570,
+    "sha": "F1E088DA907347F9246BF23F1B35EDC49F3C17ADBAA14DC5D0960F0B744ED369",
+    "relative": "successor.stdout"
+  },
+  {
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "relative": "successor.stderr"
+  },
+  {
+    "size": 3,
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "relative": "successor.exit"
+  },
+  {
+    "size": 2561,
+    "sha": "FC7AC2D22F831EFA216E7C3E159CCDAA5FB4AEDC7C3A9697FDF31BA7627B2000",
+    "relative": "test-pointer-emission.mjs"
+  },
+  {
+    "size": 488,
+    "sha": "C7FB3DEE1F492062677DA56DAF9AEF67E6C26326BF7DA18B5D5EBBDFF91AF534",
+    "relative": "emission.stdout"
+  },
+  {
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "relative": "emission.stderr"
+  },
+  {
+    "size": 3,
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "relative": "emission.exit"
+  }
+]

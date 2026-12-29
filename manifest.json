@@ -23,5 +23,10 @@
     "relative": "source-native-health.stdout",
     "size": 771,
     "sha": "61393CCE509C909EF16D810861991FDF233088954285985D4B0778EE108E105D"
+  },
+  {
+    "relative": "LICENSE",
+    "size": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
   }
 ]

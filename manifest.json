@@ -1,0 +1,112 @@
+[
+  {
+    "relative": ".gitattributes",
+    "size": 9,
+    "sha": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  {
+    "relative": "LICENSE",
+    "size": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  {
+    "relative": "README.md",
+    "size": 650,
+    "sha": "2F86EC5363BA81A8976B3135344DD17CFEA0F0005F22CDB9E55AD7F9ED7B3165"
+  },
+  {
+    "relative": "entry\\native_entry.py",
+    "size": 4027,
+    "sha": "D2B64C8DB68C0D6603004A16B657E1146FCD178A910735F3013EFAEB3BBFEAFB"
+  },
+  {
+    "relative": "entry\\native_repaint_fixture.py",
+    "size": 2811,
+    "sha": "FD41A5ABB1646F5C0FE2FFBB35AEB1005B0D247ADE81A445EA8C6499901610E9"
+  },
+  {
+    "relative": "entry\\native_ui_health_fixture.py",
+    "size": 5698,
+    "sha": "765C342A05CEAEC84B467F7AE4243E4792F6B641E08DF9FCED8DDE18BCFD4257"
+  },
+  {
+    "relative": "native-host\\LocalWorkspaceForm.cs",
+    "size": 10656,
+    "sha": "4795EECD7412A2C475A8CBDD2D2FA656566CB275F12452770E7EB4A4AD895E2C"
+  },
+  {
+    "relative": "native-host\\NuGet.Config",
+    "size": 73,
+    "sha": "E497501960554D323EEF45860C14474958ACCD1AE7F3AE6F95B10E4C1D340401"
+  },
+  {
+    "relative": "native-host\\OwnedViewerAdmission.cs",
+    "size": 2120,
+    "sha": "B922B8F71AC2E59E26EDEC811B96F21086BB0313D83C9D355DAD484FAB7ACB1A"
+  },
+  {
+    "relative": "native-host\\PreviewWorkspace.cs",
+    "size": 9676,
+    "sha": "F31A888206E8A38C062C7C600812C7A8D4BE96B107CF2B17B405B2AD2B8D0B6E"
+  },
+  {
+    "relative": "native-host\\Program.cs",
+    "size": 17973,
+    "sha": "D8760593DEC5924EAAE97B7D7D6DD290C3EFD0E9863442837C9E54FB8BD8884F"
+  },
+  {
+    "relative": "native-host\\RecoveryWitness.cs",
+    "size": 4494,
+    "sha": "121627200609A8D4073CDAE02F6FBDD57C15CB2C0C91E8F939058E5A4CF7B195"
+  },
+  {
+    "relative": "native-host\\TracePreviewLauncher.csproj",
+    "size": 746,
+    "sha": "CD58AE04478DCF1AFFDE668ACE7FDE2EADE34BADC6F5037E2780416D631EEE6D"
+  },
+  {
+    "relative": "src\\isharescreen\\frontend\\desktop\\app.py",
+    "size": 79365,
+    "sha": "1184EBC4CC53FE2857D09CB4EF1BD911170D86E7EFD26C7A5C24424933CD79D1"
+  },
+  {
+    "relative": "src\\isharescreen\\frontend\\desktop\\retained_repaint.py",
+    "size": 2196,
+    "sha": "5428B750E718FB158D191A67A8C85B8437F0CCB2FE488D73ECC3E2287DB1901E"
+  },
+  {
+    "relative": "src\\isharescreen\\gui\\connect.py",
+    "size": 70297,
+    "sha": "BEBA89058529AEAE9C568AA67F39D69586F629305CCFCEB5696624F40214257F"
+  },
+  {
+    "relative": "src\\isharescreen\\proxy\\presentation_trace.py",
+    "size": 4122,
+    "sha": "1F2B4C4A586B1E462E96AB346BBC67B66FE21137B4C608353DCF495257C2E559"
+  },
+  {
+    "relative": "tests\\log-projection.js",
+    "size": 1677,
+    "sha": "3325B774A1ED0837224A879F981B846DBCC51D8B9C73916EDCAEA9582E5D6AB5"
+  },
+  {
+    "relative": "tests\\test-key-edges-binding.py",
+    "size": 3574,
+    "sha": "269C371579A95E539970FBD9F54DBFFEA256560C987F782032CCF0703023117A"
+  },
+  {
+    "relative": "tests\\test-log-projection.mjs",
+    "size": 2022,
+    "sha": "0985C713D6043E9AAB654C68CAFD7F06AAC28CF5F41A95A9DFA9E1FF9B21BA9F"
+  },
+  {
+    "relative": "tests\\test-retention.py",
+    "size": 1701,
+    "sha": "B394E4907CD3403E3D92C23D46ED7D778B7653743089E4B172DBFBF7D9F7220C"
+  },
+  {
+    "relative": "tests\\test-sse-loopback.py",
+    "size": 2066,
+    "sha": "716F78921B6A56E8E4FC21E7065D5D4CCBBB181CE41F4C0CA1AEE160787C186E"
+  }
+]

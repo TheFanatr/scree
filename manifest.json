@@ -1,0 +1,22 @@
+[
+  {
+    "path": ".gitattributes",
+    "sha": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992",
+    "size": 9
+  },
+  {
+    "path": "LICENSE",
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0",
+    "size": 34523
+  },
+  {
+    "path": "native_ui_health_fixture.py",
+    "sha": "2B90F9277B039109471837AB913A173751C5DE54205D36C61FE5E0ABCBA71980",
+    "size": 5698
+  },
+  {
+    "path": "README.md",
+    "sha": "C6D0726E50B16A7E4B7CE752D486D945B4BB838B25B93B26B600A2B76E1E7507",
+    "size": 280
+  }
+]

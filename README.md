@@ -1,0 +1,1 @@
+Historical failed generated native UI health fixture for iShareScreen 0.1.0.30, AGPL source preserved byte-exactly. The dashboard digest was stale; the corrected fixture is in f1209268d3b59e7838943b116b1690bd03ca9170. This is historical source, not a new release or a test pass.

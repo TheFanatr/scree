@@ -1,0 +1,42 @@
+[
+  {
+    "size": 9,
+    "path": ".gitattributes",
+    "sha256": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  {
+    "size": 924,
+    "path": "compiled-synthetic-receipt.json",
+    "sha256": "4FDBCC7C722CBB463E4153706C2751979ACD0CF9CC58DE3675A6363C459110C8"
+  },
+  {
+    "size": 34523,
+    "path": "LICENSE",
+    "sha256": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  {
+    "size": 1072,
+    "path": "README.md",
+    "sha256": "5D1329B7BA56902F8FD3212F825FDF1C9F2BBE4AA3C25464C0122A1799DC923E"
+  },
+  {
+    "size": 5219,
+    "path": "Rollback-Proof.py",
+    "sha256": "53B822BBD8DC261608471C14BD471802A7609B55DF8664CAAF0B327E0196D901"
+  },
+  {
+    "size": 3534,
+    "path": "source-results.json",
+    "sha256": "34C175630B1380D106C44A622AAA7C82E2A54EF88A8E6930B604C8DB54A6266B"
+  },
+  {
+    "size": 3,
+    "path": "source-retry2.exit",
+    "sha256": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354"
+  },
+  {
+    "size": 429,
+    "path": "source-retry2.stdout",
+    "sha256": "3B2BDB703ACED51BAA67615D2919EAB64B05119F2AD2202EF6AC8F177C3F85CA"
+  }
+]

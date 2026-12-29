@@ -1,0 +1,13 @@
+PASS 31 legacy-reopen browser
+PASS 32 new-save browser
+PASS 31 rollback browser
+PASS 32 new-reopen browser
+PASS 31 legacy-reopen separate
+PASS 32 new-save separate
+PASS 31 rollback separate
+PASS 32 new-reopen separate
+PASS 31 legacy-reopen hosted
+PASS 32 new-save hosted
+PASS 31 rollback hosted
+PASS 32 new-reopen hosted
+PASS all 12 source form/persistence stages; exact compiled browser bytes; no remote connection

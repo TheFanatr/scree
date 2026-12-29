@@ -1,0 +1,27 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 9,
+    "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 34523,
+    "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+  },
+  {
+    "path": "README.md",
+    "bytes": 748,
+    "sha256": "26fa83a1d04431f0e8f360b836834654d6dc864307b3e5d279cbbc902e85e3ae"
+  },
+  {
+    "path": "src/isharescreen/frontend/wt/server.py",
+    "bytes": 86393,
+    "sha256": "b4c52735b3a63952bed9dd4455b65cdd1306e6a01b083e4460d2b59ec7815e80"
+  },
+  {
+    "path": "upstream-blob-proof.json",
+    "bytes": 200,
+    "sha256": "a9b8681e4941c1579425ee26856cafac0c69005c87d22163fb72fa407f102a60"
+  }
+]

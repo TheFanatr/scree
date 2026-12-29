@@ -1,0 +1,92 @@
+[
+  {
+    "relative": ".gitattributes",
+    "size": 9,
+    "sha": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  {
+    "relative": "entry/native_ui_health_fixture.py",
+    "size": 5698,
+    "sha": "2B90F9277B039109471837AB913A173751C5DE54205D36C61FE5E0ABCBA71980"
+  },
+  {
+    "relative": "LICENSE",
+    "size": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  {
+    "relative": "native-host/LocalWorkspaceForm.cs",
+    "size": 7940,
+    "sha": "34AA42199C5BF0FF3040755939F356AEAD741B6CA115DC38FF60F4722E5D4FB7"
+  },
+  {
+    "relative": "native-host/NuGet.Config",
+    "size": 73,
+    "sha": "E497501960554D323EEF45860C14474958ACCD1AE7F3AE6F95B10E4C1D340401"
+  },
+  {
+    "relative": "native-host/OwnedViewerAdmission.cs",
+    "size": 2008,
+    "sha": "D71EF69D57DAF1A5020966D41A8ECFDDF008F2927268D78B80D1BCBA4BC1AF3A"
+  },
+  {
+    "relative": "native-host/PreviewWorkspace.cs",
+    "size": 9399,
+    "sha": "7369115EAA55300EB73F587CEE41603117B8CBBD894956BA72EF7DD9B904679D"
+  },
+  {
+    "relative": "native-host/Program.cs",
+    "size": 17162,
+    "sha": "4EE2ACB194A3AF157E3BD7454D2B4F20C867B8F08AC3573AD109C7CEDE4E55CF"
+  },
+  {
+    "relative": "native-host/TracePreviewLauncher.csproj",
+    "size": 746,
+    "sha": "CD58AE04478DCF1AFFDE668ACE7FDE2EADE34BADC6F5037E2780416D631EEE6D"
+  },
+  {
+    "relative": "README.md",
+    "size": 612,
+    "sha": "428FC013BE6D4E2ACC287FFFDC46F94FC1EB21A8C13DC3B80D9791233788DF59"
+  },
+  {
+    "relative": "src/isharescreen/frontend/desktop/local_interaction_health.py",
+    "size": 4650,
+    "sha": "9FC092AA2E585235D3AA9EFA43C0830395D2523239DC2627813EEE07FA75C836"
+  },
+  {
+    "relative": "src/isharescreen/frontend/wt/server.py",
+    "size": 91530,
+    "sha": "342E6B71ACCE7249AB0997EAB559206D2E38760E11BE6AAF7B00B37F997700ED"
+  },
+  {
+    "relative": "src/isharescreen/frontend/wt/static/index.html",
+    "size": 79260,
+    "sha": "9E943F7066645D82CDD99C53AD72E0395E33BA1A7D6347061850185833D114E2"
+  },
+  {
+    "relative": "src/isharescreen/proxy/input.py",
+    "size": 12256,
+    "sha": "F4C1A605492D3F6EBAD1A34F7FF156FD2A8F32C393170CA36397C523EBFCCC42"
+  },
+  {
+    "relative": "src/isharescreen/proxy/protocol/enc1103.py",
+    "size": 7108,
+    "sha": "6FAB0CAE5823CEB3D2336836604FEAADF964A40633C152B9BF006A3B4B9A03B5"
+  },
+  {
+    "relative": "test-control-projection.mjs",
+    "size": 1266,
+    "sha": "F2368D30D8DBA6F1258F59C2719DFCEC7E3C0CAE8830C9B1965726E34F9FE44E"
+  },
+  {
+    "relative": "test-control-stats.py",
+    "size": 1816,
+    "sha": "C905F64CDA350128259E0A963F7FE317DE18107ED1C944AA00049F1DC67A6E22"
+  },
+  {
+    "relative": "test-control-write-fence.py",
+    "size": 2840,
+    "sha": "CBAC117AC55F63D8C05A304188AF4AABB21E056CAF74E07E7FC678DF1148808A"
+  }
+]

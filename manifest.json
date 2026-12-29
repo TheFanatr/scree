@@ -1,0 +1,54 @@
+{
+  ".gitattributes": {
+    "len": 9,
+    "sha": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  "entry-witness.py": {
+    "len": 2680,
+    "sha": "AB0678E89D37080DE836307442A88BD65F7044B2B6E473EDFC1A3738451D5ADD"
+  },
+  "integrate.py": {
+    "len": 1147,
+    "sha": "A6BD33D615289A953C25EC028E518030410D2637C8ECE88A429571685A68E2D7"
+  },
+  "LICENSE": {
+    "len": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  "README.md": {
+    "len": 430,
+    "sha": "EA6476B827C643244D1A5BE4C2D39B55B685EA20D4DE4633D333AF25E622972F"
+  },
+  "src/isharescreen/frontend/desktop/app.py": {
+    "len": 81479,
+    "sha": "0BCE40832B4F0CF36A4400CE340D4A384CE9FDE109DF80437F3F8874CBEA3B6A"
+  },
+  "src/isharescreen/frontend/desktop/gpu.py": {
+    "len": 38455,
+    "sha": "B165A1D226A866179BDA65C8895D438EE97AFC8B0CE6A8E6148B57BA514A8CEC"
+  },
+  "src/isharescreen/frontend/desktop/hosted_desktop.py": {
+    "len": 5115,
+    "sha": "23F4E904FB398501D521995C18E10CCFB92DF25AD2F7036771AABDB1541E5E2B"
+  },
+  "src/isharescreen/frontend/desktop/hosted_surface.py": {
+    "len": 5265,
+    "sha": "F0286E7C540F98D30FAD76E580C2574A9257C08C58DC2ADD04BA4069FEDB8D63"
+  },
+  "src/isharescreen/frontend/desktop/presentation_frames.py": {
+    "len": 4690,
+    "sha": "42C26881355C0D23556C0CCD9D9F82B058F488CDA17A1336BF10491E1D23209D"
+  },
+  "src/isharescreen/gui/hosted_capability.py": {
+    "len": 3631,
+    "sha": "401D47364746AABEEA0B045D74754E13E59C235112383AB6E234663ACBC790D3"
+  },
+  "src/isharescreen/proxy/media/tiles.py": {
+    "len": 1390,
+    "sha": "44B94989D96FA1FB8F9C4AC690102A5BBEBD4DBF410A7EB809C5D44C9A5D652F"
+  },
+  "witness.py": {
+    "len": 2400,
+    "sha": "ADFE3E17F8E68733C01E368909277E4A309CEF076574B18B5E4B84D55AEFC7E7"
+  }
+}

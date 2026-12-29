@@ -1,0 +1,1 @@
+PASS actual production viewer HTML, two real generated H264 decoded canvas colors over independent WebTransport, wide/narrow, other tab retained; generated control fault only in tab A, full visible warning at both widths and diagnostics.

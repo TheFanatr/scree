@@ -1,0 +1,97 @@
+[
+  {
+    "relative": "Program.cs",
+    "sha": "DC52BCCE914A84A6AB3F3D5B8AC045D6D8EB9D4FE1BE64BB527F930CBA0FA4A4",
+    "size": 6144
+  },
+  {
+    "relative": "LocalWorkspaceForm.cs",
+    "sha": "34AA42199C5BF0FF3040755939F356AEAD741B6CA115DC38FF60F4722E5D4FB7",
+    "size": 7940
+  },
+  {
+    "relative": "OwnedViewerAdmission.cs",
+    "sha": "D71EF69D57DAF1A5020966D41A8ECFDDF008F2927268D78B80D1BCBA4BC1AF3A",
+    "size": 2008
+  },
+  {
+    "relative": "TracePreviewLauncher.csproj",
+    "sha": "CD58AE04478DCF1AFFDE668ACE7FDE2EADE34BADC6F5037E2780416D631EEE6D",
+    "size": 746
+  },
+  {
+    "relative": "NuGet.Config",
+    "sha": "E497501960554D323EEF45860C14474958ACCD1AE7F3AE6F95B10E4C1D340401",
+    "size": 73
+  },
+  {
+    "relative": "generated-video-peer.py",
+    "sha": "5CBADE5FC002FED30F84D552445ED78EF11D8A8434DA13F0E8BBB89661B75CDA",
+    "size": 6762
+  },
+  {
+    "relative": "build.exit",
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "size": 3
+  },
+  {
+    "relative": "peer.exit",
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "size": 3
+  },
+  {
+    "relative": "peer.stdout",
+    "sha": "2511BDB905D8E695DE74E3F86FDAEA12451A9AA5AAA270C78552E4D55805483D",
+    "size": 352
+  },
+  {
+    "relative": "peer.stderr",
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "size": 0
+  },
+  {
+    "relative": "native-video-proof/native-video-result.txt",
+    "sha": "60E8B9B3A8421C16E5D11599C3971103FE4C62A192BA309A3A01519B4886D9E9",
+    "size": 237
+  },
+  {
+    "relative": "native-video-proof/native.exit",
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9",
+    "size": 1
+  },
+  {
+    "relative": "native-video-proof/native.stdout",
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "size": 0
+  },
+  {
+    "relative": "native-video-proof/native.stderr",
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "size": 0
+  },
+  {
+    "relative": "native-video-proof/video-0-830.png",
+    "sha": "DE8D5C23DD591F1DA4D4CF71A64AF2F2B26E836817EEDE604BAD2265C34C1F05",
+    "size": 18854
+  },
+  {
+    "relative": "native-video-proof/video-1-830.png",
+    "sha": "C90C29893A8A0F70B652DCBBC92EC976FB0E67AAF62A5BECCE0349D13DE97386",
+    "size": 20488
+  },
+  {
+    "relative": "native-video-proof/video-0-480.png",
+    "sha": "FC4953E6071857109A0E2B86C2A65D9CEB2DDFDFDC22C45EDE46B5CCB9B9FC6E",
+    "size": 17426
+  },
+  {
+    "relative": "native-video-proof/video-1-480.png",
+    "sha": "B82F9C96D89B31B7E4C588449C6926FA5314CA07D91DF8236C45F0DCBAB20114",
+    "size": 17857
+  },
+  {
+    "relative": "LICENSE",
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0",
+    "size": 34523
+  }
+]

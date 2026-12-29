@@ -1,0 +1,1 @@
+{"generatedOnly": true, "nativeExit": 0, "peerCounts": [{"connects": 1, "framesSent": 15, "codec": "avc1.42c00b", "noRemote": true, "control": [2, "write fenced"], "writes": 1}, {"connects": 1, "framesSent": 11, "codec": "avc1.42c00b", "noRemote": true, "control": [2, "locally written"], "writes": 2}], "distinctPorts": true, "realViewerHtml": true}

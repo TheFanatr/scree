@@ -1,0 +1,97 @@
+[
+  {
+    "relative": "gui/connect.py",
+    "size": 72518,
+    "sha": "8287BCA97201B4A1D73C5DC41D9CFCBFDF141185BCECCC70B07D12CD5804874C"
+  },
+  {
+    "relative": "gui/workspace_settings.py",
+    "size": 5411,
+    "sha": "2E1AB7C54B2B7AB41B77B96C04CEC932E58C9AA1501CB0A694A521ABD0A98A1E"
+  },
+  {
+    "relative": "gui/matrix.py",
+    "size": 6379,
+    "sha": "4F0CB099AC4EA961413FFDB9D0C86E33293F94AA86C265BCCD9DFB66677499F2"
+  },
+  {
+    "relative": "gui/test-settings.py",
+    "size": 3214,
+    "sha": "44039EFE55C4B637782D49BFF75A9BB54178C0B37AF0223E143336183B16A1BC"
+  },
+  {
+    "relative": "gui/test.stdout",
+    "size": 190,
+    "sha": "41FA7C8181DE178528F7D6BE8DEEBBD9C153400EEAA90684E0E2814A05EDFBB6"
+  },
+  {
+    "relative": "gui/test.stderr",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "relative": "gui/test.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "relative": "host/Program.cs",
+    "size": 21932,
+    "sha": "0242BED943CB1B21D70F5871F15988974EB1C29CCB3A08280E4B64081312C2D7"
+  },
+  {
+    "relative": "host/PreviewWorkspace.cs",
+    "size": 9896,
+    "sha": "7C35CD222B81601BBAFA852A301A071305E9776DF6106DA73BFE453A9FC1CD07"
+  },
+  {
+    "relative": "host/WorkspaceBook.cs",
+    "size": 3678,
+    "sha": "8B2548AB9151B0DD490113855FEFC284E74BE987592FD8A4327555A65FE64F43"
+  },
+  {
+    "relative": "host/WorkspaceBookWitness.cs",
+    "size": 1876,
+    "sha": "1D42BDCEEF27C3D32E075966F30FF940B929440D01A7FCC29604C1A7773C993B"
+  },
+  {
+    "relative": "host/LocalWorkspaceForm.cs",
+    "size": 10656,
+    "sha": "4795EECD7412A2C475A8CBDD2D2FA656566CB275F12452770E7EB4A4AD895E2C"
+  },
+  {
+    "relative": "host/OwnedViewerAdmission.cs",
+    "size": 2120,
+    "sha": "B922B8F71AC2E59E26EDEC811B96F21086BB0313D83C9D355DAD484FAB7ACB1A"
+  },
+  {
+    "relative": "host/TracePreviewLauncher.csproj",
+    "size": 746,
+    "sha": "CD58AE04478DCF1AFFDE668ACE7FDE2EADE34BADC6F5037E2780416D631EEE6D"
+  },
+  {
+    "relative": "host/workspace-book-ui-result.txt",
+    "size": 130,
+    "sha": "451D499778243741DE869B911C344012B31A20D074234EB791858BAA1971C038"
+  },
+  {
+    "relative": "host/test.stdout",
+    "size": 145,
+    "sha": "7006E49D95C4DFE30CF07689D67BF5950812025B840395EB01085C22ECB6D0F7"
+  },
+  {
+    "relative": "host/test.exit",
+    "size": 3,
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354"
+  },
+  {
+    "relative": "host/ui-test.exit",
+    "size": 3,
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354"
+  },
+  {
+    "relative": "LICENSE",
+    "size": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  }
+]

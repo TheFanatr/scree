@@ -1,0 +1,257 @@
+[
+  {
+    "file": ".gitattributes",
+    "size": 9,
+    "sha": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  {
+    "file": "LICENSE",
+    "size": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  {
+    "file": "README.md",
+    "size": 1883,
+    "sha": "9677B387B48363B38DECFF9D3C9BCBF21F56565F91ACD54502809441C45A070B"
+  },
+  {
+    "file": "combined/combined.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "combined/combined.stderr",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "file": "combined/combined.stdout",
+    "size": 272,
+    "sha": "8D89F1EEE1423D5AA2DB85C367597081C4C00DFFEDEFFA2563EC9E98D9112702"
+  },
+  {
+    "file": "combined/test-combined-owned-notice.py",
+    "size": 5084,
+    "sha": "9341B0965E60DA7F5085FB1177F4E5059E1A56ECE72EC1331558A7DD6F65B9D3"
+  },
+  {
+    "file": "compact/build.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "compact/LocalWorkspaceForm.cs",
+    "size": 5393,
+    "sha": "500AA9E166EC1E124589ED6E3472752BA6CD4C54B956CCB377DF077C60422C0E"
+  },
+  {
+    "file": "compact/NuGet.Config",
+    "size": 73,
+    "sha": "E497501960554D323EEF45860C14474958ACCD1AE7F3AE6F95B10E4C1D340401"
+  },
+  {
+    "file": "compact/OwnedViewerAdmission.cs",
+    "size": 2008,
+    "sha": "D71EF69D57DAF1A5020966D41A8ECFDDF008F2927268D78B80D1BCBA4BC1AF3A"
+  },
+  {
+    "file": "compact/PreviewWorkspace.cs",
+    "size": 9399,
+    "sha": "7369115EAA55300EB73F587CEE41603117B8CBBD894956BA72EF7DD9B904679D"
+  },
+  {
+    "file": "compact/Program.cs",
+    "size": 17162,
+    "sha": "5EA77423786CCB150023601BE57225A83D376FEE4DB4D31C8B828E3D13F9A34B"
+  },
+  {
+    "file": "compact/TracePreviewLauncher.csproj",
+    "size": 746,
+    "sha": "CD58AE04478DCF1AFFDE668ACE7FDE2EADE34BADC6F5037E2780416D631EEE6D"
+  },
+  {
+    "file": "compact/native-proof/chrome-narrow.png",
+    "size": 24210,
+    "sha": "656C0B1B44F1B012224A26B40A08D32B33E1A6E65F4FDC6D13AA5055412A54EC"
+  },
+  {
+    "file": "compact/native-proof/chrome-wide.png",
+    "size": 26111,
+    "sha": "89AC8D9A3CDA5CD3C92F2A77E6F52F598B405F94F7BB5E214B5D5AF32EF8B754"
+  },
+  {
+    "file": "compact/native-proof/multi-narrow.png",
+    "size": 10755,
+    "sha": "AB56B9FE1E577447BD42366B04033FF71BAC00799F77099CA2E2116DD8FE120B"
+  },
+  {
+    "file": "compact/native-proof/multi-result.txt",
+    "size": 232,
+    "sha": "42CC23511E494F5917F76B245ABB721E94F584D465344597BEBC8ABD627A38F0"
+  },
+  {
+    "file": "compact/native-proof/multi-wide.png",
+    "size": 18749,
+    "sha": "DE8DFA5CC75CAD3238500E94D4F390B11059AB507871BF42D0DAF042750F9F01"
+  },
+  {
+    "file": "compact/native-proof/native.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "compact/native-proof/viewer-a-narrow-chrome.png",
+    "size": 20106,
+    "sha": "69BF6C940597E0D810A5BC54CC3CEE9D905CD26796FFF1225FB37BDCCBB70172"
+  },
+  {
+    "file": "compact/native-proof/viewer-a-narrow.png",
+    "size": 10679,
+    "sha": "04EA4F6420A775FFFAA77106660F175179C692A438713B592381803029464BC7"
+  },
+  {
+    "file": "compact/native-proof/viewer-a-wide-chrome.png",
+    "size": 21914,
+    "sha": "9ECB97A8FA7B4F5D4785405B1A4C5037D5E090813445994B9789365A329C9FA8"
+  },
+  {
+    "file": "compact/native-proof/viewer-a-wide.png",
+    "size": 11633,
+    "sha": "9B2818BC5B0B781EE7CBBA70CA17ABE6823A398B74A56BE7009F5CAF8BADD39F"
+  },
+  {
+    "file": "compact/native-proof/viewer-b-narrow-chrome.png",
+    "size": 20126,
+    "sha": "E2A262E88708477EF1D9FCA0A75502C4EF2A38C936FDCB20609B22B51819CAC2"
+  },
+  {
+    "file": "compact/native-proof/viewer-b-narrow.png",
+    "size": 10532,
+    "sha": "83446B9C48F93A06BE2720C6052DEF82BA433F239B017851A0166FB83D2F5D27"
+  },
+  {
+    "file": "compact/native-proof/viewer-b-wide-chrome.png",
+    "size": 21937,
+    "sha": "0F5C574968012506EB96DBD72DACF0F8237FE6701BFE54E5AA32D47CDB32E125"
+  },
+  {
+    "file": "compact/native-proof/viewer-b-wide.png",
+    "size": 11482,
+    "sha": "13BFC33317E3FA345064362B517045DA2E6F850827AFA4706E5808B4AF4E446F"
+  },
+  {
+    "file": "expanded/build.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "expanded/LocalWorkspaceForm.cs",
+    "size": 5117,
+    "sha": "3B9B7297A397F2BB64FFE2C85A74306BF5A9036DCBF1856678CD92844BBD164B"
+  },
+  {
+    "file": "expanded/PreviewWorkspace.cs",
+    "size": 8964,
+    "sha": "45A800ADA0995CF256819A49046E5A663D521BC3511A98A13808FFC9C5809A96"
+  },
+  {
+    "file": "expanded/Program.cs",
+    "size": 17024,
+    "sha": "4024D61CA860308F88A5D3A2944A22EC66374302B970AEFE3404C6BE6E121D81"
+  },
+  {
+    "file": "expanded/native-proof/multi-result.txt",
+    "size": 232,
+    "sha": "42CC23511E494F5917F76B245ABB721E94F584D465344597BEBC8ABD627A38F0"
+  },
+  {
+    "file": "expanded/native-proof/native.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "expanded/native-proof/viewer-a-wide-chrome.png",
+    "size": 26034,
+    "sha": "ABFF71142233A3C67E660DC20E86E2658FC06C36EE8B921EAD5D2D915ACDFBCD"
+  },
+  {
+    "file": "expanded/native-proof/viewer-a-wide.png",
+    "size": 17346,
+    "sha": "8EC905DD3ABADEB57AAB0D4B74A27DBF4E77B880C00F9AB00CB7185A22331978"
+  },
+  {
+    "file": "expanded/native-proof/viewer-b-narrow-chrome.png",
+    "size": 24155,
+    "sha": "15E66CE02D18C0CD36A0059F200D2D8A8EC0C217B2C950AC984DCD54D88605BD"
+  },
+  {
+    "file": "expanded/native-proof/viewer-b-narrow.png",
+    "size": 11252,
+    "sha": "356A4417CFCC3BF0C545970F13C909E1F917F272E9B8321C3C79FB406D6C8BD2"
+  },
+  {
+    "file": "initial/admission.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "initial/build.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "initial/LocalWorkspaceForm.cs",
+    "size": 4835,
+    "sha": "BC150895BEF6E54BD67559A9EA6C4DB0DF4B9872520732A72A8144346BC34387"
+  },
+  {
+    "file": "initial/notice.exit",
+    "size": 1,
+    "sha": "5FECEB66FFC86F38D952786C6D696C79C2DBC239DD4E91B46729D73A27FB57E9"
+  },
+  {
+    "file": "initial/notice.stderr",
+    "size": 0,
+    "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "file": "initial/notice.stdout",
+    "size": 134,
+    "sha": "6A5679713EEB4B7661C0CA9D95F484C54DFBAB9A759E9E746A5C8D112263398E"
+  },
+  {
+    "file": "initial/OwnedViewerAdmission.cs",
+    "size": 2008,
+    "sha": "D71EF69D57DAF1A5020966D41A8ECFDDF008F2927268D78B80D1BCBA4BC1AF3A"
+  },
+  {
+    "file": "initial/PreviewWorkspace.cs",
+    "size": 8674,
+    "sha": "CA525FEF10560320B33A4BA6889E4CF3E7FE6ED386A5FCBD7B0FA28E9F6C5E7C"
+  },
+  {
+    "file": "initial/Program.cs",
+    "size": 12589,
+    "sha": "C3FBAD8041AD8B9AB3E7DF4E50132048BA37F3641FE5B070ECB1F6C81DDB6596"
+  },
+  {
+    "file": "initial/test-native-notice.py",
+    "size": 1644,
+    "sha": "E63CCAD3B38B9299B0607F12C487F75D95387AA09C098B6950534302CA24060A"
+  },
+  {
+    "file": "initial/viewer-admission-result.txt",
+    "size": 147,
+    "sha": "FAED44A7FF66DBD6490FA4B9AE27DCF5337354BEA2D6BC7808213B3DCB79EF66"
+  },
+  {
+    "file": "initial/backend/connect.py",
+    "size": 65948,
+    "sha": "575CAA0E5F808AB815535E98BF848C211400947A8E2CC90A265F235553D9DF79"
+  },
+  {
+    "file": "initial/backend/server.py",
+    "size": 87952,
+    "sha": "D6FE97B25BFC8A0184B1A29695871261C6702E61CC1BA539FB3FCF8179CB4308"
+  }
+]

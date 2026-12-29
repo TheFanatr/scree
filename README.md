@@ -1,0 +1,1 @@
+AGPL iShareScreen host-owned WGPU target successor. Exact native host source, capability, Renderer and generated tile witness. One upload, present 640x360, inactive refusal, retained replay 320x200 and revoke close. Actual desktop loop and input not integrated. Parent published source: hosted viewer admission bf8028f5 and hosted capability ed60e6c3.

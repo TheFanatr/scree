@@ -1,0 +1,7 @@
+{
+  "reported_failure": "old server module was cached; generated test refused wildcard HTTP bind 0.0.0.0",
+  "original_error_bytes": 2460,
+  "original_retained_locally": true,
+  "reason": "raw traceback includes local machine paths; public archive retains sanitized receipt and exact hash",
+  "original_error_sha256": "D211A44E401CBB37F6DB545BEFB72D53492F4BFEC64B33C924FF132CB883BE86"
+}

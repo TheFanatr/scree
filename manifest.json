@@ -1,0 +1,386 @@
+{
+  ".gitattributes": {
+    "len": 9,
+    "sha": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  "entry/native_entry.py": {
+    "len": 4315,
+    "sha": "FE4A8096140256978F84DB6C7B1C7A7D60A34025561C7310E5EFD01DEBDB2212"
+  },
+  "entry/native_fixture.py": {
+    "len": 2652,
+    "sha": "39567AD9E801A172D061CE3597AFD9854A2B3CDF337238F74566E5F316824F45"
+  },
+  "entry/native_lifecycle.py": {
+    "len": 6288,
+    "sha": "9BCE12FB37E1B6F2250C6A99DCF2096317D9D464421B5CF47F4E18D806228310"
+  },
+  "entry/native_repaint_fixture.py": {
+    "len": 2811,
+    "sha": "FD41A5ABB1646F5C0FE2FFBB35AEB1005B0D247ADE81A445EA8C6499901610E9"
+  },
+  "entry/native_startup_fixture.py": {
+    "len": 1464,
+    "sha": "10BCA144E08821B02FE549B36F3F77A644ADE9037B686509526306AB2A6E0B24"
+  },
+  "entry/native_ui_health_fixture.py": {
+    "len": 5698,
+    "sha": "765C342A05CEAEC84B467F7AE4243E4792F6B641E08DF9FCED8DDE18BCFD4257"
+  },
+  "entry/native_workspace_settings_fixture.py": {
+    "len": 4918,
+    "sha": "F616E575E43ABF4CFE9D8A302BA9556A06674D51E6EB2F0A424F2A496501A6FF"
+  },
+  "LICENSE": {
+    "len": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  "README.md": {
+    "len": 348,
+    "sha": "74CBB305131C50E18D1678888994A6AC88826B903FD5757D3586E0CE16531562"
+  },
+  "src/isharescreen/__init__.py": {
+    "len": 715,
+    "sha": "865636B7F0F14C4F1C870A108889ACD082D12E2D21500BA7B823C6B79EBDDB1F"
+  },
+  "src/isharescreen/cli.py": {
+    "len": 26727,
+    "sha": "BA7A010FFE059655BF5617FEC5C8422A2F64DDAB0927FDE164A6734039567F70"
+  },
+  "src/isharescreen/frontend/__init__.py": {
+    "len": 429,
+    "sha": "FE0408B9B60C59716D93EFE4EBFC9740C3195D4CB6B3F712FCFC814AD058590C"
+  },
+  "src/isharescreen/frontend/desktop/__init__.py": {
+    "len": 382,
+    "sha": "B16C27119B118D50294D9836EFFE7DA8D8AB84B4E1D5ED0B01D238681A39E95D"
+  },
+  "src/isharescreen/frontend/desktop/app.py": {
+    "len": 79365,
+    "sha": "1184EBC4CC53FE2857D09CB4EF1BD911170D86E7EFD26C7A5C24424933CD79D1"
+  },
+  "src/isharescreen/frontend/desktop/audio_sink.py": {
+    "len": 11522,
+    "sha": "3EF8C8D9DAA71FD6B7DA3EA1760D7D761F66BD166EF8B28E985C3705B25838C0"
+  },
+  "src/isharescreen/frontend/desktop/desktop_workspace_binding.py": {
+    "len": 1587,
+    "sha": "294BC384B93D06A57EE1BCA0C76526113F31E91D61066E469E6A5058AB49A2BF"
+  },
+  "src/isharescreen/frontend/desktop/generated_workspace_shell.py": {
+    "len": 7001,
+    "sha": "AF3C9374A6FF2A352BC4C7AADE28CBA4A0ED4DD85B50F04A73CAFFC67B63CB87"
+  },
+  "src/isharescreen/frontend/desktop/gpu.py": {
+    "len": 38455,
+    "sha": "B165A1D226A866179BDA65C8895D438EE97AFC8B0CE6A8E6148B57BA514A8CEC"
+  },
+  "src/isharescreen/frontend/desktop/keyboard_grab.py": {
+    "len": 20905,
+    "sha": "755E03EA5C9613F4CBF0F30D4F49574CDAB62A76F59BD42302A87517F129AF42"
+  },
+  "src/isharescreen/frontend/desktop/keymap.py": {
+    "len": 5040,
+    "sha": "AEFCC139C7CD0523F0700A2876F95E3A3595955380DF32C03397A1BA6B72C026"
+  },
+  "src/isharescreen/frontend/desktop/local_interaction_health.py": {
+    "len": 4650,
+    "sha": "9FC092AA2E585235D3AA9EFA43C0830395D2523239DC2627813EEE07FA75C836"
+  },
+  "src/isharescreen/frontend/desktop/local_visual.py": {
+    "len": 2930,
+    "sha": "FB7AF1E1F181FC37334C545A162A4CF14949B4A476A6D6A6488C46998A38DE52"
+  },
+  "src/isharescreen/frontend/desktop/native_child_surface.py": {
+    "len": 4665,
+    "sha": "EED570A3DF6DF8FCC8E3AEB42B63CD8CFD6311F65C4F3C0BA076A9C6E3EA4C6F"
+  },
+  "src/isharescreen/frontend/desktop/native_workspace_host.py": {
+    "len": 16779,
+    "sha": "947DD6F605A93014DF00850BE436B2E60F19BC84BE2CD580645C816E3B27DB4D"
+  },
+  "src/isharescreen/frontend/desktop/own_chrome.py": {
+    "len": 5136,
+    "sha": "C68EBEEA1942F1665F01DD5CF4FF21724EA3E16F21F16204CA06FEEEAF8C4395"
+  },
+  "src/isharescreen/frontend/desktop/presentation_frames.py": {
+    "len": 4690,
+    "sha": "42C26881355C0D23556C0CCD9D9F82B058F488CDA17A1336BF10491E1D23209D"
+  },
+  "src/isharescreen/frontend/desktop/retained_repaint.py": {
+    "len": 2196,
+    "sha": "5428B750E718FB158D191A67A8C85B8437F0CCB2FE488D73ECC3E2287DB1901E"
+  },
+  "src/isharescreen/frontend/desktop/viewer_clip.py": {
+    "len": 7856,
+    "sha": "B7AB9B8F4017CC3EFE9C1492ED74A00C16ABD841407204ED4F8653345EE35D95"
+  },
+  "src/isharescreen/frontend/desktop/workspace_owner_set.py": {
+    "len": 4387,
+    "sha": "A643B19B190B51CD675AC7AAD58DAB93544B8259818924BA5F12436C31361FAB"
+  },
+  "src/isharescreen/frontend/desktop/workspace_render.py": {
+    "len": 1652,
+    "sha": "AA52303B82B35989595036CC52E8FF40DE0CE567DB2488418072C07F21B3D2AB"
+  },
+  "src/isharescreen/frontend/wt/__init__.py": {
+    "len": 846,
+    "sha": "BB607237F0C8250C32B572676EB57041E09652EF8AC9A5967EEAC43B43AD4CD5"
+  },
+  "src/isharescreen/frontend/wt/audio.py": {
+    "len": 4725,
+    "sha": "29C9977ADEAEFA9A21846B2BC34393E697441DD78B20850ACACC928AE017B6D6"
+  },
+  "src/isharescreen/frontend/wt/capsule.py": {
+    "len": 5022,
+    "sha": "8F859AAE48318FC450A48504A71D923B591CD5D085B68A9A69DA27A8E0FF55B8"
+  },
+  "src/isharescreen/frontend/wt/cert.py": {
+    "len": 7830,
+    "sha": "0CBB28606D12668C6675953068F16BADE2734AB9D18803D54D35891F6682CFFE"
+  },
+  "src/isharescreen/frontend/wt/owned_bridge.py": {
+    "len": 2798,
+    "sha": "84AC0F67B7AA5B17C26B2E713DF9F323BE13EE235801DBF33756CD7FFDB1AD40"
+  },
+  "src/isharescreen/frontend/wt/server.py": {
+    "len": 91530,
+    "sha": "342E6B71ACCE7249AB0997EAB559206D2E38760E11BE6AAF7B00B37F997700ED"
+  },
+  "src/isharescreen/frontend/wt/static/audio-worklet.js": {
+    "len": 2705,
+    "sha": "8B474622D7634D37E2904A394B18BEF527DEBFE743B06A259AEEF43AF1232935"
+  },
+  "src/isharescreen/frontend/wt/static/icon-192.png": {
+    "len": 671,
+    "sha": "91D3F09BB6D47A0F242DAD4B7498C38218E947DB9A2872D9FCDD762590194944"
+  },
+  "src/isharescreen/frontend/wt/static/icon-512.png": {
+    "len": 3121,
+    "sha": "F58186A2944483C439824211E5C5ED9D31EBDFDF6BD81771BE386076323455CE"
+  },
+  "src/isharescreen/frontend/wt/static/index.html": {
+    "len": 79260,
+    "sha": "9E943F7066645D82CDD99C53AD72E0395E33BA1A7D6347061850185833D114E2"
+  },
+  "src/isharescreen/frontend/wt/static/manifest.webmanifest": {
+    "len": 581,
+    "sha": "05B0916CF224AD663F74903246E664A7256E1A1FA0ED92821A102CE44471B8C0"
+  },
+  "src/isharescreen/gui/__init__.py": {
+    "len": 520,
+    "sha": "58E4A2F7ADCF879982730669EA84E8AF11E3FF38AA6094F706177CE1147AF2D6"
+  },
+  "src/isharescreen/gui/connect.py": {
+    "len": 72518,
+    "sha": "8287BCA97201B4A1D73C5DC41D9CFCBFDF141185BCECCC70B07D12CD5804874C"
+  },
+  "src/isharescreen/gui/matrix_operator.py": {
+    "len": 1875,
+    "sha": "A687AFF380023DAC1DF60337203F4759F63AA48AB848B77554F8A50C068BA21B"
+  },
+  "src/isharescreen/gui/matrix.py": {
+    "len": 6379,
+    "sha": "4F0CB099AC4EA961413FFDB9D0C86E33293F94AA86C265BCCD9DFB66677499F2"
+  },
+  "src/isharescreen/gui/workspace_settings.py": {
+    "len": 5411,
+    "sha": "2E1AB7C54B2B7AB41B77B96C04CEC932E58C9AA1501CB0A694A521ABD0A98A1E"
+  },
+  "src/isharescreen/launcher.py": {
+    "len": 2154,
+    "sha": "F93D67466446497219496D2C374A5DD06845600AAB4AFFD6F045E76CDFDBE9A9"
+  },
+  "src/isharescreen/proxy/__init__.py": {
+    "len": 869,
+    "sha": "C3522098395A08480DBA6F2979B6C5FF0DAB5525B8D21ADB4F751FE5E81F3193"
+  },
+  "src/isharescreen/proxy/control.py": {
+    "len": 11893,
+    "sha": "A65221EC5DDEBBFF3A6C9F0EA1710ACE491707D78374C00107B871697D342705"
+  },
+  "src/isharescreen/proxy/input.py": {
+    "len": 12256,
+    "sha": "F4C1A605492D3F6EBAD1A34F7FF156FD2A8F32C393170CA36397C523EBFCCC42"
+  },
+  "src/isharescreen/proxy/local_clipboard.py": {
+    "len": 1977,
+    "sha": "366B38EF5408B1A87E755FC6F545D383DC485B6199461BAF9CB9DA2C08190030"
+  },
+  "src/isharescreen/proxy/media/__init__.py": {
+    "len": 417,
+    "sha": "AB705FD143AF31E28C5DA8B6A2C16C88056118FC61918FE88C72600E25A2B971"
+  },
+  "src/isharescreen/proxy/media/aac_eld.py": {
+    "len": 24115,
+    "sha": "7A5F024C838CECE2E4F5E22B25DFD599CDE5F71942172291A2B0293C4F2DDAFC"
+  },
+  "src/isharescreen/proxy/media/avc_nalu.py": {
+    "len": 7991,
+    "sha": "41AB5D82FF5603828AF4B5F04C4F6A057EC0697A9D75DBA1123907B4A0A4F9DF"
+  },
+  "src/isharescreen/proxy/media/avc.py": {
+    "len": 30147,
+    "sha": "5351B62BCFD407EABF17BC4A8328A6A23A81C4FAADAE8EC8AA7720A9C3A6B9B4"
+  },
+  "src/isharescreen/proxy/media/bitstream.py": {
+    "len": 2166,
+    "sha": "EB3FFA0DE89823A2117161A023424698EB0FF6481B2D37F938B433E966F0FC37"
+  },
+  "src/isharescreen/proxy/media/decode_common.py": {
+    "len": 9331,
+    "sha": "B9F6FE05D383C366E2866E094738FF116923A9E0F3AD6085A5DAF0912D84F226"
+  },
+  "src/isharescreen/proxy/media/hevc_rps.py": {
+    "len": 21119,
+    "sha": "91043EAF1EC66A12F6996C81E073845150043E081EFB4F6D6B9147C470DF05E3"
+  },
+  "src/isharescreen/proxy/media/hevc.py": {
+    "len": 55729,
+    "sha": "0ADCA6F873149D0CB7596B2947C91B1B4A2BFD213F3CE9735E1F95C54DCC1F91"
+  },
+  "src/isharescreen/proxy/media/hwcaps.py": {
+    "len": 5904,
+    "sha": "51695005750BE0B38652C2DF3316FAF525C53BE76E265D14ABC680CC2EE2DC74"
+  },
+  "src/isharescreen/proxy/media/nalu.py": {
+    "len": 3836,
+    "sha": "87DF4C4FA2CA7B6C4B8A13092319FFFF3F8759991406855C9FE40B28290DF4CA"
+  },
+  "src/isharescreen/proxy/media/qsv_candidate.py": {
+    "len": 37357,
+    "sha": "A2E5D22DF8DA383C28FB2F05F0467B95338B3A0F25D35F7F028E0365743D9AB4"
+  },
+  "src/isharescreen/proxy/media/qsvhevc.py": {
+    "len": 24841,
+    "sha": "80F92F470E8DDB6B355BAFB846663E1256F42887F48D4954E2EFF1B36684C4B3"
+  },
+  "src/isharescreen/proxy/media/quality_gate.py": {
+    "len": 26442,
+    "sha": "932C7F33EFCC822D4A0184148DA1F3DCFECF3858F338547E953505DB43F7246D"
+  },
+  "src/isharescreen/proxy/media/registry.py": {
+    "len": 13311,
+    "sha": "8218D1247F6EBBE0C580B8F3F271164537E45EBF95593C6EFBA7095C5D618F18"
+  },
+  "src/isharescreen/proxy/media/tiles.py": {
+    "len": 1390,
+    "sha": "44B94989D96FA1FB8F9C4AC690102A5BBEBD4DBF410A7EB809C5D44C9A5D652F"
+  },
+  "src/isharescreen/proxy/media/vtdecode.py": {
+    "len": 22632,
+    "sha": "A6B55BFDA945A75FAB9A2DBC420CE3762EE03466A392E3D8D3D68736863B9BF2"
+  },
+  "src/isharescreen/proxy/presentation_trace.py": {
+    "len": 4122,
+    "sha": "1F2B4C4A586B1E462E96AB346BBC67B66FE21137B4C608353DCF495257C2E559"
+  },
+  "src/isharescreen/proxy/protocol/__init__.py": {
+    "len": 139,
+    "sha": "8737C0FE680259C660637E73536AFBECD5AB958EFCCCEB3894122569243C1396"
+  },
+  "src/isharescreen/proxy/protocol/apple.py": {
+    "len": 3033,
+    "sha": "1B334B32626A932E295EC3C4936BF5AAECFF7D69BD7F5F3C443E02EE9F898FAE"
+  },
+  "src/isharescreen/proxy/protocol/auth.py": {
+    "len": 14175,
+    "sha": "F105E45275D2FDAA6E516DA9BE99B38428D0A3B238DE21FBE4D5C4319709D68A"
+  },
+  "src/isharescreen/proxy/protocol/burst.py": {
+    "len": 10830,
+    "sha": "1F5A2CF542459E25C56301C54F4C77CBE98D95A46C9323FC7DC952322616D58B"
+  },
+  "src/isharescreen/proxy/protocol/clipboard.py": {
+    "len": 11550,
+    "sha": "11526CA2E01FCF86D44D22150D2E667218AA3E0BDD4B183D62B85317C5325A12"
+  },
+  "src/isharescreen/proxy/protocol/enc1103.py": {
+    "len": 7108,
+    "sha": "6FAB0CAE5823CEB3D2336836604FEAADF964A40633C152B9BF006A3B4B9A03B5"
+  },
+  "src/isharescreen/proxy/protocol/negotiation.py": {
+    "len": 38990,
+    "sha": "31219AB9D3557AC65E37A081ED8FC25C3F07BECEDF6EB431B1FB8DED4C3E1217"
+  },
+  "src/isharescreen/proxy/protocol/offers.py": {
+    "len": 19290,
+    "sha": "87B68F0DED872F00F99282FBE4D6AAF50DE0530053F85C4A0A5935FA4818DD11"
+  },
+  "src/isharescreen/proxy/protocol/rfb.py": {
+    "len": 15069,
+    "sha": "1DA7B33B0ADFAF21F9B32F7DA4A2D43F184397107A190942AA857A5252DEAC77"
+  },
+  "src/isharescreen/proxy/protocol/rtcp.py": {
+    "len": 6381,
+    "sha": "5FC3D41FDD30D97902305F6F3733B27E619A160BEEC74CD0C87FA46F6D3CADE5"
+  },
+  "src/isharescreen/proxy/protocol/srtp.py": {
+    "len": 13525,
+    "sha": "0BEE32A1AC5AC696DFF1177FA779D5FF5234452BB6051DF475A34F79209D8BB2"
+  },
+  "src/isharescreen/proxy/protocol/startup_capture.py": {
+    "len": 4586,
+    "sha": "8030B4B2B1E9E395B04DE54B3931B756474F479B43BC07E462712DF4752083F8"
+  },
+  "src/isharescreen/proxy/recovery_probe.py": {
+    "len": 2904,
+    "sha": "96BFFA025C7A890A1C7C8681AC01200C85959A2FB45549F6FE7E56CB344E3E3C"
+  },
+  "src/isharescreen/proxy/session.py": {
+    "len": 235439,
+    "sha": "2A26B4618FAAB57D71C58631DF0400FCB9AF988A09868C23ACB0318B9972E0B4"
+  },
+  "src/isharescreen/proxy/stream_freshness.py": {
+    "len": 1143,
+    "sha": "D83060C2152495C95A74AE43BDA5957A38A0DCC5B9DFBAECF1A82FFE8C95C093"
+  },
+  "src/isharescreen/tui/__init__.py": {
+    "len": 448,
+    "sha": "F242AB26195D4BF193B360F497B73B5C65225E3503F4152ACF6371313B195409"
+  },
+  "src/isharescreen/tui/entry.py": {
+    "len": 1881,
+    "sha": "055EF36D4E79E0B71BAB6BF053972FA107B144ED5E45B71CA1B071058D89078D"
+  },
+  "src/isharescreen/tui/storage.py": {
+    "len": 4317,
+    "sha": "1A5216E6FFF16AFA826459B4198AF0C5B2967FB66F3ED4BC2533F5E55342471C"
+  },
+  "src/isharescreen/util/__init__.py": {
+    "len": 422,
+    "sha": "8A4A898471D3F9DEE795F444BAFCE55B8D0FCF4AB1C21CA1929AC79EB79DD018"
+  },
+  "src/isharescreen/util/pcap_recorder.py": {
+    "len": 21012,
+    "sha": "703E2D220558056F154AD4DE8B6C6B67E06AE5F717B374C4A5AA3AF778B9DA81"
+  },
+  "test-callback-differential.py": {
+    "len": 2993,
+    "sha": "0AF0734863522612DBB3E3C19EA997257D72F91525A1DA4C5FF142B2FE74D5AD"
+  },
+  "test-control-projection.mjs": {
+    "len": 1266,
+    "sha": "F2368D30D8DBA6F1258F59C2719DFCEC7E3C0CAE8830C9B1965726E34F9FE44E"
+  },
+  "test-control-stats.py": {
+    "len": 1816,
+    "sha": "C905F64CDA350128259E0A963F7FE317DE18107ED1C944AA00049F1DC67A6E22"
+  },
+  "test-control-write-fence.py": {
+    "len": 2840,
+    "sha": "CBAC117AC55F63D8C05A304188AF4AABB21E056CAF74E07E7FC678DF1148808A"
+  },
+  "test-key-edges.py": {
+    "len": 3527,
+    "sha": "E2CCD65167A957453120BA3FDB489BB84E3AFDF4BDC7F97D2421EC83FD48C798"
+  },
+  "test-pointer-emission.mjs": {
+    "len": 2561,
+    "sha": "FC7AC2D22F831EFA216E7C3E159CCDAA5FB4AEDC7C3A9697FDF31BA7627B2000"
+  },
+  "test-pointer-fence.py": {
+    "len": 3876,
+    "sha": "AF43A851A18C0EA618CC801BAE21B987264F2AAD60F2D1DAA585CEF9507197E4"
+  }
+}

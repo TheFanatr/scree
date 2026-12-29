@@ -1,0 +1,1 @@
+AGPL iShareScreen exact .31 original complete compiler-source snapshot (source/entry files from original 99-member reviewed manifest 2E0CFC8E). Historical source preservation only; prior .31 package remains offered and original binary retained. Delta source ece8f0ce and full package witness c432c393 previously archived. No new build/deployment.

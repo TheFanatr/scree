@@ -1,0 +1,87 @@
+[
+  {
+    "relative": ".gitattributes",
+    "size": 9,
+    "sha": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  {
+    "relative": "LICENSE",
+    "size": 34523,
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  {
+    "relative": "README.md",
+    "size": 770,
+    "sha": "79A4DBE948E04F827BD41379E0D3DBAF387CAC0F722CD34655CD032E7B2944F7"
+  },
+  {
+    "relative": "before\\settings-fixture-initial.py",
+    "size": 4848,
+    "sha": "4BC45E8E922D1E42F3E4EC144857E40F3F9AE504D9A4275B5272606AFC6B91AB"
+  },
+  {
+    "relative": "entry\\native_entry.py",
+    "size": 4315,
+    "sha": "FE4A8096140256978F84DB6C7B1C7A7D60A34025561C7310E5EFD01DEBDB2212"
+  },
+  {
+    "relative": "entry\\native_workspace_settings_fixture.py",
+    "size": 4918,
+    "sha": "F616E575E43ABF4CFE9D8A302BA9556A06674D51E6EB2F0A424F2A496501A6FF"
+  },
+  {
+    "relative": "native-host\\LocalWorkspaceForm.cs",
+    "size": 10656,
+    "sha": "4795EECD7412A2C475A8CBDD2D2FA656566CB275F12452770E7EB4A4AD895E2C"
+  },
+  {
+    "relative": "native-host\\NuGet.Config",
+    "size": 73,
+    "sha": "E497501960554D323EEF45860C14474958ACCD1AE7F3AE6F95B10E4C1D340401"
+  },
+  {
+    "relative": "native-host\\OwnedViewerAdmission.cs",
+    "size": 2120,
+    "sha": "B922B8F71AC2E59E26EDEC811B96F21086BB0313D83C9D355DAD484FAB7ACB1A"
+  },
+  {
+    "relative": "native-host\\PreviewWorkspace.cs",
+    "size": 10227,
+    "sha": "56001468C2E94EF36EB0730561384A1A26561E1F609A6578A8A705D14795D00F"
+  },
+  {
+    "relative": "native-host\\Program.cs",
+    "size": 22841,
+    "sha": "3C171BC5F715FCEB5DE6DF8190367A4CE074F6CE10213DA07B9E8FB6B9A56C97"
+  },
+  {
+    "relative": "native-host\\RecoveryWitness.cs",
+    "size": 4494,
+    "sha": "121627200609A8D4073CDAE02F6FBDD57C15CB2C0C91E8F939058E5A4CF7B195"
+  },
+  {
+    "relative": "native-host\\TracePreviewLauncher.csproj",
+    "size": 746,
+    "sha": "CD58AE04478DCF1AFFDE668ACE7FDE2EADE34BADC6F5037E2780416D631EEE6D"
+  },
+  {
+    "relative": "native-host\\WorkspaceBook.cs",
+    "size": 3678,
+    "sha": "8B2548AB9151B0DD490113855FEFC284E74BE987592FD8A4327555A65FE64F43"
+  },
+  {
+    "relative": "native-host\\WorkspaceBookWitness.cs",
+    "size": 1876,
+    "sha": "1D42BDCEEF27C3D32E075966F30FF940B929440D01A7FCC29604C1A7773C993B"
+  },
+  {
+    "relative": "src\\isharescreen\\gui\\connect.py",
+    "size": 72518,
+    "sha": "8287BCA97201B4A1D73C5DC41D9CFCBFDF141185BCECCC70B07D12CD5804874C"
+  },
+  {
+    "relative": "src\\isharescreen\\gui\\workspace_settings.py",
+    "size": 5411,
+    "sha": "2E1AB7C54B2B7AB41B77B96C04CEC932E58C9AA1501CB0A694A521ABD0A98A1E"
+  }
+]

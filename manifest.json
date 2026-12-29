@@ -1,0 +1,27 @@
+[
+  {
+    "relative": ".gitattributes",
+    "size": 9,
+    "sha": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992"
+  },
+  {
+    "relative": "native_ui_health_fixture.py",
+    "size": 5698,
+    "sha": "2B90F9277B039109471837AB913A173751C5DE54205D36C61FE5E0ABCBA71980"
+  },
+  {
+    "relative": "README.md",
+    "size": 635,
+    "sha": "540A9EE5CB4FAFF35858DD5E01FE614E8EAFC7FFC31EF46355A5E660944E94B5"
+  },
+  {
+    "relative": "source-native-health.exit",
+    "size": 3,
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354"
+  },
+  {
+    "relative": "source-native-health.stdout",
+    "size": 771,
+    "sha": "61393CCE509C909EF16D810861991FDF233088954285985D4B0778EE108E105D"
+  }
+]

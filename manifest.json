@@ -93,5 +93,10 @@
     "relative": "LICENSE",
     "size": 34523,
     "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0"
+  },
+  {
+    "relative": "host/RecoveryWitness.cs",
+    "size": 4494,
+    "sha": "121627200609A8D4073CDAE02F6FBDD57C15CB2C0C91E8F939058E5A4CF7B195"
   }
 ]

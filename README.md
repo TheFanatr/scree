@@ -1,0 +1,1 @@
+AGPL .32 pre-pin actual native host sources and generated packaged-process identity harness. Native five regression checks passed (after exact first-frame wording correction). Prior .31 exact onefile process observation confirms same image path for child and parent. Backend pin and .32 actual compiled lineage still pending; no package/activation.

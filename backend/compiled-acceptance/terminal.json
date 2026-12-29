@@ -1,0 +1,38 @@
+{
+  "frameComponent": {
+    "actual_local_view_reopen": true,
+    "reopen_present_count": 15,
+    "actual_entry_generated": true,
+    "native_local_controls": true,
+    "native_button_scoped_selection": true,
+    "retained_renderer": true,
+    "empty_recovery": true,
+    "wide": [
+      814,
+      541
+    ],
+    "narrow": [
+      464,
+      611
+    ],
+    "actual_gpu_presents": 14,
+    "actual_frame_component": true,
+    "actual_view_scope": true,
+    "no_remote": true
+  },
+  "tests": 6,
+  "blankUpdateSuppressed": true,
+  "parentTrace": "B30D16736A006C4C0E16C663CBE07719549D9D45E76C141E8726EB65D4D5C83A",
+  "sha": "F06C1F037BDEEA5637CB212D4EC797B8C1564F4BC94DB6942906BFBBEA410170",
+  "generatedOnly": true,
+  "parentPresents": 30,
+  "successorTrace": "D7DB2BFE2BC3EAB1F4F56DE001FF959C8776DA3781067FDD61458AA20B68EF03",
+  "activePaints": 24,
+  "localViewOption": true,
+  "wrongModeRejected": true,
+  "manifest": "18F0EDEA539F1A3DEE07FF72E22F103BEB8CCF172D6FD1DF1F0EBAFF236F4514",
+  "priorThresholdRejected": true,
+  "pass": true,
+  "combinedSourceReceipt": "8D89F1EEE1423D5AA2DB85C367597081C4C00DFFEDEFFA2563EC9E98D9112702",
+  "actualPresents": 29
+}

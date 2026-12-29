@@ -1,0 +1,8 @@
+PASS exact compiled Connect/Dashboard template anchors and hashes, no normal launch
+PASS 830x550, own native caption exact, client=(830, 550), no active window
+PASS 830x550, own native caption exact, client=(830, 550), no active window
+PASS 830x550, own native caption exact, client=(830, 550), no active window
+PASS 480x670, own native caption exact, client=(480, 670), no active window
+PASS 480x670, own native caption exact, client=(480, 670), no active window
+PASS 480x670, own native caption exact, client=(480, 670), no active window
+PASS generated-only native title witness; no remote input or capture

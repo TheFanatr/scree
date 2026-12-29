@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.10.0.schema.json
+PackageIdentifier: ChiliLocal.iShareScreen.Workspace027
+PackageVersion: 0.1.0.27
+PackageLocale: en-US
+Publisher: ChiliLocal
+PackageName: "iShareScreen (Owned Viewer Workspaces Preview)"
+License: See bundled notices
+ShortDescription: Pinned private package
+InstallerType: zip
+NestedInstallerType: portable
+ArchiveBinariesDependOnPath: true
+NestedInstallerFiles:
+- RelativeFilePath: TracePreviewLauncher.exe
+  PortableCommandAlias: iss-workspace-027.exe
+Installers:
+- Architecture: x64
+  InstallerUrl: http://127.0.0.1:54321/00000000-0000-0000-0000-000000000000/iss-workspace-027.zip
+  InstallerSha256: C467DF7E19F536716303A3779393B2E6963AEBA97583D61464667C27101BDCC4
+ManifestType: singleton
+ManifestVersion: 1.10.0
+
+
+
+
+

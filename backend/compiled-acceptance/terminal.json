@@ -1,0 +1,39 @@
+{
+  "localViewOption": true,
+  "generatedOnly": true,
+  "wrongModeRejected": true,
+  "sha": "194320EA92086BDF8A9DCC8DDCE4EC287B97E9FC36CE90D0C64812723180D57E",
+  "sourceEvidence": {
+    "pointer.stdout": "F1E088DA907347F9246BF23F1B35EDC49F3C17ADBAA14DC5D0960F0B744ED369",
+    "keys.stdout": "A00428B9EEA616171EEEEE57AD7934544F4EC3CC3CBBDB17CD2722F28A65908B",
+    "differential.stdout": "4C800B1D67B71ED81E6A00CB770E6E6EA924A91CBE1557CB71B262BC63A48686",
+    "emission.stdout": "C7FB3DEE1F492062677DA56DAF9AEF67E6C26326BF7DA18B5D5EBBDFF91AF534"
+  },
+  "pass": true,
+  "realRemoteAcceptance": false,
+  "nativePointer": "B89ADFA746759D1F1CBEF44D5C2113C0982604D8E9B9E39A169CD31BB2CB3E62",
+  "compiledDistributionViewer": "E21523B5185E619DC3671DB57AEAB1CE3038F3CDC13A4F0A5E402985E83C03D5",
+  "compilerManifest": "9BFDBF11335C46F54724DBD02552D2879FE9D46939F185DBBFBEB9E3FCB2E072",
+  "tests": 6,
+  "frameComponent": {
+    "actual_local_view_reopen": true,
+    "reopen_present_count": 15,
+    "actual_entry_generated": true,
+    "native_local_controls": true,
+    "native_button_scoped_selection": true,
+    "retained_renderer": true,
+    "empty_recovery": true,
+    "wide": [
+      814,
+      541
+    ],
+    "narrow": [
+      464,
+      611
+    ],
+    "actual_gpu_presents": 14,
+    "actual_frame_component": true,
+    "actual_view_scope": true,
+    "no_remote": true
+  }
+}

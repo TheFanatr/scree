@@ -1,0 +1,1 @@
+PASS actual workspace and viewer tabs, scoped naming, stale/replayed notice refusal, separate generated scopes/profiles, retained drafts, wide/narrow, clear and replacement of one owner, closing selected only, no backend or network.

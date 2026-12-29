@@ -1,0 +1,117 @@
+[
+  {
+    "relative": "backend/compiled-acceptance/health/stdout.txt",
+    "sha": "0C47ED9760786893455DAB643F14DEFBA5EDABB28499CE2DBCA220A7ED0525D3",
+    "size": 617
+  },
+  {
+    "relative": "backend/compiled-acceptance/terminal.json",
+    "sha": "203920746A17C364B3801D0090E7612A3287745406AFA14BD15D7CEED52F02B4",
+    "size": 1406
+  },
+  {
+    "relative": "backend/compiled-acceptance/workspace/stdout.txt",
+    "sha": "A293AA8B4DC9884B65AF103398CE5B70F48E5098ADCB63DB098D230678954526",
+    "size": 365
+  },
+  {
+    "relative": "backend/src/isharescreen/frontend/desktop/app.py",
+    "sha": "DF62230DCC7169EE64BE7567DE86A0AB6386637D6BC4B28569471BAFD35B60DF",
+    "size": 79485
+  },
+  {
+    "relative": "backend/src/isharescreen/frontend/desktop/keymap.py",
+    "sha": "AEFCC139C7CD0523F0700A2876F95E3A3595955380DF32C03397A1BA6B72C026",
+    "size": 5040
+  },
+  {
+    "relative": "backend/src/isharescreen/frontend/wt/server.py",
+    "sha": "77DFA1D06C30175B0936BD99F05A78529513E8AA8EDA4328F6C1B31C41C7672A",
+    "size": 90511
+  },
+  {
+    "relative": "backend/src/isharescreen/frontend/wt/static/index.html",
+    "sha": "E21523B5185E619DC3671DB57AEAB1CE3038F3CDC13A4F0A5E402985E83C03D5",
+    "size": 77651
+  },
+  {
+    "relative": "host/LocalWorkspaceForm.cs",
+    "sha": "34AA42199C5BF0FF3040755939F356AEAD741B6CA115DC38FF60F4722E5D4FB7",
+    "size": 7940
+  },
+  {
+    "relative": "host/manifest028.yaml",
+    "sha": "C08BA14A7A2C7BD9A2C5CA464C4750533417E9F45E8765EAF31B886B66DD28B3",
+    "size": 829
+  },
+  {
+    "relative": "host/NuGet.Config",
+    "sha": "E497501960554D323EEF45860C14474958ACCD1AE7F3AE6F95B10E4C1D340401",
+    "size": 73
+  },
+  {
+    "relative": "host/OwnedViewerAdmission.cs",
+    "sha": "D71EF69D57DAF1A5020966D41A8ECFDDF008F2927268D78B80D1BCBA4BC1AF3A",
+    "size": 2008
+  },
+  {
+    "relative": "host/package-receipt-028.json",
+    "sha": "8617934C1EC52B33069CDD2847DF2B30D3AF24803724169252A6EF22BE17DB59",
+    "size": 3696
+  },
+  {
+    "relative": "host/PreviewWorkspace.cs",
+    "sha": "7369115EAA55300EB73F587CEE41603117B8CBBD894956BA72EF7DD9B904679D",
+    "size": 9399
+  },
+  {
+    "relative": "host/Program.cs",
+    "sha": "5E2C1DC0BD4ADCC30362194D506B9768F49FEE470226DC7ED4B8A7668600865F",
+    "size": 17162
+  },
+  {
+    "relative": "host/TracePreviewLauncher.csproj",
+    "sha": "CD58AE04478DCF1AFFDE668ACE7FDE2EADE34BADC6F5037E2780416D631EEE6D",
+    "size": 746
+  },
+  {
+    "relative": "LICENSE",
+    "sha": "0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0",
+    "size": 34523
+  },
+  {
+    "relative": "native-proof/multi-result.txt",
+    "sha": "42CC23511E494F5917F76B245ABB721E94F584D465344597BEBC8ABD627A38F0",
+    "size": 232
+  },
+  {
+    "relative": "native-proof/self-test.exit",
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "size": 3
+  },
+  {
+    "relative": "native-proof/viewer-admission-result.txt",
+    "sha": "FAED44A7FF66DBD6490FA4B9AE27DCF5337354BEA2D6BC7808213B3DCB79EF66",
+    "size": 147
+  },
+  {
+    "relative": "native-proof/workspace-multiple-self-test.exit",
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "size": 3
+  },
+  {
+    "relative": "native-proof/workspace-origin-self-test.exit",
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "size": 3
+  },
+  {
+    "relative": "native-proof/workspace-viewer-admission-self-test.exit",
+    "sha": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+    "size": 3
+  },
+  {
+    "relative": "README.md",
+    "sha": "043A723193B8F39A050056225E70F60D7151C118DB22200368A34AA63305B810",
+    "size": 429
+  }
+]

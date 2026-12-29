@@ -1,0 +1,1 @@
+{"actual_local_view_reopen": true, "reopen_present_count": 15, "actual_entry_generated": true, "native_local_controls": true, "native_button_scoped_selection": true, "retained_renderer": true, "empty_recovery": true, "wide": [814, 541], "narrow": [464, 611], "actual_gpu_presents": 14, "actual_frame_component": true, "actual_view_scope": true, "no_remote": true}

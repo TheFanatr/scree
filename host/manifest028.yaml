@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.10.0.schema.json
+PackageIdentifier: ChiliLocal.iShareScreen.Workspace028
+PackageVersion: 0.1.0.28
+PackageLocale: en-US
+Publisher: ChiliLocal
+PackageName: "iShareScreen (Input Recovery Preview)"
+License: See bundled notices
+ShortDescription: Pinned private package
+InstallerType: zip
+NestedInstallerType: portable
+ArchiveBinariesDependOnPath: true
+NestedInstallerFiles:
+- RelativeFilePath: TracePreviewLauncher.exe
+  PortableCommandAlias: iss-workspace-028.exe
+Installers:
+- Architecture: x64
+  InstallerUrl: http://127.0.0.1:54321/00000000-0000-0000-0000-000000000000/iss-workspace-028.zip
+  InstallerSha256: 125DCF32D400BF6F35BA659913036699E0BBC96F7BDBAB622899C565F754638D
+ManifestType: singleton
+ManifestVersion: 1.10.0
+
+
+
+
+
+

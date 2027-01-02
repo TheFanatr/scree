@@ -23,10 +23,14 @@ def proof():
     from isharescreen.gui import connect as ui
     assert ui._PROC is None and ui._CTRL_SOCK is None
     digest=lambda x:hashlib.sha256(x.encode("utf8")).hexdigest()
-    assert digest(ui._FORM)=="42b154af723f60b12eb2c3f0f5cc547bb833035994999ba17ffa42d67b4ee5c4"
+    assert digest(ui._FORM)=="3ee75c6a90102d6b70f001af2ebb73e16cf5e38b4cb9f824a52085cc5be89c75"
     assert digest(ui._DASH)=="a3aa904739cabc5ebb7d4d3d7dc824e4410efadba990f392b44409af2ecd28d3"
     assert 'class="page-nav"' in ui._FORM and 'class="lab-link"' in ui._DASH and '.top .meta:empty' in ui._DASH
     assert "__LOCAL_VIEW_OPTION__" in ui._FORM and "syncLocalViews" in ui._FORM
+    assert "__HOSTED_VIEW_OPTION__" in ui._FORM and "__HOSTED_VIEW_HELP__" in ui._FORM
+    assert ui._normalize_viewer_choice({"frontend":"hosted"}) == {"frontend":"desktop","hosted_surface":"on"}
+    assert ui._normalize_viewer_choice({"frontend":"desktop"}) == {"frontend":"desktop"}
+    assert "disabled" in ui._local_view_option("hosted")
     assert "local_view_workspace" in ui._local_view_option("desktop")
     assert "disabled" not in ui._local_view_option("desktop")
     assert "disabled" in ui._local_view_option("browser")

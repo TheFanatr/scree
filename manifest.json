@@ -71,8 +71,8 @@
   },
   {
     "path": "native-host\\Program.cs",
-    "sha": "9D8F6FBFA1872F68B16B055FC286434B494D02620113F8232A4094EEF63DAC36",
-    "size": 23441
+    "sha": "907E2B7D27F60627284D6B28C83DDBBD1509E641175DC9E56343A007BD7CED7B",
+    "size": 24839
   },
   {
     "path": "native-host\\RecoveryWitness.cs",

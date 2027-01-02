@@ -62,7 +62,29 @@ static class Program {
         var tabs=new TabControl{Dock=DockStyle.Fill,AccessibleName="Local workspace tabs",Multiline=true};
         var toolbar=new FlowLayoutPanel{Dock=DockStyle.Top,Height=44,Padding=new Padding(8,5,0,4),WrapContents=false};
         var add=new Button{Text="New workspace",AutoSize=true};var close=new Button{Text="Remove saved workspace",AccessibleDescription="Removes the inactive workspace from the saved list. Quitting the launcher keeps saved workspaces.",AutoSize=true};
-        var name=new TextBox{Width=128,MaxLength=24,AccessibleName="Selected workspace name"};var rename=new Button{Text="Rename",AutoSize=true};toolbar.Controls.Add(add);toolbar.Controls.Add(close);toolbar.Controls.Add(name);toolbar.Controls.Add(rename);toolbar.WrapContents=true;toolbar.Height=44;form.Controls.Add(tabs);form.Controls.Add(toolbar);void LayoutToolbar(){bool narrow=form.ClientSize.Width<560;toolbar.SetFlowBreak(close,narrow);toolbar.Height=narrow?90:44;}form.Resize+=(_,_)=>LayoutToolbar();LayoutToolbar();
+        var name=new TextBox{Width=128,MaxLength=24,AccessibleName="Selected workspace name"};var rename=new Button{Text="Rename",AutoSize=true};toolbar.Controls.Add(add);toolbar.Controls.Add(close);toolbar.Controls.Add(name);toolbar.Controls.Add(rename);toolbar.WrapContents=true;toolbar.Height=44;form.Controls.Add(tabs);form.Controls.Add(toolbar);void LayoutToolbar(){
+            toolbar.SuspendLayout();
+            bool compact=form.ClientSize.Width<560;
+            add.Text=compact?"New":"New workspace";add.AccessibleName="New workspace";
+            close.Text=compact?"Remove":"Remove saved workspace";close.AccessibleName="Remove saved workspace";
+            name.Width=compact?104:128;
+            foreach(var button in new[]{add,close,rename}){
+                button.AutoSize=!compact;
+                if(compact){
+                    var text=TextRenderer.MeasureText(button.Text,button.Font);
+                    button.Size=new Size(Math.Max(68,text.Width+20),Math.Max(30,text.Height+12));
+                }else button.Size=button.GetPreferredSize(Size.Empty);
+            }
+            int RowWidth(Control c)=>c.Width+c.Margin.Horizontal;
+            int RowHeight(Control c)=>c.Height+c.Margin.Vertical;
+            int available=Math.Max(1,form.ClientSize.Width-toolbar.Padding.Horizontal);
+            bool wrap=RowWidth(add)+RowWidth(close)+name.Width+name.Margin.Horizontal+RowWidth(rename)>available;
+            toolbar.SetFlowBreak(close,wrap);
+            int first=Math.Max(RowHeight(add),RowHeight(close));
+            int second=Math.Max(name.Height+name.Margin.Vertical,RowHeight(rename));
+            toolbar.Height=toolbar.Padding.Vertical+(wrap?first+second:Math.Max(first,second));
+            toolbar.ResumeLayout(true);
+        }form.Resize+=(_,_)=>LayoutToolbar();LayoutToolbar();
         var entries=new Dictionary<TabPage,PreviewWorkspace>();var names=new Dictionary<TabPage,string>();var ids=new Dictionary<TabPage,string>();int sequence=0;
         WorkspaceBook? book=null;WorkspaceBookData? restored=null;string? bookPin=null;string? bookIssue=null;bool restoring=true;string? generatedBookRoot=null;
         if(!test||bookTest){try{
@@ -92,7 +114,7 @@ static class Program {
           var ca=await Ready(a,pageA!);await ca.ExecuteScriptAsync("document.querySelector('#draft').value='draft A';true");
           var cb=await Ready(b,pageB!);await cb.ExecuteScriptAsync("document.querySelector('#draft').value='draft B';true");
           foreach(var sz in new[]{new Size(830,670),new Size(480,670)}){form.Size=sz;foreach(var p in new[]{pageA!,pageB!}){tabs.SelectedTab=p;await Task.Delay(200);var c=p==pageA?ca:cb;var expected=p==pageA?"draft A":"draft B";if(await c.ExecuteScriptAsync("document.querySelector('#draft').value")!=System.Text.Json.JsonSerializer.Serialize(expected)||await c.ExecuteScriptAsync("document.documentElement.scrollWidth<=innerWidth+1")!="true")throw new Exception("Draft or layout changed");}
-           if(!b.ValidateLayout()||add.Right>toolbar.ClientSize.Width||close.Right>toolbar.ClientSize.Width||rename.Right>toolbar.ClientSize.Width||rename.Bottom>toolbar.ClientSize.Height||!tabs.TabPages.Contains(pageA!)||!tabs.TabPages.Contains(pageB!))throw new Exception($"Native workspace chrome overflow {toolbar.ClientSize}; add={add.Bounds}; close={close.Bounds}; name={name.Bounds}; rename={rename.Bounds}; panel={b.ValidateLayout()}");using(var f=File.Create(Path.Combine(Environment.CurrentDirectory,sz.Width>500?"multi-wide.png":"multi-narrow.png"))){await cb.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Png,f);}using(var bitmap=new Bitmap(form.Width,form.Height)){form.DrawToBitmap(bitmap,new Rectangle(0,0,bitmap.Width,bitmap.Height));bitmap.Save(Path.Combine(Environment.CurrentDirectory,sz.Width>500?"chrome-wide.png":"chrome-narrow.png"),System.Drawing.Imaging.ImageFormat.Png);}}
+           if(sz.Width==480 && toolbar.Height>=70)throw new Exception("Compact toolbar still occupies two rows");if(!b.ValidateLayout()||add.Right>toolbar.ClientSize.Width||close.Right>toolbar.ClientSize.Width||rename.Right>toolbar.ClientSize.Width||rename.Bottom>toolbar.ClientSize.Height||!tabs.TabPages.Contains(pageA!)||!tabs.TabPages.Contains(pageB!))throw new Exception($"Native workspace chrome overflow {toolbar.ClientSize}; add={add.Bounds}; close={close.Bounds}; name={name.Bounds}; rename={rename.Bounds}; panel={b.ValidateLayout()}");using(var f=File.Create(Path.Combine(Environment.CurrentDirectory,sz.Width>500?"multi-wide.png":"multi-narrow.png"))){await cb.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Png,f);}using(var bitmap=new Bitmap(form.Width,form.Height)){form.DrawToBitmap(bitmap,new Rectangle(0,0,bitmap.Width,bitmap.Height));bitmap.Save(Path.Combine(Environment.CurrentDirectory,sz.Width>500?"chrome-wide.png":"chrome-narrow.png"),System.Drawing.Imaging.ImageFormat.Png);}}
           string pa=Path.Combine(Environment.CurrentDirectory,"profile-A"),pb=Path.Combine(Environment.CurrentDirectory,"profile-B");
           string announce(string value)=>"iShareScreen native-viewer 1 "+value;
           if(a.AcceptFixtureNotice(announce("1 ready http://127.0.0.1:65403/"),pa))throw new Exception("Ready without pending");

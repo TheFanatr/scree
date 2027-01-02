@@ -1,0 +1,31 @@
+import {test,expect} from "bun:test";
+import {readFileSync} from "node:fs";
+import {createHash} from "node:crypto";
+import {createContext,runInContext} from "node:vm";
+const path=new URL("./src/isharescreen/frontend/wt/static/index.html",import.meta.url);
+const html=readFileSync(path,"utf8");
+const block=html.split("// BEGIN ISS NOOK VIEWPORT V1")[1]?.split("// END ISS NOOK VIEWPORT V1")[0];
+if(!block)throw Error("production block missing");
+function harness({scope=true,frame=true,meta=true,port="65421",protocol="http:",host="127.0.0.1",pathname="/",search="",hash="",dpr=1,w=830,h=640}={}){
+ const queue=[],fits=[],canvas={width:1280,height:800},dataset={},location={protocol,hostname:host,port,pathname,search,hash};
+ const window={innerWidth:w,innerHeight:h,devicePixelRatio:dpr,requestAnimationFrame:f=>queue.push(f)};
+ window.top=frame?window:{};
+ const document={querySelector:()=>meta?{}:null,documentElement:{dataset}};
+ if(!scope)location.pathname="/other";
+ runInContext(block,createContext({window,location,document,canvas,fitCanvasToStage:(a,b)=>fits.push([a,b])}));
+ const f=(seq=1,over={})=>({v:1,kind:"nook-viewport",seq,scale:dpr,widthPx:Math.round(w*dpr),heightPx:Math.round(h*dpr),safePx:{top:0,right:0,bottom:0,left:0},...over});
+ return {window,location,queue,fits,dataset,canvas,f,apply:value=>window.applyNookGeometry(value),tick:()=>queue.shift()?.()};
+}
+test("actual full viewer script parses and one opt-in",()=>{const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];expect(scripts.length).toBe(1);expect(()=>new Function(scripts[0][1])).not.toThrow();expect(html.match(/<meta name="nook-viewport" content="1" \/>/g).length).toBe(1);expect(block).not.toMatch(/\b(fetch|WebTransport|postMessage|dispatchEvent|sendInput|sendDatagram|chrome\.webview)\b/);});
+test("ordinary root browser remains inert absent host frames",()=>{const a=harness();expect(a.fits).toEqual([]);expect(a.queue).toHaveLength(0);expect(a.dataset.nookViewportSequence).toBeUndefined();});
+test("no callback on default stock, nonroot, iframe, HTTPS, query, fragment, nonloopback or absent port",()=>{for(const o of [{meta:false},{scope:false},{frame:false},{protocol:"https:"},{search:"?display=1"},{hash:"#x"},{host:"example.invalid"},{port:""}])expect(harness(o).window.applyNookGeometry).toBeUndefined();});
+test("ordinary exact viewport geometry refits only existing canvas",()=>{const a=harness();expect(a.apply(a.f())).toBe(true);expect(a.fits).toEqual([]);a.tick();expect(a.fits).toEqual([[1280,800]]);expect(a.dataset.nookViewportSequence).toBe("1");});
+test("monotonic sequence and latest queued wins",()=>{const a=harness();expect(a.apply(a.f(1))).toBe(true);expect(a.apply(a.f(3))).toBe(true);expect(a.apply(a.f(2))).toBe(false);expect(a.apply(a.f(3))).toBe(false);expect(a.queue).toHaveLength(1);a.tick();expect(a.fits).toHaveLength(1);expect(a.dataset.nookViewportSequence).toBe("3");});
+test("malformed geometry leaves queue and sequence unchanged",()=>{const a=harness();for(const f of [null,[],{},a.f(1,{v:2}),a.f(1,{kind:"other"}),a.f(0),a.f(1.5),a.f(1,{widthPx:0}),a.f(1,{heightPx:32769}),a.f(1,{scale:NaN}),a.f(1,{scale:.5}),a.f(1,{scale:9}),a.f(1,{safePx:{top:1,right:0,bottom:0,left:0}}),a.f(1,{safePx:{top:0,right:0,bottom:0,left:0,extra:1}}),a.f(1,{command:"no"}),a.f(1,{widthPx:"830"})])expect(a.apply(f)).toBe(false);expect(a.queue).toHaveLength(0);expect(a.apply(a.f(1))).toBe(true);a.tick();expect(a.dataset.nookViewportSequence).toBe("1");});
+test("DPI mismatch dropped after bounded two frames, no layout mutation",()=>{const a=harness({dpr:2,w:480,h:640});expect(a.apply(a.f(1,{scale:1,widthPx:480,heightPx:640}))).toBe(true);a.tick();expect(a.queue).toHaveLength(1);a.tick();expect(a.queue).toHaveLength(0);expect(a.fits).toHaveLength(0);expect(a.dataset.nookViewportSequence).toBeUndefined();expect(a.apply(a.f(2))).toBe(true);a.tick();expect(a.dataset.nookViewportSequence).toBe("2");});
+test("narrow arrival waits for matching DOM once then refits",()=>{const a=harness();expect(a.apply(a.f(1,{widthPx:480}))).toBe(true);a.tick();expect(a.fits).toHaveLength(0);a.window.innerWidth=480;a.tick();expect(a.fits).toHaveLength(1);expect(a.dataset.nookViewportSequence).toBe("1");});
+test("stale dimensions do not alter existing browser viewport",()=>{const a=harness();expect(a.apply(a.f(1,{widthPx:480}))).toBe(true);a.tick();a.tick();expect(a.fits).toHaveLength(0);expect(a.window.innerWidth).toBe(830);expect(a.apply(a.f(1))).toBe(false);expect(a.queue).toHaveLength(0);});
+test("superseding a queued mismatch cancels earlier frame",()=>{const a=harness();a.apply(a.f(1,{widthPx:480}));a.tick();a.apply(a.f(2));a.tick();expect(a.fits).toHaveLength(1);expect(a.dataset.nookViewportSequence).toBe("2");expect(a.queue).toHaveLength(0);});
+test("caller mutation after acceptance cannot change queued dimensions",()=>{const a=harness();const f=a.f();expect(a.apply(f)).toBe(true);f.widthPx=10;f.seq=50;a.tick();expect(a.dataset.nookViewportSequence).toBe("1");expect(a.fits).toHaveLength(1);});
+test("scope rechecked before apply and flush",()=>{const a=harness();expect(a.apply(a.f())).toBe(true);a.location.hash="#changed";a.tick();expect(a.fits).toHaveLength(0);expect(a.apply(a.f(2))).toBe(false);});
+test("zero canvas has no fit and no applied sequence",()=>{const a=harness();a.canvas.width=0;expect(a.apply(a.f())).toBe(true);a.tick();expect(a.fits).toHaveLength(0);expect(a.dataset.nookViewportSequence).toBeUndefined();});

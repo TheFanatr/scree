@@ -7,6 +7,7 @@
 <meta name="theme-color" content="#10141c" />
 <link rel="icon" type="image/png" href="/icon-192.png" />
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+<meta name="nook-viewport" content="1" />
 <style>
   html, body {
     margin: 0; padding: 0; height: 100%; background: #000;
@@ -1715,6 +1716,74 @@ function keysymFromEvent(e) {
 window.addEventListener("resize", () => {
   if (canvas.width && canvas.height) fitCanvasToStage(canvas.width, canvas.height);
 });
+
+// BEGIN ISS NOOK VIEWPORT V1
+// Geometry-only page opt-in for the existing native loopback workspace.
+// No window messaging, transport or input action; ordinary browsers do not
+// receive native frames. The DOM still owns all stage and canvas sizing.
+(() => {
+  const inScope = () => window === window.top &&
+    location.protocol === "http:" &&
+    (location.hostname === "127.0.0.1" || location.hostname === "localhost") &&
+    location.port !== "" && location.pathname === "/" &&
+    location.search === "" && location.hash === "" &&
+    !!document.querySelector('meta[name=nook-viewport][content="1"]');
+  if (!inScope()) return;
+  let newest = 0, pending = null, scheduled = false;
+  const dimension = n => Number.isSafeInteger(n) && n > 0 && n <= 32768;
+  const ownKeys = (o, keys) => o !== null && typeof o === "object" &&
+    !Array.isArray(o) && Object.keys(o).length === keys.length &&
+    keys.every(k => Object.prototype.hasOwnProperty.call(o, k));
+  function valid(f) {
+    return ownKeys(f, ["v","kind","seq","scale","widthPx","heightPx","safePx"]) &&
+      f.v === 1 && f.kind === "nook-viewport" &&
+      Number.isSafeInteger(f.seq) && f.seq > newest &&
+      Number.isFinite(f.scale) && f.scale >= 1 && f.scale <= 8 &&
+      dimension(f.widthPx) && dimension(f.heightPx) &&
+      ownKeys(f.safePx, ["top","right","bottom","left"]) &&
+      ["top","right","bottom","left"].every(k => f.safePx[k] === 0);
+  }
+  function schedule() {
+    if (scheduled) return;
+    scheduled = true;
+    window.requestAnimationFrame(flush);
+  }
+  function flush() {
+    scheduled = false;
+    const item = pending;
+    pending = null;
+    if (!item || !inScope()) return;
+    const f = item.frame;
+    // A native size notification may precede the browser's DOM viewport.
+    // Never override browser stage dimensions (they also feed normal Auto
+    // resolution reporting). Wait at most two frames, then drop mismatch.
+    const dpr = window.devicePixelRatio || 1;
+    const match = Math.abs(dpr - f.scale) <= 0.01 &&
+      Math.abs(window.innerWidth - f.widthPx / f.scale) <= 2 &&
+      Math.abs(window.innerHeight - f.heightPx / f.scale) <= 2;
+    if (!match) {
+      if (item.retry === 0) {
+        pending = {frame:f, retry:1};
+        schedule();
+      }
+      return;
+    }
+    if (canvas.width > 0 && canvas.height > 0) {
+      fitCanvasToStage(canvas.width, canvas.height);
+      document.documentElement.dataset.nookViewportSequence = String(f.seq);
+    }
+  }
+  window.applyNookGeometry = f => {
+    if (!inScope() || !valid(f)) return false;
+    newest = f.seq;
+    // Copy only the numeric geometry fields: the queued frame cannot be
+    // changed by a caller after validation. Latest valid sequence wins.
+    pending = {frame:{seq:f.seq,scale:f.scale,widthPx:f.widthPx,heightPx:f.heightPx},retry:0};
+    schedule();
+    return true;
+  };
+})();
+// END ISS NOOK VIEWPORT V1
 
 main().catch(e => { setStatus(`fatal: ${e.message || e}`, "err"); console.error(e); });
 </script>

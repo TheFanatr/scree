@@ -7,7 +7,10 @@ using Microsoft.Web.WebView2.WinForms;
 // Local presentation of the already-launched, owner-controlled dashboard only.
 // No remote workflow, host bridge, new backend, or arbitrary URL input.
 sealed class LocalWorkspacePanel:UserControl {
-    readonly Uri endpoint; readonly string profile; readonly bool generatedTest,viewer;
+    readonly Uri endpoint; readonly string profile; readonly bool generatedTest,viewer,generatedViewportOptIn;
+    System.Threading.CancellationTokenSource? geometryStop; Action? unbindGeometry;
+    internal bool GeometryBound=>geometryStop!=null;
+    void StopGeometry(){var stop=geometryStop;geometryStop=null;stop?.Cancel();var unbind=unbindGeometry;unbindGeometry=null;unbind?.Invoke();stop?.Dispose();}
     bool initialized; int generation; WebView2 view=new(){Dock=DockStyle.Fill};
     readonly Button retry=new(){Dock=DockStyle.Top,Height=32,Text="Retry diagnostics",AccessibleName="Retry only this diagnostics panel",Visible=false,Enabled=false};
     readonly Label notice=new(){Dock=DockStyle.Top,Height=28,Text="Local workspace · Copy URL for browser."};
@@ -23,7 +26,8 @@ sealed class LocalWorkspacePanel:UserControl {
         int height=Math.Max(28,fit.Height+6);if(notice.Height!=height)notice.Height=height;
     }
     internal bool ValidateLayout()=>TextRenderer.MeasureText(notice.Text,notice.Font,new Size(Math.Max(1,notice.ClientSize.Width),int.MaxValue),TextFormatFlags.WordBreak).Height<=notice.ClientSize.Height;
-    internal LocalWorkspacePanel(Uri source,string profileRoot,bool generatedTest=false,bool viewer=false) {
+    internal LocalWorkspacePanel(Uri source,string profileRoot,bool generatedTest=false,bool viewer=false,bool generatedViewportOptIn=false) {
+        if(generatedViewportOptIn&&!generatedTest)throw new ArgumentException("Generated opt-in only.");this.generatedViewportOptIn=generatedViewportOptIn;
         if(!IsLocalDashboard(source))throw new ArgumentException("Expected the existing local dashboard URL.");
         endpoint=source;profile=System.IO.Path.GetFullPath(profileRoot);this.generatedTest=generatedTest;this.viewer=viewer;
         Dock=DockStyle.Fill;AccessibleName=viewer?"Owned viewer":"Local workspace";
@@ -32,16 +36,17 @@ sealed class LocalWorkspacePanel:UserControl {
         Resize+=(_,_)=>LayoutNotice();notice.TextChanged+=(_,_)=>LayoutNotice();LayoutNotice();
         retry.Click+=async(_,_)=>{if(viewer||!retry.Enabled||IsDisposed)return;
             retry.Visible=false;retry.Enabled=false;notice.Text="Reopening this diagnostics panel…";
-            var old=view;generation++;Controls.Remove(old);old.Dispose();
+            StopGeometry();var old=view;generation++;Controls.Remove(old);old.Dispose();
             view=new WebView2{Dock=DockStyle.Fill};Controls.Add(view);view.SendToBack();
             await Initialize(view,generation);
         };
         Load+=async(_,_)=>{if(initialized)return;initialized=true;await Initialize(view,++generation);};
+        Disposed+=(_,_)=>StopGeometry();
     }
     bool Current(WebView2 candidate,int epoch)=>!IsDisposed&&!candidate.IsDisposed&&ReferenceEquals(candidate,view)&&epoch==generation;
     void Failed(WebView2 candidate,int epoch,string message){
         if(!Current(candidate,epoch))return;
-        notice.Text=message;candidate.Visible=false;
+        StopGeometry();notice.Text=message;candidate.Visible=false;
         // Reopening diagnostics does not launch, stop or reconnect the backend.
         if(!viewer){retry.Visible=true;retry.Enabled=true;retry.BringToFront();notice.BringToFront();}
     }
@@ -65,7 +70,8 @@ sealed class LocalWorkspacePanel:UserControl {
                 if(generatedTest){
                     string html="<!doctype html><html><head><meta charset=utf-8><title>Generated local workspace</title><style>body{font:16px Segoe UI,sans-serif;margin:20px}main{max-width:40em}</style></head><body><main><h1>Local workspace</h1><p>Generated fixture only. No session started.</p><p>Connect / Diagnostics</p><label>Draft <input id=draft autocomplete=off></label></main></body></html>";
                                         if(viewer)html="<!doctype html><html><head><meta charset=utf-8><title>Generated owned viewer</title><style>*{box-sizing:border-box}body{margin:0;height:100vh;overflow:hidden;display:grid;grid-template-rows:30px 1fr;background:#141b24;color:#ecf2f6;font:14px Segoe UI,sans-serif}header{padding:5px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}main{min-height:0;display:grid;place-items:center;padding:4px}#frame{width:min(100%,calc((100vh - 38px)*16/9));aspect-ratio:16/9;background:#24435d;color:white;display:grid;place-items:center;border:1px solid #456176;text-align:center}</style></head><body><header>Generated viewer "+endpoint.Port+" · no real session</header><main><div id=frame>Generated frame "+endpoint.Port+"</div></main></body></html>";
-                    if(SameOrigin(e.Request.Uri)&&e.Request.Method=="GET"&&new Uri(e.Request.Uri).AbsolutePath=="/")e.Response=env.CreateWebResourceResponse(new System.IO.MemoryStream(System.Text.Encoding.UTF8.GetBytes(html)),200,"Generated","Content-Type: text/html; charset=utf-8\r\nContent-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; frame-src 'none'\r\nCache-Control: no-store");
+                    if(generatedViewportOptIn)html=html.Replace("</head>","<meta name=nook-viewport content=1><script nonce=nookgenerated>window.applyNookGeometry=f=>{window.__generatedNookFrame=f;return true};</script></head>");
+                    if(SameOrigin(e.Request.Uri)&&e.Request.Method=="GET"&&new Uri(e.Request.Uri).AbsolutePath=="/")e.Response=env.CreateWebResourceResponse(new System.IO.MemoryStream(System.Text.Encoding.UTF8.GetBytes(html)),200,"Generated","Content-Type: text/html; charset=utf-8\r\nContent-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; "+(generatedViewportOptIn?"script-src 'nonce-nookgenerated'; ":"")+"connect-src 'none'; form-action 'none'; frame-src 'none'\r\nCache-Control: no-store");
                     else e.Response=env.CreateWebResourceResponse(new System.IO.MemoryStream(),403,"Denied","");
                 }else if(!SameOrigin(e.Request.Uri)&&!(viewer&&IsOwnedTransport(endpoint,e.Request.Uri,e.Request.Method)))e.Response=env.CreateWebResourceResponse(new System.IO.MemoryStream(),403,"Denied","");
             };
@@ -103,6 +109,8 @@ sealed class LocalWorkspacePanel:UserControl {
             if(!Current(candidate,epoch))return;
             retry.Enabled=false;retry.Visible=false;candidate.Visible=true;
             notice.Text=viewer?"Browser viewer for this workspace only.":"Local workspace · Copy URL for browser.";
+            // Optional geometry-only seam; page must explicitly opt in. No injected opt-in on real pages.
+            var owner=FindForm();if(owner!=null){StopGeometry();geometryStop=new();unbindGeometry=NookStockViewport.Bind(owner,candidate,c,endpoint,geometryStop.Token);}
             c.Navigate(endpoint.AbsoluteUri);
         }catch(Exception ex){Failed(candidate,epoch,viewer?"Browser viewer unavailable.":"Diagnostics unavailable. Retry only this panel. ("+ex.GetType().Name+")");}
     }

@@ -1,0 +1,2 @@
+# Native workspace stock icon correction
+Exactly the combined held .32 product source 6687e5b5. Prior actual native titlebar showed WinForms default black squares, while packaged apphost has the blue-window stock image. Assign the same associated apphost icon to the actual workspace form. Existing generated native workspace witness checks the assigned pixels against the actual package extraction and captures the native HWND icon. No new art, no backend rebuild, no changes to hosted settings or controls/authority, no live data or installation.

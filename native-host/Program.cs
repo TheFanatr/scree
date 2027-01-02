@@ -8,7 +8,7 @@ static class Program {
     sealed class WorkspaceBookNoActivateForm:Form { protected override bool ShowWithoutActivation=>true; }
     internal static readonly string Stage = Path.Combine(AppContext.BaseDirectory, "preview");
     static readonly Dictionary<string,string> Pins = new() {
-        ["iShareScreen-native.exe"]="67BF6001674666B9792E19DB59392B63E743E611780C53E3FB81F1D575D7CE41",
+        ["iShareScreen-native.exe"]="6B5095CCA85453D2C0D3BF723578E902D383A89A45CB42ED08CF55B765652387",
         ["iShareScreenLab.exe"]="1AC80A5D1C89F93ED2F7CC4B354CFF9FE5502A8319705B938A58045B759270F0",
         ["iShareScreenLab.runtimeconfig.json"]="646F42A4D81018E1BAD78E04092EAAFE12FB95ABB585675805BBD1411F506D30",
         ["LICENSE"]="0D96A4FF68AD6D4B6F1F30F713B18D5184912BA8DD389F86AA7710DB079ABCB0",
